@@ -47,4 +47,5 @@ redistributed; `docs/DATASETS.md` and `docs/MODELS.md` give their sources.
 ## Licence and citation
 
 The code is released under the MIT licence (`LICENSE`) and the data under CC BY 4.0 (`LICENSE-DATA`). Please cite
-the article; `CITATION.cff` carries the reference.
+the article; `CITATION.cff` carries the reference. Version 1.0.0 is archived at Zenodo:
+[doi.org/10.5281/zenodo.25652212](https://doi.org/10.5281/zenodo.25652212).
