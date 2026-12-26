@@ -1,0 +1,23 @@
+{
+  "rows": 500,
+  "prompt_ids": [
+    "evidence_strict",
+    "neutral",
+    "visible_strict"
+  ],
+  "factorial_estimand": "l11-l10-l01+l00",
+  "shapley_reconstruction_max_abs_error": 0.0,
+  "scale": "yes-vs-no first-token log odds",
+  "bootstrap_unit": "image_target_row",
+  "bootstrap_repeats": 5000,
+  "model_id": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "views": 2000,
+  "score_records": 6000,
+  "component_rule": "padded target bbox versus exact pixel complement",
+  "neutral_canvas_rule": "per-image global RGB median",
+  "target_context_composition_is_exact_before_lossless_png_encoding": true,
+  "selection_uses_model_outputs": false,
+  "model_device_map": {
+    "": 0
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "views_file": "region_query/views.jsonl",
+  "rows_allowlist": "cohorts/coco_verified_286.jsonl",
+  "model_id": "models/Qwen2.5-VL-7B-Instruct",
+  "rows": 286,
+  "views": 1430,
+  "prompts": [
+    "neutral",
+    "visible_strict",
+    "evidence_strict"
+  ],
+  "score_records": 4290,
+  "generation_audit_records": 105,
+  "generation_score_agreement": 0.9904761904761905,
+  "runtime_seconds": {
+    "model_load": 3.7283537699840963,
+    "scoring_pending_tasks": 538.4935309709981,
+    "generation_audit": 16.860521818045527,
+    "total_current_invocation": 559.1919751102105
+  },
+  "cuda_peak_memory_allocated_mib": 17152.240234375
+}

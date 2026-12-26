@@ -1,0 +1,122 @@
+{
+  "bbox_mean|damoyolo": {
+    "images": 286,
+    "observed_recall": 1.0,
+    "grounded_images": 286,
+    "post_removal_detection": 0.013986013986013986,
+    "wilson95": [
+      0.005451972133212104,
+      0.03540297963550522
+    ]
+  },
+  "bbox_mean|mask2former": {
+    "images": 286,
+    "observed_recall": 0.9755244755244755,
+    "grounded_images": 279,
+    "post_removal_detection": 0.03225806451612903,
+    "wilson95": [
+      0.01706217300496202,
+      0.06015938748253499
+    ]
+  },
+  "bbox_mean|owlv2": {
+    "images": 286,
+    "observed_recall": 0.6713286713286714,
+    "grounded_images": 192,
+    "post_removal_detection": 0.13020833333333334,
+    "wilson95": [
+      0.08977422474351011,
+      0.18514947703502682
+    ]
+  },
+  "lama_modelscope|damoyolo": {
+    "images": 286,
+    "observed_recall": 1.0,
+    "grounded_images": 286,
+    "post_removal_detection": 0.01048951048951049,
+    "wilson95": [
+      0.0035736705900708318,
+      0.030380957090651646
+    ]
+  },
+  "lama_modelscope|mask2former": {
+    "images": 286,
+    "observed_recall": 0.9755244755244755,
+    "grounded_images": 279,
+    "post_removal_detection": 0.08602150537634409,
+    "wilson95": [
+      0.05848640049559965,
+      0.12480164729218508
+    ]
+  },
+  "lama_modelscope|owlv2": {
+    "images": 286,
+    "observed_recall": 0.6713286713286714,
+    "grounded_images": 192,
+    "post_removal_detection": 0.21875,
+    "wilson95": [
+      0.16610635703711824,
+      0.282427162625431
+    ]
+  },
+  "photoreal_objectclear|damoyolo": {
+    "images": 286,
+    "observed_recall": 1.0,
+    "grounded_images": 286,
+    "post_removal_detection": 0.027972027972027972,
+    "wilson95": [
+      0.014240621888521147,
+      0.054215626232175525
+    ]
+  },
+  "photoreal_objectclear|mask2former": {
+    "images": 286,
+    "observed_recall": 0.9755244755244755,
+    "grounded_images": 279,
+    "post_removal_detection": 0.08960573476702509,
+    "wilson95": [
+      0.061430302879097225,
+      0.12892884406204
+    ]
+  },
+  "photoreal_objectclear|owlv2": {
+    "images": 286,
+    "observed_recall": 0.6713286713286714,
+    "grounded_images": 192,
+    "post_removal_detection": 0.19270833333333334,
+    "wilson95": [
+      0.1431670657628851,
+      0.2543047427573076
+    ]
+  },
+  "telea|damoyolo": {
+    "images": 286,
+    "observed_recall": 1.0,
+    "grounded_images": 286,
+    "post_removal_detection": 0.013986013986013986,
+    "wilson95": [
+      0.005451972133212104,
+      0.03540297963550522
+    ]
+  },
+  "telea|mask2former": {
+    "images": 286,
+    "observed_recall": 0.9755244755244755,
+    "grounded_images": 279,
+    "post_removal_detection": 0.0931899641577061,
+    "wilson95": [
+      0.0643894137071874,
+      0.13304083238730235
+    ]
+  },
+  "telea|owlv2": {
+    "images": 286,
+    "observed_recall": 0.6713286713286714,
+    "grounded_images": 192,
+    "post_removal_detection": 0.2864583333333333,
+    "wilson95": [
+      0.22718928343023492,
+      0.3541046852024413
+    ]
+  }
+}

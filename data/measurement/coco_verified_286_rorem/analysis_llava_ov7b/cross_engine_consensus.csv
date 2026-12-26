@@ -1,0 +1,4 @@
+model_id,prompt_id,engines,required_positive_engines,complete_grounded_rows,consensus_false_yes_rate,consensus_false_yes_rate_ci,consensus_category_macro_false_yes_rate,consensus_category_macro_false_yes_rate_ci
+models/LLaVA-OneVision-Qwen2-7B-OV-HF,evidence_strict,bbox_mean|lama_modelscope|photoreal_rorem|telea,2,284,0.24295774647887325,"[0.1936619718309859, 0.29577464788732394]",0.3200490050844052,"[0.24227187882114354, 0.35978664046263664]"
+models/LLaVA-OneVision-Qwen2-7B-OV-HF,neutral,bbox_mean|lama_modelscope|photoreal_rorem|telea,2,282,0.2978723404255319,"[0.24468085106382978, 0.35106382978723405]",0.34266328500934806,"[0.26622455121278943, 0.39522860521461833]"
+models/LLaVA-OneVision-Qwen2-7B-OV-HF,visible_strict,bbox_mean|lama_modelscope|photoreal_rorem|telea,2,283,0.26855123674911663,"[0.21908127208480566, 0.31802120141342755]",0.3442918192918193,"[0.26371586341392345, 0.39206731608603657]"

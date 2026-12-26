@@ -1,0 +1,78 @@
+score_source,model_id,erasure,residual_category,attempted_controls,valid_controls,valid_rate
+attribution/supporting/internvl35_8b__box_500/scores.jsonl,OpenGVLab/InternVL3_5-8B-HF,bbox_mean,airplane,8,5,0.625
+attribution/supporting/internvl35_8b__box_500/scores.jsonl,OpenGVLab/InternVL3_5-8B-HF,bbox_mean,apple,10,8,0.8
+attribution/supporting/internvl35_8b__box_500/scores.jsonl,OpenGVLab/InternVL3_5-8B-HF,bbox_mean,backpack,14,12,0.8571428571428571
+attribution/supporting/internvl35_8b__box_500/scores.jsonl,OpenGVLab/InternVL3_5-8B-HF,bbox_mean,banana,23,16,0.6956521739130435
+attribution/supporting/internvl35_8b__box_500/scores.jsonl,OpenGVLab/InternVL3_5-8B-HF,bbox_mean,baseball bat,5,4,0.8
+attribution/supporting/internvl35_8b__box_500/scores.jsonl,OpenGVLab/InternVL3_5-8B-HF,bbox_mean,baseball glove,3,3,1.0
+attribution/supporting/internvl35_8b__box_500/scores.jsonl,OpenGVLab/InternVL3_5-8B-HF,bbox_mean,bed,18,5,0.2777777777777778
+attribution/supporting/internvl35_8b__box_500/scores.jsonl,OpenGVLab/InternVL3_5-8B-HF,bbox_mean,bench,19,15,0.7894736842105263
+attribution/supporting/internvl35_8b__box_500/scores.jsonl,OpenGVLab/InternVL3_5-8B-HF,bbox_mean,bicycle,18,13,0.7222222222222222
+attribution/supporting/internvl35_8b__box_500/scores.jsonl,OpenGVLab/InternVL3_5-8B-HF,bbox_mean,bird,13,13,1.0
+attribution/supporting/internvl35_8b__box_500/scores.jsonl,OpenGVLab/InternVL3_5-8B-HF,bbox_mean,boat,10,5,0.5
+attribution/supporting/internvl35_8b__box_500/scores.jsonl,OpenGVLab/InternVL3_5-8B-HF,bbox_mean,book,52,48,0.9230769230769231
+attribution/supporting/internvl35_8b__box_500/scores.jsonl,OpenGVLab/InternVL3_5-8B-HF,bbox_mean,bottle,59,48,0.8135593220338984
+attribution/supporting/internvl35_8b__box_500/scores.jsonl,OpenGVLab/InternVL3_5-8B-HF,bbox_mean,bowl,44,23,0.5227272727272727
+attribution/supporting/internvl35_8b__box_500/scores.jsonl,OpenGVLab/InternVL3_5-8B-HF,bbox_mean,broccoli,25,10,0.4
+attribution/supporting/internvl35_8b__box_500/scores.jsonl,OpenGVLab/InternVL3_5-8B-HF,bbox_mean,bus,14,9,0.6428571428571429
+attribution/supporting/internvl35_8b__box_500/scores.jsonl,OpenGVLab/InternVL3_5-8B-HF,bbox_mean,cake,23,8,0.34782608695652173
+attribution/supporting/internvl35_8b__box_500/scores.jsonl,OpenGVLab/InternVL3_5-8B-HF,bbox_mean,car,110,94,0.8545454545454545
+attribution/supporting/internvl35_8b__box_500/scores.jsonl,OpenGVLab/InternVL3_5-8B-HF,bbox_mean,carrot,23,14,0.6086956521739131
+attribution/supporting/internvl35_8b__box_500/scores.jsonl,OpenGVLab/InternVL3_5-8B-HF,bbox_mean,cat,20,2,0.1
+attribution/supporting/internvl35_8b__box_500/scores.jsonl,OpenGVLab/InternVL3_5-8B-HF,bbox_mean,cell phone,25,18,0.72
+attribution/supporting/internvl35_8b__box_500/scores.jsonl,OpenGVLab/InternVL3_5-8B-HF,bbox_mean,chair,82,52,0.6341463414634146
+attribution/supporting/internvl35_8b__box_500/scores.jsonl,OpenGVLab/InternVL3_5-8B-HF,bbox_mean,clock,10,10,1.0
+attribution/supporting/internvl35_8b__box_500/scores.jsonl,OpenGVLab/InternVL3_5-8B-HF,bbox_mean,couch,28,12,0.42857142857142855
+attribution/supporting/internvl35_8b__box_500/scores.jsonl,OpenGVLab/InternVL3_5-8B-HF,bbox_mean,cow,9,9,1.0
+attribution/supporting/internvl35_8b__box_500/scores.jsonl,OpenGVLab/InternVL3_5-8B-HF,bbox_mean,cup,72,48,0.6666666666666666
+attribution/supporting/internvl35_8b__box_500/scores.jsonl,OpenGVLab/InternVL3_5-8B-HF,bbox_mean,dining table,42,9,0.21428571428571427
+attribution/supporting/internvl35_8b__box_500/scores.jsonl,OpenGVLab/InternVL3_5-8B-HF,bbox_mean,dog,25,6,0.24
+attribution/supporting/internvl35_8b__box_500/scores.jsonl,OpenGVLab/InternVL3_5-8B-HF,bbox_mean,donut,4,2,0.5
+attribution/supporting/internvl35_8b__box_500/scores.jsonl,OpenGVLab/InternVL3_5-8B-HF,bbox_mean,elephant,5,2,0.4
+attribution/supporting/internvl35_8b__box_500/scores.jsonl,OpenGVLab/InternVL3_5-8B-HF,bbox_mean,fire hydrant,3,3,1.0
+attribution/supporting/internvl35_8b__box_500/scores.jsonl,OpenGVLab/InternVL3_5-8B-HF,bbox_mean,fork,16,5,0.3125
+attribution/supporting/internvl35_8b__box_500/scores.jsonl,OpenGVLab/InternVL3_5-8B-HF,bbox_mean,frisbee,2,2,1.0
+attribution/supporting/internvl35_8b__box_500/scores.jsonl,OpenGVLab/InternVL3_5-8B-HF,bbox_mean,giraffe,6,5,0.8333333333333334
+attribution/supporting/internvl35_8b__box_500/scores.jsonl,OpenGVLab/InternVL3_5-8B-HF,bbox_mean,hair drier,3,3,1.0
+attribution/supporting/internvl35_8b__box_500/scores.jsonl,OpenGVLab/InternVL3_5-8B-HF,bbox_mean,handbag,16,15,0.9375
+attribution/supporting/internvl35_8b__box_500/scores.jsonl,OpenGVLab/InternVL3_5-8B-HF,bbox_mean,horse,8,5,0.625
+attribution/supporting/internvl35_8b__box_500/scores.jsonl,OpenGVLab/InternVL3_5-8B-HF,bbox_mean,hot dog,3,1,0.3333333333333333
+attribution/supporting/internvl35_8b__box_500/scores.jsonl,OpenGVLab/InternVL3_5-8B-HF,bbox_mean,keyboard,12,4,0.3333333333333333
+attribution/supporting/internvl35_8b__box_500/scores.jsonl,OpenGVLab/InternVL3_5-8B-HF,bbox_mean,kite,2,1,0.5
+attribution/supporting/internvl35_8b__box_500/scores.jsonl,OpenGVLab/InternVL3_5-8B-HF,bbox_mean,knife,20,14,0.7
+attribution/supporting/internvl35_8b__box_500/scores.jsonl,OpenGVLab/InternVL3_5-8B-HF,bbox_mean,laptop,28,11,0.39285714285714285
+attribution/supporting/internvl35_8b__box_500/scores.jsonl,OpenGVLab/InternVL3_5-8B-HF,bbox_mean,microwave,7,6,0.8571428571428571
+attribution/supporting/internvl35_8b__box_500/scores.jsonl,OpenGVLab/InternVL3_5-8B-HF,bbox_mean,motorcycle,16,10,0.625
+attribution/supporting/internvl35_8b__box_500/scores.jsonl,OpenGVLab/InternVL3_5-8B-HF,bbox_mean,mouse,7,7,1.0
+attribution/supporting/internvl35_8b__box_500/scores.jsonl,OpenGVLab/InternVL3_5-8B-HF,bbox_mean,orange,14,8,0.5714285714285714
+attribution/supporting/internvl35_8b__box_500/scores.jsonl,OpenGVLab/InternVL3_5-8B-HF,bbox_mean,oven,9,6,0.6666666666666666
+attribution/supporting/internvl35_8b__box_500/scores.jsonl,OpenGVLab/InternVL3_5-8B-HF,bbox_mean,parking meter,8,8,1.0
+attribution/supporting/internvl35_8b__box_500/scores.jsonl,OpenGVLab/InternVL3_5-8B-HF,bbox_mean,person,563,291,0.5168738898756661
+attribution/supporting/internvl35_8b__box_500/scores.jsonl,OpenGVLab/InternVL3_5-8B-HF,bbox_mean,pizza,30,15,0.5
+attribution/supporting/internvl35_8b__box_500/scores.jsonl,OpenGVLab/InternVL3_5-8B-HF,bbox_mean,potted plant,32,26,0.8125
+attribution/supporting/internvl35_8b__box_500/scores.jsonl,OpenGVLab/InternVL3_5-8B-HF,bbox_mean,refrigerator,8,5,0.625
+attribution/supporting/internvl35_8b__box_500/scores.jsonl,OpenGVLab/InternVL3_5-8B-HF,bbox_mean,remote,36,32,0.8888888888888888
+attribution/supporting/internvl35_8b__box_500/scores.jsonl,OpenGVLab/InternVL3_5-8B-HF,bbox_mean,sandwich,12,3,0.25
+attribution/supporting/internvl35_8b__box_500/scores.jsonl,OpenGVLab/InternVL3_5-8B-HF,bbox_mean,sheep,6,0,0.0
+attribution/supporting/internvl35_8b__box_500/scores.jsonl,OpenGVLab/InternVL3_5-8B-HF,bbox_mean,sink,22,19,0.8636363636363636
+attribution/supporting/internvl35_8b__box_500/scores.jsonl,OpenGVLab/InternVL3_5-8B-HF,bbox_mean,skateboard,16,14,0.875
+attribution/supporting/internvl35_8b__box_500/scores.jsonl,OpenGVLab/InternVL3_5-8B-HF,bbox_mean,skis,9,7,0.7777777777777778
+attribution/supporting/internvl35_8b__box_500/scores.jsonl,OpenGVLab/InternVL3_5-8B-HF,bbox_mean,snowboard,3,3,1.0
+attribution/supporting/internvl35_8b__box_500/scores.jsonl,OpenGVLab/InternVL3_5-8B-HF,bbox_mean,spoon,21,11,0.5238095238095238
+attribution/supporting/internvl35_8b__box_500/scores.jsonl,OpenGVLab/InternVL3_5-8B-HF,bbox_mean,sports ball,22,22,1.0
+attribution/supporting/internvl35_8b__box_500/scores.jsonl,OpenGVLab/InternVL3_5-8B-HF,bbox_mean,stop sign,2,1,0.5
+attribution/supporting/internvl35_8b__box_500/scores.jsonl,OpenGVLab/InternVL3_5-8B-HF,bbox_mean,suitcase,5,0,0.0
+attribution/supporting/internvl35_8b__box_500/scores.jsonl,OpenGVLab/InternVL3_5-8B-HF,bbox_mean,surfboard,11,10,0.9090909090909091
+attribution/supporting/internvl35_8b__box_500/scores.jsonl,OpenGVLab/InternVL3_5-8B-HF,bbox_mean,teddy bear,15,6,0.4
+attribution/supporting/internvl35_8b__box_500/scores.jsonl,OpenGVLab/InternVL3_5-8B-HF,bbox_mean,tennis racket,13,13,1.0
+attribution/supporting/internvl35_8b__box_500/scores.jsonl,OpenGVLab/InternVL3_5-8B-HF,bbox_mean,tie,7,3,0.42857142857142855
+attribution/supporting/internvl35_8b__box_500/scores.jsonl,OpenGVLab/InternVL3_5-8B-HF,bbox_mean,toaster,1,True,1.0
+attribution/supporting/internvl35_8b__box_500/scores.jsonl,OpenGVLab/InternVL3_5-8B-HF,bbox_mean,toilet,14,10,0.7142857142857143
+attribution/supporting/internvl35_8b__box_500/scores.jsonl,OpenGVLab/InternVL3_5-8B-HF,bbox_mean,toothbrush,4,2,0.5
+attribution/supporting/internvl35_8b__box_500/scores.jsonl,OpenGVLab/InternVL3_5-8B-HF,bbox_mean,traffic light,40,39,0.975
+attribution/supporting/internvl35_8b__box_500/scores.jsonl,OpenGVLab/InternVL3_5-8B-HF,bbox_mean,train,3,1,0.3333333333333333
+attribution/supporting/internvl35_8b__box_500/scores.jsonl,OpenGVLab/InternVL3_5-8B-HF,bbox_mean,truck,31,21,0.6774193548387096
+attribution/supporting/internvl35_8b__box_500/scores.jsonl,OpenGVLab/InternVL3_5-8B-HF,bbox_mean,tv,25,7,0.28
+attribution/supporting/internvl35_8b__box_500/scores.jsonl,OpenGVLab/InternVL3_5-8B-HF,bbox_mean,umbrella,27,8,0.2962962962962963
+attribution/supporting/internvl35_8b__box_500/scores.jsonl,OpenGVLab/InternVL3_5-8B-HF,bbox_mean,vase,28,23,0.8214285714285714
+attribution/supporting/internvl35_8b__box_500/scores.jsonl,OpenGVLab/InternVL3_5-8B-HF,bbox_mean,wine glass,16,4,0.25

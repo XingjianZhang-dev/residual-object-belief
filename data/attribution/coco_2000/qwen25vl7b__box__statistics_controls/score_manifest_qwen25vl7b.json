@@ -1,0 +1,13 @@
+{
+  "model_id": "models/Qwen2.5-VL-7B-Instruct",
+  "prompts": [
+    "neutral"
+  ],
+  "views_scored": 24570,
+  "score_records": 24570,
+  "generation_audit_records": 260,
+  "generation_score_agreement": 0.9961538461538462,
+  "max_pixels": null,
+  "batch_size": 4,
+  "mock": false
+}

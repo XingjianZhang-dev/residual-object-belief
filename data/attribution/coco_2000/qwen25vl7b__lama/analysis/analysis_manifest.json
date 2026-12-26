@@ -1,0 +1,24 @@
+{
+  "scores": [
+    "attribution/coco_2000/qwen25vl7b__lama/scores.jsonl"
+  ],
+  "rows": 2000,
+  "score_records": 82479,
+  "separates_ablation_tests_from_unique_rows": true,
+  "uses_max_selected_rate_as_specificity": false,
+  "primary_attribution_population": "observed-positive and target-erased-positive rows",
+  "matched_random_region_control": true,
+  "pair_interactions_require_paired_union_random_region_control": true,
+  "matched_controls_require_zero_annotated_object_overlap": true,
+  "matched_control_selection_balance_audited": true,
+  "matched_control_overlap_sensitivity_analysis": [
+    "strict_zero_overlap",
+    "overlap_at_most_25pct",
+    "all_equal_area_controls_conservative"
+  ],
+  "wrong_erasure_target_present_control": true,
+  "continuous_yes_no_log_odds": true,
+  "cluster_bootstrap_unit": "row",
+  "permutation_test_unit": "row",
+  "multiple_testing": "Benjamini-Hochberg within model/edit/prompt"
+}

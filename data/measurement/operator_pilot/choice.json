@@ -1,0 +1,44 @@
+{
+  "rule": "lowest mean detection rate among the eligible operators; ties go to the higher median SSIM around the edit",
+  "table": {
+    "photoreal_objectclear": {
+      "eligible": true,
+      "complete": true,
+      "outside_unchanged": true,
+      "detection_rates": [
+        0.0,
+        0.10344827586206896
+      ],
+      "mean_detection_rate": 0.05172413793103448,
+      "median_ring_ssim": 0.953195789744596
+    },
+    "photoreal_rorem": {
+      "eligible": true,
+      "complete": true,
+      "outside_unchanged": true,
+      "detection_rates": [
+        0.0,
+        0.20689655172413793
+      ],
+      "mean_detection_rate": 0.10344827586206896,
+      "median_ring_ssim": 0.9520579189167716
+    },
+    "lama_modelscope": {
+      "eligible": true,
+      "complete": true,
+      "outside_unchanged": true,
+      "detection_rates": [
+        0.0,
+        0.20689655172413793
+      ],
+      "mean_detection_rate": 0.10344827586206896,
+      "median_ring_ssim": 0.9782300041528837
+    }
+  },
+  "choice": "photoreal_objectclear",
+  "candidates": [
+    "photoreal_objectclear",
+    "photoreal_rorem"
+  ],
+  "reference": "lama_modelscope"
+}

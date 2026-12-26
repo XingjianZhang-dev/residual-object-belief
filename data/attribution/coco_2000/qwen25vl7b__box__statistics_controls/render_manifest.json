@@ -1,0 +1,9 @@
+{
+  "rows": 2000,
+  "rows_rendered": 2000,
+  "placements_file": "placements/controls_statistics/placements.jsonl",
+  "placements_sha256": "a1714866017eca9a97f0b92150334680c0d01c26dea3e02d954904515580c6f2",
+  "max_residuals": 12,
+  "renderer": "residual_belief/render/object_views.py",
+  "problems": []
+}

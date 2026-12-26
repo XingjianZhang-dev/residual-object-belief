@@ -1,0 +1,20 @@
+{
+  "PIL": "11.3.0",
+  "accelerate": "1.14.0",
+  "cuda_available": true,
+  "cudnn_version": 91002,
+  "cv2": "5.0.0",
+  "datasets": "3.6.0",
+  "gpu_name": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+  "huggingface_hub": "0.36.2",
+  "modelscope": "1.39.1",
+  "numpy": "2.3.2",
+  "pandas": "3.0.5",
+  "platform": "Linux-5.15.0-78-generic-x86_64-with-glibc2.35",
+  "python": "3.12.3",
+  "scipy": "1.18.0",
+  "torch": "2.8.0+cu128",
+  "torch_cuda_version": "12.8",
+  "torchvision": "0.23.0+cu128",
+  "transformers": "4.57.6"
+}

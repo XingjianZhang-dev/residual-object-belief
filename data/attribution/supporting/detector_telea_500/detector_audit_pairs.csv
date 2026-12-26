@@ -1,0 +1,501 @@
+views_source,erasure,row_id,target_category,target_detected_observed,target_detected_target_erased,target_max_score_observed,target_max_score_target_erased,detector_grounded,erased_leakage,score_drop
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,103585_1671075,vase,True,False,0.679262638092041,0.0,True,False,0.679262638092041
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,105014_713732,bowl,True,False,0.6217984557151794,0.0,True,False,0.6217984557151794
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,107087_105597,chair,False,False,0.0,0.0,False,False,0.0
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,10764_635135,baseball glove,True,False,0.7521387338638306,0.0,True,False,0.7521387338638306
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,10977_1095365,toilet,True,False,0.7222544550895691,0.0,True,False,0.7222544550895691
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,110999_687891,fork,False,False,0.0,0.0,False,False,0.0
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,111951_1668834,vase,False,False,0.0,0.0,False,False,0.0
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,112378_2062325,bench,True,True,0.738961398601532,0.7392790913581848,True,True,-0.00031769275665283203
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,112626_112767,couch,True,False,0.7666975259780884,0.0,True,False,0.7666975259780884
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,112997_444642,person,True,False,0.6087254285812378,0.0,True,False,0.6087254285812378
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,116068_625525,kite,True,False,0.7336159348487854,0.0,True,False,0.7336159348487854
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,116825_49130,cat,True,False,0.7520679235458374,0.0,True,False,0.7520679235458374
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,117525_9977,dog,True,False,0.7799702882766724,0.0,True,False,0.7799702882766724
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,117645_426554,person,True,False,0.719801127910614,0.0,True,False,0.719801127910614
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,117744_657786,tennis racket,False,False,0.0,0.0,False,False,0.0
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,119365_321892,cell phone,True,False,0.7589668035507202,0.0,True,False,0.7589668035507202
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,119677_1084188,cake,True,False,0.6686806678771973,0.0,True,False,0.6686806678771973
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,119995_657937,tennis racket,True,False,0.8092080354690552,0.0,True,False,0.8092080354690552
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,12062_2088406,sports ball,False,False,0.0,0.0,False,False,0.0
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,124442_621627,kite,True,False,0.6989337205886841,0.0,True,False,0.6989337205886841
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,126110_1245571,person,False,False,0.0,0.0,False,False,0.0
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,1268_42986,bird,True,False,0.6840359568595886,0.0,True,False,0.6840359568595886
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,127182_1126217,oven,True,False,0.6721293330192566,0.0,True,False,0.6721293330192566
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,129135_572059,bench,True,False,0.871418297290802,0.0,True,False,0.871418297290802
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,131556_608777,skis,False,False,0.0,0.0,False,False,0.0
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,132931_637507,baseball glove,True,False,0.776550829410553,0.0,True,False,0.776550829410553
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,135410_418211,parking meter,True,False,0.8173486590385437,0.0,True,False,0.8173486590385437
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,136600_321769,cell phone,False,False,0.0,0.0,False,False,0.0
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,136772_1051446,orange,False,False,0.0,0.0,False,False,0.0
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,138115_1052575,orange,True,False,0.6618761420249939,0.0,True,False,0.6618761420249939
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,138954_1550260,apple,True,False,0.707746148109436,0.0,True,False,0.707746148109436
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,139684_97792,couch,True,False,0.7876397967338562,0.0,True,False,0.7876397967338562
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,140439_320339,dining table,False,False,0.0,0.0,False,False,0.0
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,144333_344081,bicycle,True,False,0.6900365352630615,0.0,True,False,0.6900365352630615
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,144798_1097145,toilet,True,False,0.739906370639801,0.0,True,False,0.739906370639801
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,146363_285380,umbrella,True,False,0.6744512915611267,0.0,True,False,0.6744512915611267
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,146489_323423,cell phone,False,False,0.0,0.0,False,False,0.0
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,146831_644237,skateboard,False,False,0.0,0.0,False,False,0.0
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,147725_1368729,truck,False,False,0.0,0.0,False,False,0.0
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,149770_427983,person,True,False,0.7774959802627563,0.0,True,False,0.7774959802627563
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,150417_419661,dining table,False,False,0.0,0.0,False,False,0.0
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,151962_14217,dog,True,False,0.8086370229721069,0.0,True,False,0.8086370229721069
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,152120_486087,person,True,False,0.8333616256713867,0.0,True,False,0.8333616256713867
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,152686_659240,tennis racket,True,False,0.7364709973335266,0.0,True,False,0.7364709973335266
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,152771_129638,bicycle,True,False,0.8542131185531616,0.0,True,False,0.8542131185531616
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,15338_1371612,truck,False,False,0.0,0.0,False,False,0.0
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,153510_1565403,carrot,False,False,0.0,0.0,False,False,0.0
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,15440_269186,stop sign,True,False,0.9098686575889587,0.0,True,False,0.9098686575889587
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,154425_424068,person,True,False,0.8958041071891785,0.0,True,False,0.8958041071891785
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,156924_1582754,chair,False,False,0.0,0.0,False,False,0.0
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,157138_686538,fork,False,False,0.0,0.0,False,False,0.0
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,157418_391012,dining table,False,False,0.0,0.0,False,False,0.0
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,157807_1131989,sink,True,False,0.7217365503311157,0.0,True,False,0.7217365503311157
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,158227_491422,person,True,False,0.9100138545036316,0.0,True,False,0.9100138545036316
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,158956_1088289,cake,True,False,0.7773199677467346,0.0,True,False,0.7773199677467346
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,161397_2026707,person,False,False,0.0,0.0,False,False,0.0
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,161609_1165324,backpack,False,False,0.0,0.0,False,False,0.0
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,162415_633486,baseball glove,True,False,0.7268038988113403,0.0,True,False,0.7268038988113403
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,163257_282290,umbrella,False,False,0.0,0.0,False,False,0.0
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,163290_588303,zebra,True,False,0.8967157602310181,0.0,True,False,0.8967157602310181
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,163611_1524323,knife,False,False,0.0,0.0,False,False,0.0
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,16439_1497036,wine glass,True,False,0.7888979911804199,0.0,True,False,0.7888979911804199
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,16451_2071818,backpack,False,False,0.0,0.0,False,False,0.0
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,164885_606610,skis,False,False,0.0,0.0,False,False,0.0
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,165518_209396,person,True,False,0.7396354675292969,0.0,True,False,0.7396354675292969
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,16598_295130,tie,False,False,0.0,0.0,False,False,0.0
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,166166_31956,tv,True,False,0.8356382250785828,0.0,True,False,0.8356382250785828
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,166664_582118,elephant,True,False,0.8979188799858093,0.0,True,False,0.8979188799858093
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,168883_1433696,handbag,False,False,0.0,0.0,False,False,0.0
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,169076_5590,dog,True,False,0.7002806663513184,0.0,True,False,0.7002806663513184
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,170474_1933954,chair,False,False,0.0,0.0,False,False,0.0
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,172571_666777,wine glass,True,False,0.6858240962028503,0.0,True,False,0.6858240962028503
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,172649_464681,person,True,False,0.85636305809021,0.0,True,False,0.85636305809021
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,173383_1501920,cup,True,True,0.7477301359176636,0.755693256855011,True,True,-0.007963120937347412
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,173830_521392,person,True,False,0.8410657644271851,0.0,True,False,0.8410657644271851
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,174231_50142,cat,False,False,0.0,0.0,False,False,0.0
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,177539_484048,person,False,False,0.0,0.0,False,False,0.0
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,178028_1130849,sink,True,False,0.7571231722831726,0.0,True,False,0.7571231722831726
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,17899_209675,person,True,False,0.8629775047302246,0.0,True,False,0.8629775047302246
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,180101_390041,dining table,True,False,0.7755517363548279,0.0,True,False,0.7755517363548279
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,180560_1578089,cake,True,False,0.681670069694519,0.0,True,False,0.681670069694519
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,181816_575961,bench,True,True,0.9097864031791687,0.6607491374015808,True,True,0.2490372657775879
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,182155_113135,couch,False,False,0.0,0.0,False,False,0.0
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,184384_1681121,person,False,False,0.0,0.0,False,False,0.0
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,187236_2123224,chair,False,False,0.0,0.0,False,False,0.0
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,187243_1643281,sink,False,False,0.0,0.0,False,False,0.0
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,188439_399212,truck,True,False,0.8279554843902588,0.0,True,False,0.8279554843902588
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,189078_1049781,apple,True,True,0.7948793172836304,0.6910345554351807,True,True,0.10384476184844971
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,190007_651195,surfboard,True,False,0.7350601553916931,0.0,True,False,0.7350601553916931
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,190140_4348,dog,True,False,0.8233347535133362,0.0,True,False,0.8233347535133362
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,190637_1956829,bed,False,False,0.0,0.0,False,False,0.0
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,190648_375946,chair,True,False,0.8259634375572205,0.0,True,False,0.8259634375572205
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,191672_647971,surfboard,False,False,0.0,0.0,False,False,0.0
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,192871_1542304,banana,False,False,0.0,0.0,False,False,0.0
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,193674_648632,surfboard,True,False,0.7673304080963135,0.0,True,False,0.7673304080963135
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,193717_415840,fire hydrant,True,False,0.9220942854881287,0.0,True,False,0.9220942854881287
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,193926_127326,bicycle,False,False,0.0,0.0,False,False,0.0
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,194471_441050,person,True,False,0.9003605842590332,0.0,True,False,0.9003605842590332
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,197004_1115759,keyboard,True,False,0.7657260298728943,0.0,True,False,0.7657260298728943
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,197796_1133279,sink,True,False,0.6728917956352234,0.0,True,False,0.6728917956352234
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,198510_1706281,person,True,False,0.719911515712738,0.0,True,False,0.719911515712738
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,198641_47680,cat,True,False,0.7088688611984253,0.0,True,False,0.7088688611984253
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,199055_638445,skateboard,True,False,0.8690512180328369,0.0,True,False,0.8690512180328369
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,19924_295058,tie,True,False,0.6977073550224304,0.0,True,False,0.6977073550224304
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,199310_460212,person,True,False,0.8694387674331665,0.0,True,False,0.8694387674331665
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,1993_315959,bed,True,False,0.8442931771278381,0.0,True,False,0.8442931771278381
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,199442_445315,person,True,False,0.8991544246673584,0.0,True,False,0.8991544246673584
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,200162_171691,train,True,False,0.8764049410820007,0.0,True,False,0.8764049410820007
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,200961_601753,frisbee,True,False,0.6943692564964294,0.0,True,False,0.6943692564964294
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,201646_190624,person,True,False,0.9066384434700012,0.0,True,False,0.9066384434700012
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,201775_1133298,sink,True,True,0.7092763185501099,0.6766703724861145,True,True,0.03260594606399536
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,206135_1665583,clock,True,False,0.6876052021980286,0.0,True,False,0.6876052021980286
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,206487_2052063,truck,False,False,0.0,0.0,False,False,0.0
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,209747_1135248,sink,True,False,0.7269388437271118,0.0,True,False,0.7269388437271118
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,210099_51207,cat,True,False,0.6441726088523865,0.0,True,False,0.6441726088523865
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,210789_279860,umbrella,True,False,0.7093244194984436,0.0,True,False,0.7093244194984436
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,211120_713668,bowl,True,False,0.662104070186615,0.0,True,False,0.662104070186615
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,211825_1642338,oven,True,False,0.6706075072288513,0.0,True,False,0.6706075072288513
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,213224_1615930,dining table,True,True,0.6899493336677551,0.66142737865448,True,True,0.028521955013275146
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,214224_1654951,book,False,False,0.0,0.0,False,False,0.0
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,215259_113243,couch,True,False,0.6049820780754089,0.0,True,False,0.6049820780754089
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,216497_1124064,oven,False,False,0.0,0.0,False,False,0.0
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,218249_309664,sandwich,True,False,0.7359663844108582,0.0,True,False,0.7359663844108582
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,220764_540881,person,True,False,0.8406484127044678,0.0,True,False,0.8406484127044678
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,221502_574656,bench,True,False,0.9082127213478088,0.0,True,False,0.9082127213478088
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,224051_344186,bicycle,True,False,0.8717741966247559,0.0,True,False,0.8717741966247559
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,2261_647945,surfboard,False,True,0.0,0.603447437286377,False,True,-0.603447437286377
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,226408_1995343,teddy bear,False,False,0.0,0.0,False,False,0.0
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,227765_708022,spoon,True,False,0.730844259262085,0.0,True,False,0.730844259262085
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,228214_80293,bottle,False,False,0.0,0.0,False,False,0.0
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,229311_1130747,sink,False,False,0.0,0.0,False,False,0.0
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,22935_300317,sports ball,True,False,0.8369230628013611,0.0,True,False,0.8369230628013611
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,230993_1171589,backpack,False,False,0.0,0.0,False,False,0.0
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,231097_1061646,carrot,False,False,0.0,0.0,False,False,0.0
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,231237_23210,potted plant,False,False,0.0,0.0,False,False,0.0
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,232563_1438938,handbag,False,False,0.0,0.0,False,False,0.0
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,235399_1956848,bed,False,False,0.0,0.0,False,False,0.0
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,235836_301419,sports ball,True,False,0.7280080914497375,0.0,True,False,0.7280080914497375
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,236166_11559,dog,False,False,0.0,0.0,False,False,0.0
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,236592_8522,dog,True,False,0.6536015272140503,0.0,True,False,0.6536015272140503
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,237864_4310,dog,False,False,0.0,0.0,False,False,0.0
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,238013_489300,person,True,False,0.8785157799720764,0.0,True,False,0.8785157799720764
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,23937_1818183,sheep,False,False,0.0,0.0,False,False,0.0
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,241326_9113,dog,True,False,0.6878222227096558,0.0,True,False,0.6878222227096558
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,242678_253569,person,True,False,0.6451128721237183,0.0,True,False,0.6451128721237183
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,2431_698566,knife,True,False,0.696221113204956,0.0,True,False,0.696221113204956
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,244496_294051,tie,True,False,0.8049627542495728,0.0,True,False,0.8049627542495728
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,244750_2227135,dining table,False,False,0.0,0.0,False,False,0.0
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,245026_1649058,book,False,False,0.0,0.0,False,False,0.0
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,245448_1369932,truck,True,False,0.7488332390785217,0.0,True,False,0.7488332390785217
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,246454_1173364,handbag,True,False,0.6286415457725525,0.0,True,False,0.6286415457725525
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,248631_1107163,mouse,True,False,0.8237389326095581,0.0,True,False,0.8237389326095581
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,248752_630007,baseball bat,False,False,0.0,0.0,False,False,0.0
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,249786_605855,skis,False,False,0.0,0.0,False,False,0.0
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,251572_112469,couch,False,False,0.0,0.0,False,False,0.0
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,2532_461635,person,True,False,0.7977414727210999,0.0,True,False,0.7977414727210999
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,253433_1159335,teddy bear,True,False,0.6447539925575256,0.0,True,False,0.6447539925575256
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,25560_186081,person,True,False,0.6220210790634155,0.0,True,False,0.6220210790634155
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,255824_1087963,cake,False,False,0.0,0.0,False,False,0.0
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,256916_1619343,dining table,True,False,0.7110301852226257,0.0,True,False,0.7110301852226257
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,257084_1931664,chair,False,False,0.0,0.0,False,False,0.0
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,257370_1952757,potted plant,False,False,0.0,0.0,False,False,0.0
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,261061_627490,baseball bat,False,False,0.0,0.0,False,False,0.0
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,261116_1392761,bench,False,False,0.0,0.0,False,False,0.0
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,261161_579407,bench,True,False,0.8854972720146179,0.0,True,False,0.8854972720146179
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,262938_1141311,book,True,False,0.8103881478309631,0.0,True,False,0.8103881478309631
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,263463_574930,bench,False,False,0.0,0.0,False,False,0.0
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,263594_2051788,truck,False,False,0.0,0.0,False,False,0.0
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,264441_47151,cat,True,False,0.7707574963569641,0.0,True,False,0.7707574963569641
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,26465_324735,cell phone,True,True,0.8338391780853271,0.6278086304664612,True,True,0.20603054761886597
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,265518_1910442,sandwich,False,False,0.0,0.0,False,False,0.0
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,267169_90714,bottle,False,False,0.0,0.0,False,False,0.0
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,267670_1483514,bottle,False,False,0.0,0.0,False,False,0.0
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,268000_171760,train,True,False,0.7993371486663818,0.0,True,False,0.7993371486663818
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,270066_149887,motorcycle,True,False,0.8698700070381165,0.0,True,False,0.8698700070381165
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,271728_50407,cat,True,False,0.8436102271080017,0.0,True,False,0.8436102271080017
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,272049_158552,airplane,False,False,0.0,0.0,False,False,0.0
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,273198_1808640,fire hydrant,True,False,0.8502881526947021,0.0,True,False,0.8502881526947021
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,273760_659830,tennis racket,True,False,0.7167884111404419,0.0,True,False,0.7167884111404419
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,274272_165289,bus,True,False,0.725235641002655,0.0,True,False,0.725235641002655
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,275392_185853,person,True,False,0.805859386920929,0.0,True,False,0.805859386920929
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,276284_150293,motorcycle,True,False,0.8803595304489136,0.0,True,False,0.8803595304489136
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,277197_1955718,potted plant,False,False,0.0,0.0,False,False,0.0
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,27768_132502,car,False,False,0.0,0.0,False,False,0.0
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,278973_652209,surfboard,True,False,0.7126181125640869,0.0,True,False,0.7126181125640869
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,279541_1220947,person,True,False,0.6058390736579895,0.0,True,False,0.6058390736579895
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,27972_428327,person,True,False,0.8589195013046265,0.0,True,False,0.8589195013046265
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,281754_1177693,handbag,False,False,0.0,0.0,False,False,0.0
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,281759_1368191,truck,False,False,0.0,0.0,False,False,0.0
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,283038_347977,car,True,False,0.7932272553443909,0.0,True,False,0.7932272553443909
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,284743_627441,baseball bat,True,False,0.7015244364738464,0.0,True,False,0.7015244364738464
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,284764_1535040,bowl,False,False,0.0,0.0,False,False,0.0
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,287714_1133749,sink,True,False,0.688350260257721,0.0,True,False,0.688350260257721
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,289229_294228,tie,True,False,0.6359429955482483,0.0,True,False,0.6359429955482483
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,289960_466303,person,True,False,0.8343090415000916,0.0,True,False,0.8343090415000916
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,290843_52285,cat,True,False,0.8644888997077942,0.0,True,False,0.8644888997077942
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,291490_49694,cat,True,False,0.7634789347648621,0.0,True,False,0.7634789347648621
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,292908_555399,person,True,False,0.7911942005157471,0.0,True,False,0.7911942005157471
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,293044_1063538,carrot,False,False,0.0,0.0,False,False,0.0
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,293300_487583,person,True,False,0.7322112917900085,0.0,True,False,0.7322112917900085
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,293324_166240,bus,False,False,0.0,0.0,False,False,0.0
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,294831_461239,person,True,False,0.6956698894500732,0.0,True,False,0.6956698894500732
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,295138_481744,person,True,False,0.8695724606513977,0.0,True,False,0.8695724606513977
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,297353_1658587,book,False,False,0.0,0.0,False,False,0.0
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,297830_81917,bottle,True,False,0.8294218182563782,0.0,True,False,0.8294218182563782
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,300039_1617293,dining table,False,False,0.0,0.0,False,False,0.0
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,302882_426056,person,True,False,0.8896987438201904,0.0,True,False,0.8896987438201904
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,303863_171501,train,True,False,0.8280041217803955,0.0,True,False,0.8280041217803955
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,30494_6427,dog,True,False,0.7876451015472412,0.0,True,False,0.7876451015472412
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,307598_169608,train,True,False,0.874757707118988,0.0,True,False,0.874757707118988
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,308793_608393,skis,False,False,0.0,0.0,False,False,0.0
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,309484_440768,person,True,False,0.658608078956604,0.0,True,False,0.658608078956604
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,311180_1158274,scissors,True,False,0.784068763256073,0.0,True,False,0.784068763256073
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,313034_1667530,vase,True,False,0.6752638220787048,0.0,True,False,0.6752638220787048
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,314177_1092436,toilet,False,False,0.0,0.0,False,False,0.0
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,314264_1238870,person,True,False,0.8463100790977478,0.0,True,False,0.8463100790977478
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,315492_1967891,toilet,False,False,0.0,0.0,False,False,0.0
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,3156_1132934,sink,False,False,0.0,0.0,False,False,0.0
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,31735_111580,couch,True,False,0.8464045524597168,0.0,True,False,0.8464045524597168
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,317999_1137617,book,False,False,0.0,0.0,False,False,0.0
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,319696_79569,bottle,True,False,0.6906812191009521,0.0,True,False,0.6906812191009521
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,321118_1105154,mouse,True,False,0.7556889057159424,0.0,True,False,0.7556889057159424
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,322959_1047940,apple,False,False,0.0,0.0,False,False,0.0
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,323355_1074640,pizza,True,False,0.8499206304550171,0.0,True,False,0.8499206304550171
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,325347_658041,tennis racket,True,False,0.766020655632019,0.0,True,False,0.766020655632019
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,326970_1174936,handbag,False,False,0.0,0.0,False,False,0.0
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,327601_439559,person,True,False,0.8438094258308411,0.0,True,False,0.8438094258308411
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,327617_660765,tennis racket,True,False,0.7943844795227051,0.0,True,False,0.7943844795227051
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,327769_82449,bottle,True,False,0.6722326278686523,0.0,True,False,0.6722326278686523
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,328601_466437,person,True,False,0.8959384560585022,0.0,True,False,0.8959384560585022
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,32861_279652,umbrella,True,False,0.6175005435943604,0.0,True,False,0.6175005435943604
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,330369_192518,person,False,False,0.0,0.0,False,False,0.0
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,331317_340089,clock,False,False,0.0,0.0,False,False,0.0
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,331604_649623,surfboard,True,True,0.8792147636413574,0.7801279425621033,True,True,0.09908682107925415
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,332845_1099950,laptop,True,True,0.6515669822692871,0.6147083044052124,True,True,0.03685867786407471
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,33368_430983,person,True,False,0.8425792455673218,0.0,True,False,0.8425792455673218
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,334371_216748,person,True,False,0.8268476128578186,0.0,True,False,0.8268476128578186
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,33638_512629,person,True,False,0.8527954816818237,0.0,True,False,0.8527954816818237
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,342367_1984180,book,False,False,0.0,0.0,False,False,0.0
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,343076_2231612,laptop,False,False,0.0,0.0,False,False,0.0
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,343803_472373,person,True,False,0.9142996668815613,0.0,True,False,0.9142996668815613
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,345466_1418692,backpack,False,False,0.0,0.0,False,False,0.0
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,347265_430991,person,True,False,0.7755054235458374,0.0,True,False,0.7755054235458374
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,351609_702608,spoon,False,False,0.0,0.0,False,False,0.0
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,352582_602093,frisbee,True,False,0.8432762622833252,0.0,True,False,0.8432762622833252
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,353096_1105076,mouse,True,False,0.8562859892845154,0.0,True,False,0.8562859892845154
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,355325_2152486,person,False,False,0.0,0.0,False,False,0.0
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,355817_169148,bus,True,False,0.9222473502159119,0.0,True,False,0.9222473502159119
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,356347_701707,spoon,True,False,0.6276931762695312,0.0,True,False,0.6276931762695312
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,356424_350039,car,False,False,0.0,0.0,False,False,0.0
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,356432_1115602,keyboard,False,False,0.0,0.0,False,False,0.0
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,357238_1463790,kite,True,False,0.8421278595924377,0.0,True,False,0.8421278595924377
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,357737_1369691,truck,False,False,0.0,0.0,False,False,0.0
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,357816_2075251,umbrella,True,False,0.6535183787345886,0.0,True,False,0.6535183787345886
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,358525_1101133,laptop,True,False,0.8592278361320496,0.0,True,False,0.8592278361320496
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,359677_439308,person,True,False,0.6669722199440002,0.0,True,False,0.6669722199440002
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,360960_281295,umbrella,True,False,0.8962392807006836,0.0,True,False,0.8962392807006836
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,362716_445496,person,True,False,0.896479606628418,0.0,True,False,0.896479606628418
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,363840_1116316,keyboard,True,False,0.8812872171401978,0.0,True,False,0.8812872171401978
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,36539_616108,snowboard,False,True,0.0,0.6328914761543274,False,True,-0.6328914761543274
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,367195_115785,couch,True,False,0.6809605360031128,0.0,True,False,0.6809605360031128
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,368294_1672238,scissors,False,False,0.0,0.0,False,False,0.0
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,368684_1098364,laptop,True,False,0.7527506947517395,0.0,True,False,0.7527506947517395
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,369751_271103,stop sign,True,False,0.877281904220581,0.0,True,False,0.877281904220581
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,372260_334068,clock,True,False,0.6722061634063721,0.0,True,False,0.6722061634063721
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,372317_365697,bus,True,False,0.8755159378051758,0.0,True,False,0.8755159378051758
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,372577_656457,tennis racket,True,False,0.8004107475280762,0.0,True,False,0.8004107475280762
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,376206_647571,surfboard,False,False,0.0,0.0,False,False,0.0
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,376365_1509052,cup,False,False,0.0,0.0,False,False,0.0
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,37670_1968053,toilet,True,False,0.7317488789558411,0.0,True,False,0.7317488789558411
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,37751_1415059,backpack,False,False,0.0,0.0,False,False,0.0
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,378244_451428,person,True,False,0.8218551278114319,0.0,True,False,0.8218551278114319
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,382696_332851,refrigerator,True,False,0.8333046436309814,0.0,True,False,0.8333046436309814
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,383443_34111,tv,True,False,0.7637401819229126,0.0,True,False,0.7637401819229126
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,383606_425989,person,True,True,0.7859224081039429,0.6345577239990234,True,True,0.15136468410491943
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,384136_1188212,hair drier,False,False,0.0,0.0,False,False,0.0
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,3845_669817,cup,True,False,0.8022737503051758,0.0,True,False,0.8022737503051758
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,385029_709642,bowl,True,False,0.7360990047454834,0.0,True,False,0.7360990047454834
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,385205_1061960,carrot,False,False,0.0,0.0,False,False,0.0
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,389197_651290,surfboard,True,False,0.8023301362991333,0.0,True,False,0.8023301362991333
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,391140_490947,person,True,False,0.8943300247192383,0.0,True,False,0.8943300247192383
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,391722_1964578,dining table,False,False,0.0,0.0,False,False,0.0
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,393569_1644207,sink,True,False,0.7464323043823242,0.0,True,False,0.7464323043823242
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,39551_654812,tennis racket,True,False,0.7093170881271362,0.0,True,False,0.7093170881271362
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,396518_176752,boat,False,False,0.0,0.0,False,False,0.0
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,398438_696258,knife,True,False,0.719696581363678,0.0,True,False,0.719696581363678
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,39914_623513,kite,False,False,0.0,0.0,False,False,0.0
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,40036_2129070,potted plant,False,False,0.0,0.0,False,False,0.0
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,40083_103807,chair,True,False,0.6189140677452087,0.0,True,False,0.6189140677452087
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,401446_444102,person,True,False,0.8291840553283691,0.0,True,False,0.8291840553283691
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,405970_20600,potted plant,False,False,0.0,0.0,False,False,0.0
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,408120_1713625,person,True,False,0.7843537926673889,0.0,True,False,0.7843537926673889
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,408696_1095844,toilet,False,False,0.0,0.0,False,False,0.0
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,409630_1971759,mouse,True,False,0.8744890689849854,0.0,True,False,0.8744890689849854
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,410880_578658,bench,False,False,0.0,0.0,False,False,0.0
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,415194_1129859,sink,False,False,0.0,0.0,False,False,0.0
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,415716_1627250,laptop,False,False,0.0,0.0,False,False,0.0
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,415882_491013,person,True,False,0.6049275398254395,0.0,True,False,0.6049275398254395
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,416170_1605659,potted plant,False,False,0.0,0.0,False,False,0.0
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,420840_419721,dining table,True,False,0.6725790500640869,0.0,True,False,0.6725790500640869
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,423506_1504681,cup,False,False,0.0,0.0,False,False,0.0
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,424521_643700,skateboard,True,False,0.7625797986984253,0.0,True,False,0.7625797986984253
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,424975_1809492,stop sign,False,False,0.0,0.0,False,False,0.0
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,426203_640333,skateboard,True,False,0.8387926816940308,0.0,True,False,0.8387926816940308
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,426376_461619,person,True,False,0.8218792080879211,0.0,True,False,0.8218792080879211
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,426795_478135,person,True,False,0.8553890585899353,0.0,True,False,0.8553890585899353
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,428111_2168217,bicycle,False,False,0.0,0.0,False,False,0.0
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,428867_1622327,dining table,False,False,0.0,0.0,False,False,0.0
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,429718_169981,train,True,False,0.8641308546066284,0.0,True,False,0.8641308546066284
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,430048_1348963,car,False,False,0.0,0.0,False,False,0.0
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,430056_1117016,keyboard,False,False,0.0,0.0,False,False,0.0
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,430871_418340,parking meter,True,False,0.842373251914978,0.0,True,False,0.842373251914978
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,430961_636130,baseball glove,True,False,0.7575332522392273,0.0,True,False,0.7575332522392273
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,431693_440697,person,True,False,0.8935067057609558,0.0,True,False,0.8935067057609558
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,432553_127156,bicycle,False,False,0.0,0.0,False,False,0.0
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,434204_639762,skateboard,True,False,0.6166393160820007,0.0,True,False,0.6166393160820007
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,435205_1161329,teddy bear,True,False,0.8608623147010803,0.0,True,False,0.8608623147010803
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,435880_291063,couch,False,False,0.0,0.0,False,False,0.0
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,437331_653753,surfboard,False,False,0.0,0.0,False,False,0.0
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,438862_301185,sports ball,True,False,0.8911651372909546,0.0,True,False,0.8911651372909546
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,438876_303285,sports ball,True,False,0.8167070746421814,0.0,True,False,0.8167070746421814
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,439426_1078943,donut,True,False,0.7795111536979675,0.0,True,False,0.7795111536979675
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,440617_171098,train,True,True,0.8703991770744324,0.6958370804786682,True,True,0.17456209659576416
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,441468_416562,fire hydrant,True,False,0.8508807420730591,0.0,True,False,0.8508807420730591
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,441586_245321,motorcycle,False,False,0.0,0.0,False,False,0.0
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,442480_394571,truck,False,False,0.0,0.0,False,False,0.0
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,443426_1580357,chair,False,False,0.0,0.0,False,False,0.0
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,443969_284804,umbrella,False,False,0.0,0.0,False,False,0.0
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,445722_1423178,backpack,False,False,0.0,0.0,False,False,0.0
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,447314_621904,kite,True,False,0.7023590207099915,0.0,True,False,0.7023590207099915
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,447465_620656,snowboard,False,False,0.0,0.0,False,False,0.0
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,449190_669853,cup,False,False,0.0,0.0,False,False,0.0
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,449909_430546,person,True,False,0.8907204866409302,0.0,True,False,0.8907204866409302
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,452793_1135682,sink,False,False,0.0,0.0,False,False,0.0
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,453302_332751,refrigerator,True,False,0.8466169238090515,0.0,True,False,0.8466169238090515
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,453634_1132158,sink,False,False,0.0,0.0,False,False,0.0
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,455716_1835887,handbag,False,False,0.0,0.0,False,False,0.0
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,456143_713654,bowl,False,False,0.0,0.0,False,False,0.0
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,456394_151275,motorcycle,True,False,0.8559098243713379,0.0,True,False,0.8559098243713379
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,45728_1519299,fork,False,False,0.0,0.0,False,False,0.0
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,457559_305954,sports ball,True,False,0.8882660865783691,0.0,True,False,0.8882660865783691
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,459272_322564,cell phone,True,False,0.6598166823387146,0.0,True,False,0.6598166823387146
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,459662_2123932,chair,False,False,0.0,0.0,False,False,0.0
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,46048_2205276,person,True,False,0.6372238397598267,0.0,True,False,0.6372238397598267
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,461009_1047311,apple,True,False,0.6139609217643738,0.0,True,False,0.6139609217643738
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,462371_672555,cup,False,False,0.0,0.0,False,False,0.0
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,462643_1725788,person,False,False,0.0,0.0,False,False,0.0
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,46378_36309,bird,False,False,0.0,0.0,False,False,0.0
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,463918_1953736,potted plant,True,False,0.6036979556083679,0.0,True,False,0.6036979556083679
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,46497_175710,boat,False,False,0.0,0.0,False,False,0.0
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,465549_2131988,dining table,False,False,0.0,0.0,False,False,0.0
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,465675_1197909,truck,False,False,0.0,0.0,False,False,0.0
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,468925_1877452,cup,True,False,0.7393200993537903,0.0,True,False,0.7393200993537903
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,47010_1820143,cow,False,False,0.0,0.0,False,False,0.0
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,47121_713577,bowl,False,False,0.0,0.0,False,False,0.0
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,473118_125429,bicycle,True,False,0.7766221165657043,0.0,True,False,0.7766221165657043
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,473406_454237,person,True,False,0.8893673419952393,0.0,True,False,0.8893673419952393
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,473821_712802,bowl,True,False,0.6046859622001648,0.0,True,False,0.6046859622001648
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,473869_1529282,spoon,False,False,0.0,0.0,False,False,0.0
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,474039_466727,person,True,False,0.8288832306861877,0.0,True,False,0.8288832306861877
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,475064_1080270,donut,True,False,0.7927442789077759,0.0,True,False,0.7927442789077759
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,475484_418347,parking meter,False,False,0.0,0.0,False,False,0.0
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,47585_1441608,tie,False,False,0.0,0.0,False,False,0.0
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,476119_640925,skateboard,True,False,0.7957616448402405,0.0,True,False,0.7957616448402405
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,476215_184586,person,True,False,0.7401493787765503,0.0,True,False,0.7401493787765503
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,478136_1622756,dining table,False,False,0.0,0.0,False,False,0.0
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,478393_1161184,teddy bear,True,False,0.7735270857810974,0.0,True,False,0.7735270857810974
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,4795_48855,cat,True,False,0.7374413013458252,0.0,True,False,0.7374413013458252
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,481567_148596,motorcycle,True,False,0.817835807800293,0.0,True,False,0.817835807800293
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,485972_692166,fork,True,False,0.8936581015586853,0.0,True,False,0.8936581015586853
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,487583_1505148,cup,True,False,0.8006395697593689,0.0,True,False,0.8006395697593689
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,489014_1967,dog,True,False,0.717103123664856,0.0,True,False,0.717103123664856
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,489091_1136326,sink,False,False,0.0,0.0,False,False,0.0
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,48924_150495,motorcycle,True,False,0.8434381484985352,0.0,True,False,0.8434381484985352
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,489339_651795,surfboard,True,False,0.6500815153121948,0.0,True,False,0.6500815153121948
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,491130_618373,snowboard,True,False,0.8525884747505188,0.0,True,False,0.8525884747505188
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,491497_101073,chair,True,False,0.8223018050193787,0.0,True,False,0.8223018050193787
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,491683_54489,horse,True,False,0.7537782788276672,0.0,True,False,0.7537782788276672
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,492284_47317,cat,False,False,0.0,0.0,False,False,0.0
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,493442_1847776,skis,False,False,0.0,0.0,False,False,0.0
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,494869_3658,dog,True,False,0.6740622520446777,0.0,True,False,0.6740622520446777
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,495054_247287,airplane,True,False,0.8377829194068909,0.0,True,False,0.8377829194068909
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,497344_324057,cell phone,False,False,0.0,0.0,False,False,0.0
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,497628_314202,bed,True,False,0.6211789846420288,0.0,True,False,0.6211789846420288
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,498286_1369213,truck,False,False,0.0,0.0,False,False,0.0
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,499031_1041428,banana,True,False,0.6248708963394165,0.0,True,False,0.6248708963394165
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,500565_342254,toothbrush,True,False,0.7150912880897522,0.0,True,False,0.7150912880897522
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,50145_1167976,backpack,False,False,0.0,0.0,False,False,0.0
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,502737_1084421,cake,False,False,0.0,0.0,False,False,0.0
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,5060_1731118,person,True,False,0.855180561542511,0.0,True,False,0.855180561542511
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,506454_578807,bench,True,False,0.8822010159492493,0.0,True,False,0.8822010159492493
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,506933_328018,cell phone,True,False,0.829330563545227,0.0,True,False,0.829330563545227
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,508602_38591,bird,True,False,0.8632813096046448,0.0,True,False,0.8632813096046448
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,509131_1912948,orange,True,False,0.686385452747345,0.0,True,False,0.686385452747345
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,509699_29627,tv,False,False,0.0,0.0,False,False,0.0
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,510095_514270,person,True,False,0.8583464622497559,0.0,True,False,0.8583464622497559
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,513041_391246,dining table,True,False,0.6101361513137817,0.0,True,False,0.6101361513137817
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,513580_255898,person,True,False,0.745265781879425,0.0,True,False,0.745265781879425
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,514376_166497,bus,True,False,0.715458333492279,0.0,True,False,0.715458333492279
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,514797_620965,kite,True,False,0.7361932992935181,0.0,True,False,0.7361932992935181
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,515025_79417,bottle,False,False,0.0,0.0,False,False,0.0
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,515579_1395416,bench,False,False,0.0,0.0,False,False,0.0
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,516916_381710,chair,True,False,0.8736058473587036,0.0,True,False,0.8736058473587036
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,519764_51771,cat,True,False,0.6880048513412476,0.0,True,False,0.6880048513412476
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,520009_163111,bus,True,False,0.83343905210495,0.0,True,False,0.83343905210495
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,520871_685651,fork,False,False,0.0,0.0,False,False,0.0
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,521052_364000,car,True,False,0.7103925943374634,0.0,True,False,0.7103925943374634
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,521956_443044,person,True,False,0.9341868162155151,0.0,True,False,0.9341868162155151
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,522393_179636,boat,True,True,0.8216354846954346,0.856037437915802,True,True,-0.03440195322036743
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,527750_1123814,oven,False,False,0.0,0.0,False,False,0.0
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,529762_662198,wine glass,True,False,0.8151404857635498,0.0,True,False,0.8151404857635498
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,530061_382382,chair,True,False,0.7290897965431213,0.0,True,False,0.7290897965431213
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,530854_1221208,person,True,False,0.6006022691726685,0.0,True,False,0.6006022691726685
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,532690_98156,couch,True,False,0.6281855702400208,0.0,True,False,0.6281855702400208
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,532761_99358,couch,True,False,0.8947268128395081,0.0,True,False,0.8947268128395081
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,535253_1041540,banana,True,False,0.6906928420066833,0.0,True,False,0.6906928420066833
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,53529_14008,dog,True,False,0.7189902663230896,0.0,True,False,0.7189902663230896
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,535306_430933,person,True,False,0.8695809245109558,0.0,True,False,0.8695809245109558
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,536947_1369137,truck,False,False,0.0,0.0,False,False,0.0
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,537991_189976,person,True,False,0.869567334651947,0.0,True,False,0.869567334651947
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,541634_709970,bowl,True,False,0.8053345680236816,0.0,True,False,0.8053345680236816
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,54164_650569,surfboard,True,False,0.6266531348228455,0.0,True,False,0.6266531348228455
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,544519_342194,toothbrush,True,False,0.6373742818832397,0.0,True,False,0.6373742818832397
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,545219_166867,bus,True,False,0.8763450384140015,0.0,True,False,0.8763450384140015
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,546829_6247,dog,True,False,0.8586522936820984,0.0,True,False,0.8586522936820984
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,549674_1502086,cup,True,False,0.6942649483680725,0.0,True,False,0.6942649483680725
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,550714_1041530,banana,True,False,0.7883135080337524,0.0,True,False,0.7883135080337524
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,551215_660482,tennis racket,False,False,0.0,0.0,False,False,0.0
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,551804_454709,person,True,False,0.8843278884887695,0.0,True,False,0.8843278884887695
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,552775_2141039,refrigerator,False,False,0.0,0.0,False,False,0.0
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,553990_187448,person,True,False,0.7919394969940186,0.0,True,False,0.7919394969940186
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,554735_1071468,pizza,True,False,0.721774160861969,0.0,True,False,0.721774160861969
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,557916_1160898,teddy bear,True,False,0.842477560043335,0.0,True,False,0.842477560043335
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,559160_637840,skateboard,True,False,0.8651290535926819,0.0,True,False,0.8651290535926819
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,55950_457009,person,True,False,0.8779745697975159,0.0,True,False,0.8779745697975159
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,559513_687555,fork,True,False,0.7230543494224548,0.0,True,False,0.7230543494224548
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,559547_1470456,baseball glove,False,False,0.0,0.0,False,False,0.0
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,559707_685829,fork,True,False,0.8204808235168457,0.0,True,False,0.8204808235168457
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,559956_1180006,handbag,False,False,0.0,0.0,False,False,0.0
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,5600_701708,spoon,False,False,0.0,0.0,False,False,0.0
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,560178_441419,person,True,False,0.7494863271713257,0.0,True,False,0.7494863271713257
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,560279_1487132,bottle,False,False,0.0,0.0,False,False,0.0
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,560880_13725,dog,False,False,0.0,0.0,False,False,0.0
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,561256_480587,person,True,False,0.8957647681236267,0.0,True,False,0.8957647681236267
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,56127_1646725,refrigerator,False,False,0.0,0.0,False,False,0.0
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,561366_1116502,keyboard,False,False,0.0,0.0,False,False,0.0
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,562448_365541,bus,True,False,0.8775596618652344,0.0,True,False,0.8775596618652344
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,562843_1158195,scissors,True,False,0.8106486797332764,0.0,True,False,0.8106486797332764
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,563281_460567,person,True,False,0.799389660358429,0.0,True,False,0.799389660358429
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,566282_354980,car,True,False,0.6793350577354431,0.0,True,False,0.6793350577354431
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,566524_172455,train,True,False,0.7751684188842773,0.0,True,False,0.7751684188842773
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,566758_132867,car,False,False,0.0,0.0,False,False,0.0
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,568981_1163956,backpack,False,False,0.0,0.0,False,False,0.0
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,570736_1129884,sink,False,False,0.0,0.0,False,False,0.0
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,570782_2136161,remote,False,False,0.0,0.0,False,False,0.0
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,57149_172485,train,True,False,0.7561932802200317,0.0,True,False,0.7561932802200317
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,576566_451097,person,True,False,0.7866220474243164,0.0,True,False,0.7866220474243164
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,576654_1855595,kite,True,False,0.7824380993843079,0.0,True,False,0.7824380993843079
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,577735_18950,potted plant,False,False,0.0,0.0,False,False,0.0
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,579321_203166,person,True,False,0.7288147807121277,0.0,True,False,0.7288147807121277
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,581206_458653,person,True,False,0.6481873989105225,0.0,True,False,0.6481873989105225
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,58393_576900,bench,True,False,0.9429802298545837,0.0,True,False,0.9429802298545837
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,61471_1097222,toilet,False,False,0.0,0.0,False,False,0.0
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,61747_447752,person,True,False,0.8523737192153931,0.0,True,False,0.8523737192153931
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,62554_1058001,broccoli,True,False,0.621884286403656,0.0,True,False,0.621884286403656
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,63154_1743914,person,True,False,0.6870351433753967,0.0,True,False,0.6870351433753967
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,63602_1879608,cup,True,False,0.7571871876716614,0.0,True,False,0.7571871876716614
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,64868_14322,dog,False,False,0.0,0.0,False,False,0.0
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,65485_10176,dog,False,False,0.0,0.0,False,False,0.0
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,6771_327924,cell phone,False,False,0.0,0.0,False,False,0.0
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,68765_2195206,mouse,True,False,0.8776513934135437,0.0,True,False,0.8776513934135437
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,68833_105777,chair,True,False,0.7666750550270081,0.0,True,False,0.7666750550270081
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,69138_2171754,truck,True,False,0.6115871071815491,0.0,True,False,0.6115871071815491
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,70048_663341,wine glass,True,False,0.7070147395133972,0.0,True,False,0.7070147395133972
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,70229_465032,person,True,False,0.7713148593902588,0.0,True,False,0.7713148593902588
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,70774_148611,motorcycle,True,False,0.8474218845367432,0.0,True,False,0.8474218845367432
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,71877_495154,person,True,False,0.90785813331604,0.0,True,False,0.90785813331604
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,73153_484844,person,True,False,0.8818826675415039,0.0,True,False,0.8818826675415039
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,7386_1796598,truck,False,False,0.0,0.0,False,False,0.0
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,76416_325906,cell phone,False,False,0.0,0.0,False,False,0.0
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,76417_12379,dog,True,False,0.7737765908241272,0.0,True,False,0.7737765908241272
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,78032_1801107,boat,False,False,0.0,0.0,False,False,0.0
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,78426_2099016,cup,True,False,0.6711786985397339,0.0,True,False,0.6711786985397339
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,78915_657839,tennis racket,True,False,0.799298107624054,0.0,True,False,0.799298107624054
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,7977_642337,skateboard,True,False,0.8114950656890869,0.0,True,False,0.8114950656890869
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,80153_195510,person,True,False,0.8508773446083069,0.0,True,False,0.8508773446083069
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,82696_206218,person,False,False,0.0,0.0,False,False,0.0
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,82765_1100758,laptop,True,False,0.7737230658531189,0.0,True,False,0.7737230658531189
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,84362_1932147,chair,False,False,0.0,0.0,False,False,0.0
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,84492_1397398,bench,False,False,0.0,0.0,False,False,0.0
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,84674_1137165,book,False,False,0.0,0.0,False,False,0.0
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,85329_555133,person,True,False,0.8805837631225586,0.0,True,False,0.8805837631225586
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,8690_2068643,sheep,False,False,0.0,0.0,False,False,0.0
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,89296_630974,baseball bat,True,False,0.6443440318107605,0.0,True,False,0.6443440318107605
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,90003_604764,frisbee,True,False,0.8041625022888184,0.0,True,False,0.8041625022888184
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,90956_459010,person,True,False,0.6754814386367798,0.0,True,False,0.6754814386367798
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,92177_1086657,cake,True,False,0.7733542919158936,0.0,True,False,0.7733542919158936
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,93261_625889,kite,True,False,0.756344199180603,0.0,True,False,0.756344199180603
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,97022_1128510,toaster,True,False,0.6284787654876709,0.0,True,False,0.6284787654876709
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,99054_1369166,truck,False,False,0.0,0.0,False,False,0.0

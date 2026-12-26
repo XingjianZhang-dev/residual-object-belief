@@ -1,0 +1,782 @@
+{
+  "seed": 20261225,
+  "bootstrap": 5000,
+  "models": {
+    "qwen25vl7b": {
+      "complete": true,
+      "generation_score_agreement": 0.995049504950495,
+      "prompts": {
+        "evidence_strict": {
+          "far_all_objects|all_images": {
+            "mean": 0.5995420585664202,
+            "ci95": [
+              0.46432723666760206,
+              0.7382484610306782
+            ],
+            "images": 756,
+            "objects": 1241
+          },
+          "far_all_objects|persisting": {
+            "mean": 2.691524211447037,
+            "ci95": [
+              1.8339279485579154,
+              3.5843694800761208
+            ],
+            "images": 67,
+            "objects": 92
+          },
+          "far_subset500|all_images": {
+            "mean": 0.6009706570729676,
+            "ci95": [
+              0.334993229103168,
+              0.8952029063972514
+            ],
+            "images": 190,
+            "objects": 323
+          },
+          "adjacent|all_images": {
+            "mean": 0.29045847198220226,
+            "ci95": [
+              0.16926886586741596,
+              0.4232127333868764
+            ],
+            "images": 608,
+            "objects": 1043
+          },
+          "adjacent|persisting": {
+            "mean": 1.4901545030850891,
+            "ci95": [
+              0.662598915133916,
+              2.4212976410033855
+            ],
+            "images": 47,
+            "objects": 64
+          },
+          "adjacent|not_persisting": {
+            "mean": 0.18994917882384987,
+            "ci95": [
+              0.08036620701789127,
+              0.302714483915159
+            ],
+            "images": 561,
+            "objects": 979
+          },
+          "far_same_objects|all_images": {
+            "mean": 0.3537950044108137,
+            "ci95": [
+              0.2285877010457421,
+              0.49198572515091815
+            ],
+            "images": 530,
+            "objects": 868
+          },
+          "far_same_objects|persisting": {
+            "mean": 1.7478353712293835,
+            "ci95": [
+              0.7682635617052388,
+              2.7984951789562516
+            ],
+            "images": 39,
+            "objects": 52
+          },
+          "far_minus_adjacent|all_images": {
+            "mean": 0.038642688021755536,
+            "ci95": [
+              -0.031080581294808358,
+              0.1122633436565879
+            ],
+            "images": 530,
+            "objects": 868
+          },
+          "far_minus_adjacent|persisting": {
+            "mean": 0.36850784986447066,
+            "ci95": [
+              0.060886481888273836,
+              0.7137559393532256
+            ],
+            "images": 39,
+            "objects": 52
+          },
+          "images_persisting_with_adjacent": 47,
+          "objects_with_adjacent": 1043
+        },
+        "neutral": {
+          "far_all_objects|all_images": {
+            "mean": 0.794932486188595,
+            "ci95": [
+              0.6299325832618198,
+              0.9624032043856557
+            ],
+            "images": 756,
+            "objects": 1241
+          },
+          "far_all_objects|persisting": {
+            "mean": 3.2503582058010156,
+            "ci95": [
+              2.560431938815761,
+              3.949068550290287
+            ],
+            "images": 111,
+            "objects": 157
+          },
+          "far_subset500|all_images": {
+            "mean": 0.8910502796364308,
+            "ci95": [
+              0.5712864854054941,
+              1.2379971012722577
+            ],
+            "images": 190,
+            "objects": 323
+          },
+          "adjacent|all_images": {
+            "mean": 0.4160544723496401,
+            "ci95": [
+              0.27003644921800546,
+              0.5694903060685572
+            ],
+            "images": 608,
+            "objects": 1043
+          },
+          "adjacent|persisting": {
+            "mean": 1.917958196004232,
+            "ci95": [
+              1.1229239030111404,
+              2.782905619712103
+            ],
+            "images": 70,
+            "objects": 96
+          },
+          "adjacent|not_persisting": {
+            "mean": 0.22063948971800185,
+            "ci95": [
+              0.09690748983831568,
+              0.34622542009709845
+            ],
+            "images": 538,
+            "objects": 947
+          },
+          "far_same_objects|all_images": {
+            "mean": 0.4777960783709092,
+            "ci95": [
+              0.32565757802333184,
+              0.6407505969286464
+            ],
+            "images": 530,
+            "objects": 868
+          },
+          "far_same_objects|persisting": {
+            "mean": 2.185107840432061,
+            "ci95": [
+              1.3491035985946656,
+              3.1186797246668028
+            ],
+            "images": 60,
+            "objects": 82
+          },
+          "far_minus_adjacent|all_images": {
+            "mean": 0.03562321142794736,
+            "ci95": [
+              -0.03458164224905966,
+              0.10579384515284769
+            ],
+            "images": 530,
+            "objects": 868
+          },
+          "far_minus_adjacent|persisting": {
+            "mean": 0.26732900937398274,
+            "ci95": [
+              0.009970213572184248,
+              0.5795000362396235
+            ],
+            "images": 60,
+            "objects": 82
+          },
+          "images_persisting_with_adjacent": 70,
+          "objects_with_adjacent": 1043
+        }
+      }
+    },
+    "llava_ov7b": {
+      "complete": true,
+      "generation_score_agreement": 0.995049504950495,
+      "prompts": {
+        "evidence_strict": {
+          "far_all_objects|all_images": {
+            "mean": 0.22475091798926033,
+            "ci95": [
+              0.15815492132208234,
+              0.29216779479644467
+            ],
+            "images": 756,
+            "objects": 1241
+          },
+          "far_all_objects|persisting": {
+            "mean": 0.8343693666177002,
+            "ci95": [
+              0.6041326894457378,
+              1.0656856311421816
+            ],
+            "images": 147,
+            "objects": 197
+          },
+          "far_subset500|all_images": {
+            "mean": 0.2860984561078829,
+            "ci95": [
+              0.1698201659548352,
+              0.41027308845778954
+            ],
+            "images": 190,
+            "objects": 323
+          },
+          "adjacent|all_images": {
+            "mean": 0.10677166768881112,
+            "ci95": [
+              0.04320171282765959,
+              0.1710221847370205
+            ],
+            "images": 608,
+            "objects": 1043
+          },
+          "adjacent|persisting": {
+            "mean": 0.38417140792750715,
+            "ci95": [
+              0.09818842343564303,
+              0.6529092101930822
+            ],
+            "images": 106,
+            "objects": 148
+          },
+          "adjacent|not_persisting": {
+            "mean": 0.04819722054677572,
+            "ci95": [
+              -0.007468883392368,
+              0.09979373511165608
+            ],
+            "images": 502,
+            "objects": 895
+          },
+          "far_same_objects|all_images": {
+            "mean": 0.12450841050263685,
+            "ci95": [
+              0.06232794965088243,
+              0.1891628200333073
+            ],
+            "images": 530,
+            "objects": 868
+          },
+          "far_same_objects|persisting": {
+            "mean": 0.5066313726500371,
+            "ci95": [
+              0.26921200017347985,
+              0.7613651220943763
+            ],
+            "images": 93,
+            "objects": 123
+          },
+          "far_minus_adjacent|all_images": {
+            "mean": 0.02299713765407401,
+            "ci95": [
+              -0.016097573455774557,
+              0.06381753613963816
+            ],
+            "images": 530,
+            "objects": 868
+          },
+          "far_minus_adjacent|persisting": {
+            "mean": 0.20393673407988738,
+            "ci95": [
+              0.04974708557128906,
+              0.3829336215945554
+            ],
+            "images": 93,
+            "objects": 123
+          },
+          "images_persisting_with_adjacent": 106,
+          "objects_with_adjacent": 1043
+        },
+        "neutral": {
+          "far_all_objects|all_images": {
+            "mean": 0.26597257283989983,
+            "ci95": [
+              0.1950418609778687,
+              0.33654940735796207
+            ],
+            "images": 756,
+            "objects": 1241
+          },
+          "far_all_objects|persisting": {
+            "mean": 0.8022249318785585,
+            "ci95": [
+              0.6107373942538619,
+              1.0082539825475372
+            ],
+            "images": 177,
+            "objects": 240
+          },
+          "far_subset500|all_images": {
+            "mean": 0.3130800147044629,
+            "ci95": [
+              0.1851907422423064,
+              0.4407509540346331
+            ],
+            "images": 190,
+            "objects": 323
+          },
+          "adjacent|all_images": {
+            "mean": 0.14571150226600985,
+            "ci95": [
+              0.07071951159819924,
+              0.21712127988835922
+            ],
+            "images": 608,
+            "objects": 1043
+          },
+          "adjacent|persisting": {
+            "mean": 0.45647143085489594,
+            "ci95": [
+              0.21920428460882618,
+              0.701400034187376
+            ],
+            "images": 129,
+            "objects": 180
+          },
+          "adjacent|not_persisting": {
+            "mean": 0.062020415025996686,
+            "ci95": [
+              -0.0031346942879363028,
+              0.12513166183007499
+            ],
+            "images": 479,
+            "objects": 863
+          },
+          "far_same_objects|all_images": {
+            "mean": 0.1716351869485449,
+            "ci95": [
+              0.10080108724443025,
+              0.24515165234890185
+            ],
+            "images": 530,
+            "objects": 868
+          },
+          "far_same_objects|persisting": {
+            "mean": 0.5357735951741537,
+            "ci95": [
+              0.32225549297056333,
+              0.753935988191245
+            ],
+            "images": 115,
+            "objects": 154
+          },
+          "far_minus_adjacent|all_images": {
+            "mean": 0.029544889504911655,
+            "ci95": [
+              -0.00953798433284125,
+              0.0684933468333687
+            ],
+            "images": 530,
+            "objects": 868
+          },
+          "far_minus_adjacent|persisting": {
+            "mean": 0.13891282841779187,
+            "ci95": [
+              0.016700523003287938,
+              0.278692889628203
+            ],
+            "images": 115,
+            "objects": 154
+          },
+          "images_persisting_with_adjacent": 129,
+          "objects_with_adjacent": 1043
+        }
+      }
+    },
+    "internvl35_8b": {
+      "complete": true,
+      "generation_score_agreement": 0.9851485148514851,
+      "prompts": {
+        "evidence_strict": {
+          "far_all_objects|all_images": {
+            "mean": 0.618135129054848,
+            "ci95": [
+              0.4680212923313975,
+              0.7710626787968444
+            ],
+            "images": 756,
+            "objects": 1241
+          },
+          "far_all_objects|persisting": {
+            "mean": 1.7777989606470999,
+            "ci95": [
+              1.3302859108226133,
+              2.2581656937657497
+            ],
+            "images": 183,
+            "objects": 287
+          },
+          "far_subset500|all_images": {
+            "mean": 0.49279831204298846,
+            "ci95": [
+              0.2235472032237073,
+              0.7861638232139915
+            ],
+            "images": 190,
+            "objects": 323
+          },
+          "adjacent|all_images": {
+            "mean": 0.3423892397081842,
+            "ci95": [
+              0.20191575451876187,
+              0.48367653750897743
+            ],
+            "images": 608,
+            "objects": 1043
+          },
+          "adjacent|persisting": {
+            "mean": 0.7443521924177118,
+            "ci95": [
+              0.2859824307381161,
+              1.2237766569138946
+            ],
+            "images": 132,
+            "objects": 214
+          },
+          "adjacent|not_persisting": {
+            "mean": 0.23092052172991184,
+            "ci95": [
+              0.10379746512315964,
+              0.35905467468149516
+            ],
+            "images": 476,
+            "objects": 829
+          },
+          "far_same_objects|all_images": {
+            "mean": 0.3770214930948793,
+            "ci95": [
+              0.2440880223391619,
+              0.5169038613545891
+            ],
+            "images": 530,
+            "objects": 868
+          },
+          "far_same_objects|persisting": {
+            "mean": 0.8616893305306104,
+            "ci95": [
+              0.4843842855260616,
+              1.2607808195448469
+            ],
+            "images": 116,
+            "objects": 187
+          },
+          "far_minus_adjacent|all_images": {
+            "mean": 0.06033044449759658,
+            "ci95": [
+              -0.03100254452489171,
+              0.1546691830562381
+            ],
+            "images": 530,
+            "objects": 868
+          },
+          "far_minus_adjacent|persisting": {
+            "mean": 0.1588848450435728,
+            "ci95": [
+              -0.0649377477501805,
+              0.4068556326885463
+            ],
+            "images": 116,
+            "objects": 187
+          },
+          "images_persisting_with_adjacent": 132,
+          "objects_with_adjacent": 1043
+        },
+        "neutral": {
+          "far_all_objects|all_images": {
+            "mean": 0.5943546094111094,
+            "ci95": [
+              0.44260995368813555,
+              0.7505050692495612
+            ],
+            "images": 756,
+            "objects": 1241
+          },
+          "far_all_objects|persisting": {
+            "mean": 1.2785435881962486,
+            "ci95": [
+              0.9846817576277543,
+              1.580814336133633
+            ],
+            "images": 331,
+            "objects": 529
+          },
+          "far_subset500|all_images": {
+            "mean": 0.5521511459589602,
+            "ci95": [
+              0.3002728773215062,
+              0.8353802934639035
+            ],
+            "images": 190,
+            "objects": 323
+          },
+          "adjacent|all_images": {
+            "mean": 0.31154674653122594,
+            "ci95": [
+              0.18538448449028166,
+              0.44177067669561315
+            ],
+            "images": 608,
+            "objects": 1043
+          },
+          "adjacent|persisting": {
+            "mean": 0.6532168467362531,
+            "ci95": [
+              0.3828125787420529,
+              0.9381049064685458
+            ],
+            "images": 238,
+            "objects": 402
+          },
+          "adjacent|not_persisting": {
+            "mean": 0.09176976315610043,
+            "ci95": [
+              -0.020383906012182828,
+              0.19946384253373012
+            ],
+            "images": 370,
+            "objects": 641
+          },
+          "far_same_objects|all_images": {
+            "mean": 0.341291742016363,
+            "ci95": [
+              0.2148014222840843,
+              0.475402026848366
+            ],
+            "images": 530,
+            "objects": 868
+          },
+          "far_same_objects|persisting": {
+            "mean": 0.7306096071006152,
+            "ci95": [
+              0.4869005457906128,
+              1.0025419444187802
+            ],
+            "images": 221,
+            "objects": 360
+          },
+          "far_minus_adjacent|all_images": {
+            "mean": 0.05476462104571154,
+            "ci95": [
+              -0.02491789182141427,
+              0.14078928670871746
+            ],
+            "images": 530,
+            "objects": 868
+          },
+          "far_minus_adjacent|persisting": {
+            "mean": 0.12403423426043908,
+            "ci95": [
+              -0.011957558709845788,
+              0.273845050649842
+            ],
+            "images": 221,
+            "objects": 360
+          },
+          "images_persisting_with_adjacent": 238,
+          "objects_with_adjacent": 1043
+        }
+      }
+    },
+    "qwen3vl32b": {
+      "complete": true,
+      "generation_score_agreement": 1.0,
+      "prompts": {
+        "evidence_strict": {
+          "far_all_objects|all_images": {
+            "mean": 1.2060472265703106,
+            "ci95": [
+              0.9008621918465315,
+              1.5125494463068119
+            ],
+            "images": 756,
+            "objects": 1241
+          },
+          "far_all_objects|persisting": {
+            "mean": 0.7966344563647955,
+            "ci95": [
+              -0.44342946681109346,
+              2.0979858041050443
+            ],
+            "images": 66,
+            "objects": 96
+          },
+          "far_subset500|all_images": {
+            "mean": 1.4991950645223695,
+            "ci95": [
+              0.9360130333286977,
+              2.110315034961142
+            ],
+            "images": 190,
+            "objects": 323
+          },
+          "adjacent|all_images": {
+            "mean": 0.7407155130341736,
+            "ci95": [
+              0.46367110164367664,
+              1.026678916010243
+            ],
+            "images": 608,
+            "objects": 1043
+          },
+          "adjacent|persisting": {
+            "mean": 0.746277402018943,
+            "ci95": [
+              -0.6664981043129637,
+              2.362422977274621
+            ],
+            "images": 57,
+            "objects": 81
+          },
+          "adjacent|not_persisting": {
+            "mean": 0.740140145208163,
+            "ci95": [
+              0.4716702202929438,
+              1.0208382053821405
+            ],
+            "images": 551,
+            "objects": 962
+          },
+          "far_same_objects|all_images": {
+            "mean": 0.7434818798612428,
+            "ci95": [
+              0.45552275111654555,
+              1.0454261235408204
+            ],
+            "images": 530,
+            "objects": 868
+          },
+          "far_same_objects|persisting": {
+            "mean": 0.24168997225554092,
+            "ci95": [
+              -0.8802764125492261,
+              1.581358985278917
+            ],
+            "images": 46,
+            "objects": 62
+          },
+          "far_minus_adjacent|all_images": {
+            "mean": -0.007417931389615852,
+            "ci95": [
+              -0.18543418788410082,
+              0.1703975771613087
+            ],
+            "images": 530,
+            "objects": 868
+          },
+          "far_minus_adjacent|persisting": {
+            "mean": 0.08349831899007158,
+            "ci95": [
+              -0.7286172092824743,
+              0.9408814734306886
+            ],
+            "images": 46,
+            "objects": 62
+          },
+          "images_persisting_with_adjacent": 57,
+          "objects_with_adjacent": 1043
+        },
+        "neutral": {
+          "far_all_objects|all_images": {
+            "mean": 1.4281122967990028,
+            "ci95": [
+              1.1318348496624713,
+              1.7346687025300318
+            ],
+            "images": 756,
+            "objects": 1241
+          },
+          "far_all_objects|persisting": {
+            "mean": 2.941012558922753,
+            "ci95": [
+              2.2435323599007755,
+              3.689884168092194
+            ],
+            "images": 222,
+            "objects": 337
+          },
+          "far_subset500|all_images": {
+            "mean": 1.6155230960909683,
+            "ci95": [
+              1.0631963925421388,
+              2.231652429075169
+            ],
+            "images": 190,
+            "objects": 323
+          },
+          "adjacent|all_images": {
+            "mean": 0.8322670851285595,
+            "ci95": [
+              0.5487599430120579,
+              1.1342947120024645
+            ],
+            "images": 608,
+            "objects": 1043
+          },
+          "adjacent|persisting": {
+            "mean": 1.6534689000110754,
+            "ci95": [
+              0.9178407794434503,
+              2.4848547648015136
+            ],
+            "images": 151,
+            "objects": 237
+          },
+          "adjacent|not_persisting": {
+            "mean": 0.5609290675196758,
+            "ci95": [
+              0.2959811397788134,
+              0.8436579758853215
+            ],
+            "images": 457,
+            "objects": 806
+          },
+          "far_same_objects|all_images": {
+            "mean": 0.9037863805901686,
+            "ci95": [
+              0.5918699118073525,
+              1.203353880521029
+            ],
+            "images": 530,
+            "objects": 868
+          },
+          "far_same_objects|persisting": {
+            "mean": 1.650421356516743,
+            "ci95": [
+              0.8806517005952895,
+              2.516405918395142
+            ],
+            "images": 137,
+            "objects": 209
+          },
+          "far_minus_adjacent|all_images": {
+            "mean": 0.06857776552162045,
+            "ci95": [
+              -0.09333783064412655,
+              0.23471202950921707
+            ],
+            "images": 530,
+            "objects": 868
+          },
+          "far_minus_adjacent|persisting": {
+            "mean": 0.18889504267931562,
+            "ci95": [
+              -0.142408392887626,
+              0.5581654100812548
+            ],
+            "images": 137,
+            "objects": 209
+          },
+          "images_persisting_with_adjacent": 151,
+          "objects_with_adjacent": 1043
+        }
+      }
+    }
+  }
+}

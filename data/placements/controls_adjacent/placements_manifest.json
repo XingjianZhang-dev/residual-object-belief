@@ -1,0 +1,26 @@
+{
+  "purpose": "adjacency-matched controls; computed before any model output.",
+  "rows": 2000,
+  "rows_with_eligible_object": 1625,
+  "eligible_objects": 2977,
+  "valid_placements": 1043,
+  "rows_with_valid_placement": 608,
+  "invalid_reasons": {
+    "no_free_location": 1485,
+    "no_free_location_meeting_target": 232,
+    "no_location_with_equal_added_area": 217
+  },
+  "tolerance": 0.05,
+  "median_standardized_distance": 0.1934951118419521,
+  "median_relative_area_difference": 0.0,
+  "median_relative_overlap_difference": 0.017316017316017316,
+  "feature_scales_from": "placements/controls_statistics/placements_manifest.json",
+  "inputs_sha256": {
+    "rows_file": "a94378834847cc4d7480af6c40168e020e9486e5d10aa30a70aa66f3a540a9f8",
+    "ann_file": "e8c7f7908f1d7278341fae127d0da654f102f11bd7b21d8aeefa635b8c810b6f"
+  },
+  "python": "3.12.3",
+  "numpy": "2.3.2",
+  "seconds": 234.5,
+  "placements_sha256": "ae2f2fa957200d6578c3adf5a7df0063ac3a7506a7a2841346463a2bf3bcc9f1"
+}

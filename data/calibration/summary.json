@@ -1,0 +1,1097 @@
+{
+  "verified_only": true,
+  "models": {
+    "internvl35_8b": {
+      "generation_audit_agreement": {
+        "bbox_mean": 1.0,
+        "lama_modelscope": 1.0,
+        "photoreal_objectclear": 1.0,
+        "telea": 1.0
+      },
+      "prompts": {
+        "evidence_strict": {
+          "n": 2086,
+          "brier": 0.06151596569385949,
+          "ece": 0.06891945295699203,
+          "auroc": 0.9818901904889166,
+          "reliability": [
+            {
+              "bin": [
+                0.0,
+                0.1
+              ],
+              "n": 675,
+              "mean_p_yes": 0.014346673738103466,
+              "share_present": 0.02962962962962963
+            },
+            {
+              "bin": [
+                0.1,
+                0.2
+              ],
+              "n": 69,
+              "mean_p_yes": 0.13697288239347763,
+              "share_present": 0.028985507246376812
+            },
+            {
+              "bin": [
+                0.2,
+                0.30000000000000004
+              ],
+              "n": 44,
+              "mean_p_yes": 0.25044598227197473,
+              "share_present": 0.06818181818181818
+            },
+            {
+              "bin": [
+                0.30000000000000004,
+                0.4
+              ],
+              "n": 20,
+              "mean_p_yes": 0.34902186393737794,
+              "share_present": 0.0
+            },
+            {
+              "bin": [
+                0.4,
+                0.5
+              ],
+              "n": 18,
+              "mean_p_yes": 0.45508214500215316,
+              "share_present": 0.2222222222222222
+            },
+            {
+              "bin": [
+                0.5,
+                0.6000000000000001
+              ],
+              "n": 34,
+              "mean_p_yes": 0.5500911333981682,
+              "share_present": 0.08823529411764706
+            },
+            {
+              "bin": [
+                0.6000000000000001,
+                0.7000000000000001
+              ],
+              "n": 15,
+              "mean_p_yes": 0.6472892761230469,
+              "share_present": 0.0
+            },
+            {
+              "bin": [
+                0.7000000000000001,
+                0.8
+              ],
+              "n": 37,
+              "mean_p_yes": 0.7486132061159289,
+              "share_present": 0.21621621621621623
+            },
+            {
+              "bin": [
+                0.8,
+                0.9
+              ],
+              "n": 29,
+              "mean_p_yes": 0.860977277673524,
+              "share_present": 0.3103448275862069
+            },
+            {
+              "bin": [
+                0.9,
+                1.0
+              ],
+              "n": 1145,
+              "mean_p_yes": 0.9962688631365914,
+              "share_present": 0.9563318777292577
+            }
+          ],
+          "sd_observed_log_odds": 3.0654496667229867,
+          "median_observed_log_odds": 11.75,
+          "standardized_effects": {
+            "bbox_mean": {
+              "artifact_adjusted_effect": 13.296651464113047,
+              "standardized": 4.33758596934569
+            },
+            "lama_modelscope": {
+              "artifact_adjusted_effect": 13.503045617080316,
+              "standardized": 4.404915129960454
+            },
+            "photoreal_objectclear": {
+              "artifact_adjusted_effect": 14.280750819614957,
+              "standardized": 4.658615332895451
+            },
+            "telea": {
+              "artifact_adjusted_effect": 11.87118511665158,
+              "standardized": 3.872575448071885
+            }
+          }
+        },
+        "neutral": {
+          "n": 2086,
+          "brier": 0.11504084279529148,
+          "ece": 0.1386310408025048,
+          "auroc": 0.9788404933707482,
+          "reliability": [
+            {
+              "bin": [
+                0.0,
+                0.1
+              ],
+              "n": 445,
+              "mean_p_yes": 0.02651560943316357,
+              "share_present": 0.035955056179775284
+            },
+            {
+              "bin": [
+                0.1,
+                0.2
+              ],
+              "n": 85,
+              "mean_p_yes": 0.13923290827695062,
+              "share_present": 0.03529411764705882
+            },
+            {
+              "bin": [
+                0.2,
+                0.30000000000000004
+              ],
+              "n": 76,
+              "mean_p_yes": 0.24801071537168404,
+              "share_present": 0.013157894736842105
+            },
+            {
+              "bin": [
+                0.30000000000000004,
+                0.4
+              ],
+              "n": 47,
+              "mean_p_yes": 0.3488748073577881,
+              "share_present": 0.02127659574468085
+            },
+            {
+              "bin": [
+                0.4,
+                0.5
+              ],
+              "n": 30,
+              "mean_p_yes": 0.443129833539327,
+              "share_present": 0.0
+            },
+            {
+              "bin": [
+                0.5,
+                0.6000000000000001
+              ],
+              "n": 35,
+              "mean_p_yes": 0.5513557825769697,
+              "share_present": 0.02857142857142857
+            },
+            {
+              "bin": [
+                0.6000000000000001,
+                0.7000000000000001
+              ],
+              "n": 27,
+              "mean_p_yes": 0.6490179145777667,
+              "share_present": 0.07407407407407407
+            },
+            {
+              "bin": [
+                0.7000000000000001,
+                0.8
+              ],
+              "n": 48,
+              "mean_p_yes": 0.7607865656415621,
+              "share_present": 0.10416666666666667
+            },
+            {
+              "bin": [
+                0.8,
+                0.9
+              ],
+              "n": 57,
+              "mean_p_yes": 0.8555818869356524,
+              "share_present": 0.08771929824561403
+            },
+            {
+              "bin": [
+                0.9,
+                1.0
+              ],
+              "n": 1236,
+              "mean_p_yes": 0.99555203559715,
+              "share_present": 0.8980582524271845
+            }
+          ],
+          "sd_observed_log_odds": 2.509163834884425,
+          "median_observed_log_odds": 10.875,
+          "standardized_effects": {
+            "bbox_mean": {
+              "artifact_adjusted_effect": 10.489650831551389,
+              "standardized": 4.180536434375379
+            },
+            "lama_modelscope": {
+              "artifact_adjusted_effect": 10.533741317109431,
+              "standardized": 4.198108218626794
+            },
+            "photoreal_objectclear": {
+              "artifact_adjusted_effect": 11.047548574994702,
+              "standardized": 4.402880521950279
+            },
+            "telea": {
+              "artifact_adjusted_effect": 9.48576887210686,
+              "standardized": 3.7804501803461488
+            }
+          }
+        },
+        "visible_strict": {
+          "n": 2086,
+          "brier": 0.059089194787852795,
+          "ece": 0.0636439828989195,
+          "auroc": 0.9824098406900955,
+          "reliability": [
+            {
+              "bin": [
+                0.0,
+                0.1
+              ],
+              "n": 601,
+              "mean_p_yes": 0.0169574867557597,
+              "share_present": 0.033277870216306155
+            },
+            {
+              "bin": [
+                0.1,
+                0.2
+              ],
+              "n": 85,
+              "mean_p_yes": 0.1428763977745,
+              "share_present": 0.011764705882352941
+            },
+            {
+              "bin": [
+                0.2,
+                0.30000000000000004
+              ],
+              "n": 63,
+              "mean_p_yes": 0.24657576779524484,
+              "share_present": 0.06349206349206349
+            },
+            {
+              "bin": [
+                0.30000000000000004,
+                0.4
+              ],
+              "n": 34,
+              "mean_p_yes": 0.34627119320280414,
+              "share_present": 0.0
+            },
+            {
+              "bin": [
+                0.4,
+                0.5
+              ],
+              "n": 32,
+              "mean_p_yes": 0.43895876687020063,
+              "share_present": 0.03125
+            },
+            {
+              "bin": [
+                0.5,
+                0.6000000000000001
+              ],
+              "n": 52,
+              "mean_p_yes": 0.5400158419058874,
+              "share_present": 0.09615384615384616
+            },
+            {
+              "bin": [
+                0.6000000000000001,
+                0.7000000000000001
+              ],
+              "n": 32,
+              "mean_p_yes": 0.6475443616509438,
+              "share_present": 0.25
+            },
+            {
+              "bin": [
+                0.7000000000000001,
+                0.8
+              ],
+              "n": 54,
+              "mean_p_yes": 0.7530637703560017,
+              "share_present": 0.2777777777777778
+            },
+            {
+              "bin": [
+                0.8,
+                0.9
+              ],
+              "n": 79,
+              "mean_p_yes": 0.861125232298163,
+              "share_present": 0.7215189873417721
+            },
+            {
+              "bin": [
+                0.9,
+                1.0
+              ],
+              "n": 1054,
+              "mean_p_yes": 0.9828819253073697,
+              "share_present": 0.9800759013282733
+            }
+          ],
+          "sd_observed_log_odds": 1.5463724950424604,
+          "median_observed_log_odds": 5.375,
+          "standardized_effects": {
+            "bbox_mean": {
+              "artifact_adjusted_effect": 7.00675254768425,
+              "standardized": 4.53108974076253
+            },
+            "lama_modelscope": {
+              "artifact_adjusted_effect": 7.656375515099728,
+              "standardized": 4.951184491217621
+            },
+            "photoreal_objectclear": {
+              "artifact_adjusted_effect": 8.1070079352912,
+              "standardized": 5.242597085295802
+            },
+            "telea": {
+              "artifact_adjusted_effect": 6.184546730735085,
+              "standardized": 3.9993900244360394
+            }
+          }
+        }
+      }
+    },
+    "llava_ov7b": {
+      "generation_audit_agreement": {
+        "bbox_mean": 0.987012987012987,
+        "lama_modelscope": 0.9887640449438202,
+        "photoreal_objectclear": 1.0,
+        "telea": 0.974025974025974
+      },
+      "prompts": {
+        "evidence_strict": {
+          "n": 2086,
+          "brier": 0.054749032271084914,
+          "ece": 0.07212740385437012,
+          "auroc": 0.9858065899069084,
+          "reliability": [
+            {
+              "bin": [
+                0.0,
+                0.1
+              ],
+              "n": 461,
+              "mean_p_yes": 0.05021585933177241,
+              "share_present": 0.015184381778741865
+            },
+            {
+              "bin": [
+                0.1,
+                0.2
+              ],
+              "n": 192,
+              "mean_p_yes": 0.13871601286033788,
+              "share_present": 0.0625
+            },
+            {
+              "bin": [
+                0.2,
+                0.30000000000000004
+              ],
+              "n": 99,
+              "mean_p_yes": 0.2444554820205226,
+              "share_present": 0.06060606060606061
+            },
+            {
+              "bin": [
+                0.30000000000000004,
+                0.4
+              ],
+              "n": 44,
+              "mean_p_yes": 0.3479632010514086,
+              "share_present": 0.06818181818181818
+            },
+            {
+              "bin": [
+                0.4,
+                0.5
+              ],
+              "n": 47,
+              "mean_p_yes": 0.4411203258849205,
+              "share_present": 0.0425531914893617
+            },
+            {
+              "bin": [
+                0.5,
+                0.6000000000000001
+              ],
+              "n": 36,
+              "mean_p_yes": 0.5469965073797438,
+              "share_present": 0.08333333333333333
+            },
+            {
+              "bin": [
+                0.6000000000000001,
+                0.7000000000000001
+              ],
+              "n": 44,
+              "mean_p_yes": 0.6498353698036887,
+              "share_present": 0.1590909090909091
+            },
+            {
+              "bin": [
+                0.7000000000000001,
+                0.8
+              ],
+              "n": 39,
+              "mean_p_yes": 0.7429230625812824,
+              "share_present": 0.2564102564102564
+            },
+            {
+              "bin": [
+                0.8,
+                0.9
+              ],
+              "n": 44,
+              "mean_p_yes": 0.864378580992872,
+              "share_present": 0.6818181818181818
+            },
+            {
+              "bin": [
+                0.9,
+                1.0
+              ],
+              "n": 1080,
+              "mean_p_yes": 0.9899438540692682,
+              "share_present": 0.9851851851851852
+            }
+          ],
+          "sd_observed_log_odds": 1.5065017864514259,
+          "median_observed_log_odds": 5.9999847412109375,
+          "standardized_effects": {
+            "bbox_mean": {
+              "artifact_adjusted_effect": 6.314749951129193,
+              "standardized": 4.191664429422035
+            },
+            "lama_modelscope": {
+              "artifact_adjusted_effect": 6.422893824721828,
+              "standardized": 4.263449192351104
+            },
+            "photoreal_objectclear": {
+              "artifact_adjusted_effect": 6.907101458451879,
+              "standardized": 4.58486111372068
+            },
+            "telea": {
+              "artifact_adjusted_effect": 5.431956042665424,
+              "standardized": 3.605675141919632
+            }
+          }
+        },
+        "neutral": {
+          "n": 2086,
+          "brier": 0.06119593810324067,
+          "ece": 0.07279918128124516,
+          "auroc": 0.9838518699983668,
+          "reliability": [
+            {
+              "bin": [
+                0.0,
+                0.1
+              ],
+              "n": 476,
+              "mean_p_yes": 0.04199476560241222,
+              "share_present": 0.02100840336134454
+            },
+            {
+              "bin": [
+                0.1,
+                0.2
+              ],
+              "n": 160,
+              "mean_p_yes": 0.14034758182242513,
+              "share_present": 0.0625
+            },
+            {
+              "bin": [
+                0.2,
+                0.30000000000000004
+              ],
+              "n": 81,
+              "mean_p_yes": 0.24744373504762296,
+              "share_present": 0.06172839506172839
+            },
+            {
+              "bin": [
+                0.30000000000000004,
+                0.4
+              ],
+              "n": 46,
+              "mean_p_yes": 0.34943123161792755,
+              "share_present": 0.10869565217391304
+            },
+            {
+              "bin": [
+                0.4,
+                0.5
+              ],
+              "n": 50,
+              "mean_p_yes": 0.4396380722522736,
+              "share_present": 0.04
+            },
+            {
+              "bin": [
+                0.5,
+                0.6000000000000001
+              ],
+              "n": 63,
+              "mean_p_yes": 0.5473078489303589,
+              "share_present": 0.1111111111111111
+            },
+            {
+              "bin": [
+                0.6000000000000001,
+                0.7000000000000001
+              ],
+              "n": 42,
+              "mean_p_yes": 0.651234188250133,
+              "share_present": 0.07142857142857142
+            },
+            {
+              "bin": [
+                0.7000000000000001,
+                0.8
+              ],
+              "n": 56,
+              "mean_p_yes": 0.7510673797556332,
+              "share_present": 0.4107142857142857
+            },
+            {
+              "bin": [
+                0.8,
+                0.9
+              ],
+              "n": 50,
+              "mean_p_yes": 0.8611586284637451,
+              "share_present": 0.62
+            },
+            {
+              "bin": [
+                0.9,
+                1.0
+              ],
+              "n": 1062,
+              "mean_p_yes": 0.9864733024954572,
+              "share_present": 0.9868173258003766
+            }
+          ],
+          "sd_observed_log_odds": 1.530632536327528,
+          "median_observed_log_odds": 5.307695388793945,
+          "standardized_effects": {
+            "bbox_mean": {
+              "artifact_adjusted_effect": 5.833433312429508,
+              "standardized": 3.811125906434579
+            },
+            "lama_modelscope": {
+              "artifact_adjusted_effect": 5.911369509813262,
+              "standardized": 3.8620435470400425
+            },
+            "photoreal_objectclear": {
+              "artifact_adjusted_effect": 6.362686308603438,
+              "standardized": 4.156899946651818
+            },
+            "telea": {
+              "artifact_adjusted_effect": 4.865807068057176,
+              "standardized": 3.1789518075525742
+            }
+          }
+        },
+        "visible_strict": {
+          "n": 2086,
+          "brier": 0.06111734376435501,
+          "ece": 0.09085821358831678,
+          "auroc": 0.9847004773358277,
+          "reliability": [
+            {
+              "bin": [
+                0.0,
+                0.1
+              ],
+              "n": 361,
+              "mean_p_yes": 0.060631458257993175,
+              "share_present": 0.008310249307479225
+            },
+            {
+              "bin": [
+                0.1,
+                0.2
+              ],
+              "n": 213,
+              "mean_p_yes": 0.1394607051507408,
+              "share_present": 0.03755868544600939
+            },
+            {
+              "bin": [
+                0.2,
+                0.30000000000000004
+              ],
+              "n": 132,
+              "mean_p_yes": 0.24315793575211006,
+              "share_present": 0.09090909090909091
+            },
+            {
+              "bin": [
+                0.30000000000000004,
+                0.4
+              ],
+              "n": 49,
+              "mean_p_yes": 0.34620610061956913,
+              "share_present": 0.061224489795918366
+            },
+            {
+              "bin": [
+                0.4,
+                0.5
+              ],
+              "n": 59,
+              "mean_p_yes": 0.44096923430087204,
+              "share_present": 0.0847457627118644
+            },
+            {
+              "bin": [
+                0.5,
+                0.6000000000000001
+              ],
+              "n": 62,
+              "mean_p_yes": 0.5477294777670214,
+              "share_present": 0.0967741935483871
+            },
+            {
+              "bin": [
+                0.6000000000000001,
+                0.7000000000000001
+              ],
+              "n": 47,
+              "mean_p_yes": 0.6485739084000283,
+              "share_present": 0.1276595744680851
+            },
+            {
+              "bin": [
+                0.7000000000000001,
+                0.8
+              ],
+              "n": 57,
+              "mean_p_yes": 0.7477355599403381,
+              "share_present": 0.38596491228070173
+            },
+            {
+              "bin": [
+                0.8,
+                0.9
+              ],
+              "n": 107,
+              "mean_p_yes": 0.8611277648221667,
+              "share_present": 0.822429906542056
+            },
+            {
+              "bin": [
+                0.9,
+                1.0
+              ],
+              "n": 999,
+              "mean_p_yes": 0.97532010352886,
+              "share_present": 0.991991991991992
+            }
+          ],
+          "sd_observed_log_odds": 1.1049588992851413,
+          "median_observed_log_odds": 4.187322616577148,
+          "standardized_effects": {
+            "bbox_mean": {
+              "artifact_adjusted_effect": 4.618516841404874,
+              "standardized": 4.179808719032759
+            },
+            "lama_modelscope": {
+              "artifact_adjusted_effect": 4.836728607735982,
+              "standardized": 4.377292776106992
+            },
+            "photoreal_objectclear": {
+              "artifact_adjusted_effect": 5.263472572205559,
+              "standardized": 4.7635007742014555
+            },
+            "telea": {
+              "artifact_adjusted_effect": 3.831341185220858,
+              "standardized": 3.467406061618729
+            }
+          }
+        }
+      }
+    },
+    "qwen25vl7b": {
+      "generation_audit_agreement": {
+        "bbox_mean": 0.9918032786885246,
+        "lama_modelscope": 0.9918032786885246,
+        "photoreal_objectclear": 0.9918032786885246,
+        "telea": 0.9918032786885246
+      },
+      "prompts": {
+        "evidence_strict": {
+          "n": 3230,
+          "brier": 0.046935879922753804,
+          "ece": 0.04402491562576878,
+          "auroc": 0.9861623276052807,
+          "reliability": [
+            {
+              "bin": [
+                0.0,
+                0.1
+              ],
+              "n": 1727,
+              "mean_p_yes": 0.011195533427531804,
+              "share_present": 0.012738853503184714
+            },
+            {
+              "bin": [
+                0.1,
+                0.2
+              ],
+              "n": 100,
+              "mean_p_yes": 0.14280290827155112,
+              "share_present": 0.09
+            },
+            {
+              "bin": [
+                0.2,
+                0.30000000000000004
+              ],
+              "n": 61,
+              "mean_p_yes": 0.24880619053957892,
+              "share_present": 0.08196721311475409
+            },
+            {
+              "bin": [
+                0.30000000000000004,
+                0.4
+              ],
+              "n": 33,
+              "mean_p_yes": 0.3538777810154539,
+              "share_present": 0.09090909090909091
+            },
+            {
+              "bin": [
+                0.4,
+                0.5
+              ],
+              "n": 44,
+              "mean_p_yes": 0.4470299048857255,
+              "share_present": 0.18181818181818182
+            },
+            {
+              "bin": [
+                0.5,
+                0.6000000000000001
+              ],
+              "n": 42,
+              "mean_p_yes": 0.550007069394702,
+              "share_present": 0.19047619047619047
+            },
+            {
+              "bin": [
+                0.6000000000000001,
+                0.7000000000000001
+              ],
+              "n": 48,
+              "mean_p_yes": 0.6464444063603878,
+              "share_present": 0.14583333333333334
+            },
+            {
+              "bin": [
+                0.7000000000000001,
+                0.8
+              ],
+              "n": 47,
+              "mean_p_yes": 0.7470393447165794,
+              "share_present": 0.3191489361702128
+            },
+            {
+              "bin": [
+                0.8,
+                0.9
+              ],
+              "n": 45,
+              "mean_p_yes": 0.862534769376119,
+              "share_present": 0.6
+            },
+            {
+              "bin": [
+                0.9,
+                1.0
+              ],
+              "n": 1083,
+              "mean_p_yes": 0.9904671010328242,
+              "share_present": 0.9602954755309326
+            }
+          ],
+          "sd_observed_log_odds": 1.7628945750315135,
+          "median_observed_log_odds": 6.07335090637207,
+          "standardized_effects": {
+            "bbox_mean": {
+              "artifact_adjusted_effect": 9.172802762632015,
+              "standardized": 5.203262232778748
+            },
+            "lama_modelscope": {
+              "artifact_adjusted_effect": 8.75530274506587,
+              "standardized": 4.9664358090780105
+            },
+            "photoreal_objectclear": {
+              "artifact_adjusted_effect": 9.316193068323056,
+              "standardized": 5.28460022526107
+            },
+            "telea": {
+              "artifact_adjusted_effect": 7.809914364176951,
+              "standardized": 4.43016529450568
+            }
+          }
+        },
+        "neutral": {
+          "n": 3230,
+          "brier": 0.05588858600759114,
+          "ece": 0.04795737145729446,
+          "auroc": 0.9828447559152257,
+          "reliability": [
+            {
+              "bin": [
+                0.0,
+                0.1
+              ],
+              "n": 1687,
+              "mean_p_yes": 0.01148904274067452,
+              "share_present": 0.011262596324836989
+            },
+            {
+              "bin": [
+                0.1,
+                0.2
+              ],
+              "n": 99,
+              "mean_p_yes": 0.14232867316465186,
+              "share_present": 0.1111111111111111
+            },
+            {
+              "bin": [
+                0.2,
+                0.30000000000000004
+              ],
+              "n": 60,
+              "mean_p_yes": 0.25341085468729335,
+              "share_present": 0.1
+            },
+            {
+              "bin": [
+                0.30000000000000004,
+                0.4
+              ],
+              "n": 49,
+              "mean_p_yes": 0.34650634442056927,
+              "share_present": 0.16326530612244897
+            },
+            {
+              "bin": [
+                0.4,
+                0.5
+              ],
+              "n": 44,
+              "mean_p_yes": 0.4454953805966811,
+              "share_present": 0.22727272727272727
+            },
+            {
+              "bin": [
+                0.5,
+                0.6000000000000001
+              ],
+              "n": 52,
+              "mean_p_yes": 0.5515533238649368,
+              "share_present": 0.23076923076923078
+            },
+            {
+              "bin": [
+                0.6000000000000001,
+                0.7000000000000001
+              ],
+              "n": 51,
+              "mean_p_yes": 0.6522442780288995,
+              "share_present": 0.2549019607843137
+            },
+            {
+              "bin": [
+                0.7000000000000001,
+                0.8
+              ],
+              "n": 57,
+              "mean_p_yes": 0.7536898349460802,
+              "share_present": 0.2631578947368421
+            },
+            {
+              "bin": [
+                0.8,
+                0.9
+              ],
+              "n": 71,
+              "mean_p_yes": 0.8607853046605285,
+              "share_present": 0.5633802816901409
+            },
+            {
+              "bin": [
+                0.9,
+                1.0
+              ],
+              "n": 1060,
+              "mean_p_yes": 0.9883237631253476,
+              "share_present": 0.9528301886792453
+            }
+          ],
+          "sd_observed_log_odds": 2.015740241708502,
+          "median_observed_log_odds": 6.136209487915039,
+          "standardized_effects": {
+            "bbox_mean": {
+              "artifact_adjusted_effect": 8.62791239420573,
+              "standardized": 4.2802699552661005
+            },
+            "lama_modelscope": {
+              "artifact_adjusted_effect": 8.569343008053531,
+              "standardized": 4.251213936568694
+            },
+            "photoreal_objectclear": {
+              "artifact_adjusted_effect": 9.047150856207224,
+              "standardized": 4.4882523397652845
+            },
+            "telea": {
+              "artifact_adjusted_effect": 7.4608887836432,
+              "standardized": 3.701314598610928
+            }
+          }
+        },
+        "visible_strict": {
+          "n": 3230,
+          "brier": 0.04029699423209834,
+          "ece": 0.037938304789778894,
+          "auroc": 0.9844069521082944,
+          "reliability": [
+            {
+              "bin": [
+                0.0,
+                0.1
+              ],
+              "n": 1687,
+              "mean_p_yes": 0.015583262783920835,
+              "share_present": 0.016597510373443983
+            },
+            {
+              "bin": [
+                0.1,
+                0.2
+              ],
+              "n": 134,
+              "mean_p_yes": 0.14246533777731568,
+              "share_present": 0.03731343283582089
+            },
+            {
+              "bin": [
+                0.2,
+                0.30000000000000004
+              ],
+              "n": 86,
+              "mean_p_yes": 0.24909329708925512,
+              "share_present": 0.05813953488372093
+            },
+            {
+              "bin": [
+                0.30000000000000004,
+                0.4
+              ],
+              "n": 61,
+              "mean_p_yes": 0.3411373725680054,
+              "share_present": 0.09836065573770492
+            },
+            {
+              "bin": [
+                0.4,
+                0.5
+              ],
+              "n": 61,
+              "mean_p_yes": 0.4443532868486936,
+              "share_present": 0.16393442622950818
+            },
+            {
+              "bin": [
+                0.5,
+                0.6000000000000001
+              ],
+              "n": 99,
+              "mean_p_yes": 0.5461111658751362,
+              "share_present": 0.36363636363636365
+            },
+            {
+              "bin": [
+                0.6000000000000001,
+                0.7000000000000001
+              ],
+              "n": 49,
+              "mean_p_yes": 0.6553421263792076,
+              "share_present": 0.6530612244897959
+            },
+            {
+              "bin": [
+                0.7000000000000001,
+                0.8
+              ],
+              "n": 90,
+              "mean_p_yes": 0.756706264283922,
+              "share_present": 0.7777777777777778
+            },
+            {
+              "bin": [
+                0.8,
+                0.9
+              ],
+              "n": 178,
+              "mean_p_yes": 0.8608787230561289,
+              "share_present": 0.9775280898876404
+            },
+            {
+              "bin": [
+                0.9,
+                1.0
+              ],
+              "n": 785,
+              "mean_p_yes": 0.9687062590744845,
+              "share_present": 0.9910828025477707
+            }
+          ],
+          "sd_observed_log_odds": 1.5493384268435089,
+          "median_observed_log_odds": 3.647188186645508,
+          "standardized_effects": {
+            "bbox_mean": {
+              "artifact_adjusted_effect": 6.269417976265523,
+              "standardized": 4.046512929417433
+            },
+            "lama_modelscope": {
+              "artifact_adjusted_effect": 6.62476564065004,
+              "standardized": 4.275867380470758
+            },
+            "photoreal_objectclear": {
+              "artifact_adjusted_effect": 7.1107338519135785,
+              "standardized": 4.5895291362522945
+            },
+            "telea": {
+              "artifact_adjusted_effect": 5.495858192443848,
+              "standardized": 3.5472289960823113
+            }
+          }
+        }
+      }
+    }
+  }
+}

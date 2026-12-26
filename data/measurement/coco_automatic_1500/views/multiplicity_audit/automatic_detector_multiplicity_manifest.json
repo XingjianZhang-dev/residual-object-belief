@@ -1,0 +1,19 @@
+{
+  "input_rows": 1329,
+  "audited_rows": 1329,
+  "selected_reproduced_rows": 1329,
+  "additional_same_label_rows": 340,
+  "strict_rows": 989,
+  "strict_retained_fraction": 0.744168547780286,
+  "selection_uses_ground_truth": false,
+  "detector_model": "models/cv_tinynas_object-detection_damoyolo",
+  "min_confidence": 0.25,
+  "selected_match_iou": 0.5,
+  "selected_overlap_iou": 0.3,
+  "dedup_iou": 0.5,
+  "input_rows_sha256": "522815c961a7257d29b5efacdbfff62a474f9a2b996bbd8c03591e612a75ab69",
+  "audit_sha256": "0de2b601cbda57bbc54070f9d11b3e8ee8b3778b6b697dfb6d0c93e04274dd3e",
+  "strict_rows_sha256": "467c23312fb5c9922727cb55a31cefc04d6f30b6851760ca336853a857808c18",
+  "runtime_seconds": 47.04442772641778,
+  "cuda_peak_memory_allocated_mib": 138.9375
+}

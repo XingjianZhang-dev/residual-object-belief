@@ -1,0 +1,20 @@
+{
+  "model_id": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "erasure": "telea",
+  "rows": 1000,
+  "views": 13991,
+  "prompts": [
+    "neutral",
+    "visible_strict",
+    "evidence_strict"
+  ],
+  "score_records": 41973,
+  "generation_audit_records": 64,
+  "generation_audit_parse_rate": 1.0,
+  "generation_score_agreement": 0.984375,
+  "max_residuals": 12,
+  "include_pairs": false,
+  "views_file": "attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl",
+  "views_reused_without_rerendering": false,
+  "selection_outcome_blind": true
+}

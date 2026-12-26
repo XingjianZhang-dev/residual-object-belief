@@ -1,0 +1,73 @@
+score_source,model_id,erasure,residual_category,attempted_controls,valid_controls,valid_rate
+attribution/visual_genome_500/qwen25vl7b__box/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,bbox_mean,airplane,8,8,1.0
+attribution/visual_genome_500/qwen25vl7b__box/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,bbox_mean,apple,8,8,1.0
+attribution/visual_genome_500/qwen25vl7b__box/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,bbox_mean,backpack,1,True,1.0
+attribution/visual_genome_500/qwen25vl7b__box/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,bbox_mean,banana,5,4,0.8
+attribution/visual_genome_500/qwen25vl7b__box/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,bbox_mean,baseball bat,2,2,1.0
+attribution/visual_genome_500/qwen25vl7b__box/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,bbox_mean,baseball glove,1,True,1.0
+attribution/visual_genome_500/qwen25vl7b__box/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,bbox_mean,bear,7,6,0.8571428571428571
+attribution/visual_genome_500/qwen25vl7b__box/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,bbox_mean,bed,9,9,1.0
+attribution/visual_genome_500/qwen25vl7b__box/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,bbox_mean,bench,11,10,0.9090909090909091
+attribution/visual_genome_500/qwen25vl7b__box/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,bbox_mean,bicycle,16,11,0.6875
+attribution/visual_genome_500/qwen25vl7b__box/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,bbox_mean,bird,11,9,0.8181818181818182
+attribution/visual_genome_500/qwen25vl7b__box/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,bbox_mean,boat,12,12,1.0
+attribution/visual_genome_500/qwen25vl7b__box/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,bbox_mean,book,6,5,0.8333333333333334
+attribution/visual_genome_500/qwen25vl7b__box/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,bbox_mean,bottle,16,16,1.0
+attribution/visual_genome_500/qwen25vl7b__box/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,bbox_mean,bowl,11,8,0.7272727272727273
+attribution/visual_genome_500/qwen25vl7b__box/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,bbox_mean,broccoli,3,2,0.6666666666666666
+attribution/visual_genome_500/qwen25vl7b__box/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,bbox_mean,bus,15,14,0.9333333333333333
+attribution/visual_genome_500/qwen25vl7b__box/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,bbox_mean,cake,7,5,0.7142857142857143
+attribution/visual_genome_500/qwen25vl7b__box/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,bbox_mean,car,20,20,1.0
+attribution/visual_genome_500/qwen25vl7b__box/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,bbox_mean,cat,11,9,0.8181818181818182
+attribution/visual_genome_500/qwen25vl7b__box/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,bbox_mean,cell phone,8,6,0.75
+attribution/visual_genome_500/qwen25vl7b__box/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,bbox_mean,chair,16,13,0.8125
+attribution/visual_genome_500/qwen25vl7b__box/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,bbox_mean,clock,2,2,1.0
+attribution/visual_genome_500/qwen25vl7b__box/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,bbox_mean,couch,3,3,1.0
+attribution/visual_genome_500/qwen25vl7b__box/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,bbox_mean,cow,4,4,1.0
+attribution/visual_genome_500/qwen25vl7b__box/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,bbox_mean,cup,13,12,0.9230769230769231
+attribution/visual_genome_500/qwen25vl7b__box/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,bbox_mean,dining table,42,38,0.9047619047619048
+attribution/visual_genome_500/qwen25vl7b__box/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,bbox_mean,dog,8,7,0.875
+attribution/visual_genome_500/qwen25vl7b__box/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,bbox_mean,donut,2,2,1.0
+attribution/visual_genome_500/qwen25vl7b__box/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,bbox_mean,elephant,12,12,1.0
+attribution/visual_genome_500/qwen25vl7b__box/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,bbox_mean,fire hydrant,7,6,0.8571428571428571
+attribution/visual_genome_500/qwen25vl7b__box/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,bbox_mean,fork,10,9,0.9
+attribution/visual_genome_500/qwen25vl7b__box/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,bbox_mean,frisbee,4,4,1.0
+attribution/visual_genome_500/qwen25vl7b__box/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,bbox_mean,giraffe,13,13,1.0
+attribution/visual_genome_500/qwen25vl7b__box/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,bbox_mean,horse,8,8,1.0
+attribution/visual_genome_500/qwen25vl7b__box/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,bbox_mean,hot dog,6,4,0.6666666666666666
+attribution/visual_genome_500/qwen25vl7b__box/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,bbox_mean,keyboard,7,7,1.0
+attribution/visual_genome_500/qwen25vl7b__box/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,bbox_mean,kite,2,1,0.5
+attribution/visual_genome_500/qwen25vl7b__box/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,bbox_mean,knife,1,True,1.0
+attribution/visual_genome_500/qwen25vl7b__box/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,bbox_mean,laptop,10,7,0.7
+attribution/visual_genome_500/qwen25vl7b__box/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,bbox_mean,microwave,3,1,0.3333333333333333
+attribution/visual_genome_500/qwen25vl7b__box/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,bbox_mean,motorcycle,8,8,1.0
+attribution/visual_genome_500/qwen25vl7b__box/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,bbox_mean,mouse,1,True,1.0
+attribution/visual_genome_500/qwen25vl7b__box/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,bbox_mean,orange,33,28,0.8484848484848485
+attribution/visual_genome_500/qwen25vl7b__box/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,bbox_mean,oven,3,1,0.3333333333333333
+attribution/visual_genome_500/qwen25vl7b__box/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,bbox_mean,person,296,256,0.8648648648648649
+attribution/visual_genome_500/qwen25vl7b__box/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,bbox_mean,pizza,19,10,0.5263157894736842
+attribution/visual_genome_500/qwen25vl7b__box/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,bbox_mean,potted plant,5,4,0.8
+attribution/visual_genome_500/qwen25vl7b__box/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,bbox_mean,refrigerator,4,4,1.0
+attribution/visual_genome_500/qwen25vl7b__box/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,bbox_mean,remote,7,7,1.0
+attribution/visual_genome_500/qwen25vl7b__box/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,bbox_mean,sandwich,5,4,0.8
+attribution/visual_genome_500/qwen25vl7b__box/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,bbox_mean,scissors,1,False,0.0
+attribution/visual_genome_500/qwen25vl7b__box/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,bbox_mean,sheep,4,4,1.0
+attribution/visual_genome_500/qwen25vl7b__box/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,bbox_mean,sink,6,6,1.0
+attribution/visual_genome_500/qwen25vl7b__box/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,bbox_mean,skateboard,6,6,1.0
+attribution/visual_genome_500/qwen25vl7b__box/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,bbox_mean,skis,4,4,1.0
+attribution/visual_genome_500/qwen25vl7b__box/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,bbox_mean,snowboard,3,1,0.3333333333333333
+attribution/visual_genome_500/qwen25vl7b__box/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,bbox_mean,spoon,3,2,0.6666666666666666
+attribution/visual_genome_500/qwen25vl7b__box/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,bbox_mean,stop sign,3,3,1.0
+attribution/visual_genome_500/qwen25vl7b__box/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,bbox_mean,surfboard,11,8,0.7272727272727273
+attribution/visual_genome_500/qwen25vl7b__box/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,bbox_mean,teddy bear,6,6,1.0
+attribution/visual_genome_500/qwen25vl7b__box/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,bbox_mean,tennis racket,2,2,1.0
+attribution/visual_genome_500/qwen25vl7b__box/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,bbox_mean,tie,1,True,1.0
+attribution/visual_genome_500/qwen25vl7b__box/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,bbox_mean,toilet,5,5,1.0
+attribution/visual_genome_500/qwen25vl7b__box/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,bbox_mean,traffic light,1,True,1.0
+attribution/visual_genome_500/qwen25vl7b__box/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,bbox_mean,train,9,7,0.7777777777777778
+attribution/visual_genome_500/qwen25vl7b__box/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,bbox_mean,truck,6,5,0.8333333333333334
+attribution/visual_genome_500/qwen25vl7b__box/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,bbox_mean,tv,11,11,1.0
+attribution/visual_genome_500/qwen25vl7b__box/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,bbox_mean,umbrella,11,11,1.0
+attribution/visual_genome_500/qwen25vl7b__box/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,bbox_mean,vase,8,8,1.0
+attribution/visual_genome_500/qwen25vl7b__box/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,bbox_mean,wine glass,3,3,1.0
+attribution/visual_genome_500/qwen25vl7b__box/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,bbox_mean,zebra,13,10,0.7692307692307693

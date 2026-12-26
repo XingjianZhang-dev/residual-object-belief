@@ -1,0 +1,2 @@
+views_source,erasure,rows,observed_detector_recall,erased_detection_rate_all,erased_detection_rate_detector_grounded,mean_detector_score_drop,median_detector_score_drop
+attribution/coco_2000/qwen25vl7b__telea_1000/views.jsonl,telea,500,0.628,0.028,0.03821656050955414,0.46740414726734164,0.6792988479137421

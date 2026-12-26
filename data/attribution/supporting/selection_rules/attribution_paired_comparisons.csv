@@ -1,0 +1,5 @@
+candidate,baseline,metric,rows,paired_difference,ci_lower,ci_upper,bootstrap_unit,bootstrap_repeats
+removal_audit_source_binary,deterministic_random,heldout_mean_specificity,500,0.3821066346168518,0.2862545439004898,0.4845245460152625,image_target_row,5000
+removal_audit_source_binary,largest_area,heldout_mean_specificity,500,0.3289753346443176,0.23811987706422805,0.4275668237924574,image_target_row,5000
+removal_audit_source_binary,nearest_center,heldout_mean_specificity,500,0.3504195909500122,0.2594507553100586,0.4458442330598831,image_target_row,5000
+removal_audit_source_binary,semantic_coco_pmi,heldout_mean_specificity,500,0.39585619592666627,0.2942493790745735,0.5067318567395209,image_target_row,5000

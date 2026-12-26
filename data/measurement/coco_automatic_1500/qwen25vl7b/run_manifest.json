@@ -1,0 +1,22 @@
+{
+  "views_file": "measurement/coco_automatic_1500/views/views.jsonl",
+  "rows_allowlist": null,
+  "model_id": "models/Qwen2.5-VL-7B-Instruct",
+  "rows": 1329,
+  "views": 6223,
+  "prompts": [
+    "neutral",
+    "visible_strict",
+    "evidence_strict"
+  ],
+  "score_records": 18669,
+  "generation_audit_records": 345,
+  "generation_score_agreement": 1.0,
+  "runtime_seconds": {
+    "model_load": 4.997790809720755,
+    "scoring_pending_tasks": 1807.8061115778983,
+    "generation_audit": 37.50985428318381,
+    "total_current_invocation": 1850.829388756305
+  },
+  "cuda_peak_memory_allocated_mib": 18543.4609375
+}

@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+/work/
+
+# expanded copies written by scripts/unpack_data.py; the released files are tracked
+/data/**/*.jsonl

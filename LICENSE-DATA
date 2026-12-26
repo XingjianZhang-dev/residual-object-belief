@@ -1,0 +1,10 @@
+The files under data/ (cohort definitions, control placements, image-level model scores,
+verification and judge outputs, summaries) are released under the Creative Commons
+Attribution 4.0 International License (CC BY 4.0):
+https://creativecommons.org/licenses/by/4.0/
+
+Copyright (c) 2026 Xingjian Zhang
+
+No image of COCO or Visual Genome, no model weight and no file of an external benchmark is
+redistributed here; each remains under the terms of its own source (see docs/DATASETS.md
+and docs/MODELS.md).

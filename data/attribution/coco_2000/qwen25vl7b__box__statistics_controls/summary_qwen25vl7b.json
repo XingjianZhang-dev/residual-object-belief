@@ -1,0 +1,247 @@
+{
+  "prompt": "neutral",
+  "measures": [
+    "mean_change_in_edit",
+    "seam_added_gradient",
+    "ring_ssim",
+    "ring_lpips",
+    "feature_drift"
+  ],
+  "geometric": {
+    "all_outcome_blind": {
+      "pairs": 4796,
+      "images": 1376,
+      "image_weighted_mean": 0.29198959210236286,
+      "ci95": [
+        0.2058867605985643,
+        0.3800875058090203
+      ],
+      "sign_flip_p": 4.999750012499375e-05
+    },
+    "primary_persistent_grounded": {
+      "pairs": 695,
+      "images": 205,
+      "image_weighted_mean": 1.4808521251257567,
+      "ci95": [
+        1.0922684119608899,
+        1.9094826200963728
+      ],
+      "sign_flip_p": 4.999750012499375e-05
+    },
+    "intercept": {
+      "pairs": 4796,
+      "images": 1376,
+      "covariates": [
+        "d_mean_change_in_edit",
+        "d_seam_added_gradient",
+        "d_ring_ssim",
+        "d_ring_lpips",
+        "d_feature_drift",
+        "d_log_edit_area"
+      ],
+      "intercept": 0.23194883916958658,
+      "intercept_ci95_cluster": [
+        0.13518081741213633,
+        0.32871686092703684
+      ],
+      "intercept_ci95_bootstrap": [
+        0.15729953803510058,
+        0.30391485469396357
+      ],
+      "slopes": {
+        "d_mean_change_in_edit": -0.0026013861775897205,
+        "d_seam_added_gradient": 0.004128859538008609,
+        "d_ring_ssim": -0.3023250429114202,
+        "d_ring_lpips": -0.1485359883868546,
+        "d_feature_drift": 2.481911415987193,
+        "d_log_edit_area": 0.30045734536382174
+      },
+      "slope_p": {
+        "d_mean_change_in_edit": 0.0015995072257370424,
+        "d_seam_added_gradient": 0.005126009562151618,
+        "d_ring_ssim": 0.14234256352048227,
+        "d_ring_lpips": 0.5857450465928705,
+        "d_feature_drift": 0.00012235880155871007,
+        "d_log_edit_area": 0.8302111459346851
+      }
+    },
+    "mean_abs_quality_difference": {
+      "d_mean_change_in_edit": 54.327018005651546,
+      "d_seam_added_gradient": 26.777633403128007,
+      "d_ring_ssim": 0.16764135035121516,
+      "d_ring_lpips": 0.1467300224332706,
+      "d_feature_drift": 0.03479433251083444,
+      "d_log_edit_area": 0.00939497345570739
+    },
+    "subset500": {
+      "all_outcome_blind": {
+        "pairs": 1188,
+        "images": 348,
+        "image_weighted_mean": 0.2989936896460017,
+        "ci95": [
+          0.13551975851136785,
+          0.48071017380798076
+        ],
+        "sign_flip_p": 0.0005499725013749313
+      },
+      "intercept": {
+        "pairs": 1188,
+        "images": 348,
+        "covariates": [
+          "d_mean_change_in_edit",
+          "d_seam_added_gradient",
+          "d_ring_ssim",
+          "d_ring_lpips",
+          "d_feature_drift",
+          "d_log_edit_area"
+        ],
+        "intercept": 0.2238272841458919,
+        "intercept_ci95_cluster": [
+          0.032092972232558026,
+          0.41556159605922577
+        ],
+        "intercept_ci95_bootstrap": [
+          0.07241073996725884,
+          0.3681494174901985
+        ],
+        "slopes": {
+          "d_mean_change_in_edit": -0.0014891597926986605,
+          "d_seam_added_gradient": 0.007757631235600937,
+          "d_ring_ssim": 0.18952463354502358,
+          "d_ring_lpips": -0.3884527537176363,
+          "d_feature_drift": 2.542107525329498,
+          "d_log_edit_area": 1.7833022952258437
+        },
+        "slope_p": {
+          "d_mean_change_in_edit": 0.3616238001412597,
+          "d_seam_added_gradient": 0.00867412216041333,
+          "d_ring_ssim": 0.6505006917381402,
+          "d_ring_lpips": 0.5686111515652372,
+          "d_feature_drift": 0.03071166279387441,
+          "d_log_edit_area": 0.552952280374853
+        }
+      }
+    }
+  },
+  "localstat": {
+    "all_outcome_blind": {
+      "pairs": 4908,
+      "images": 1393,
+      "image_weighted_mean": 0.28000741104756954,
+      "ci95": [
+        0.19186140832871668,
+        0.3714211823332371
+      ],
+      "sign_flip_p": 4.999750012499375e-05
+    },
+    "primary_persistent_grounded": {
+      "pairs": 712,
+      "images": 208,
+      "image_weighted_mean": 1.4043130416209297,
+      "ci95": [
+        1.0321876139103712,
+        1.820011224617342
+      ],
+      "sign_flip_p": 4.999750012499375e-05
+    },
+    "intercept": {
+      "pairs": 4908,
+      "images": 1393,
+      "covariates": [
+        "d_mean_change_in_edit",
+        "d_seam_added_gradient",
+        "d_ring_ssim",
+        "d_ring_lpips",
+        "d_feature_drift",
+        "d_log_edit_area"
+      ],
+      "intercept": 0.1479890350165032,
+      "intercept_ci95_cluster": [
+        0.07500192076289709,
+        0.22097614927010933
+      ],
+      "intercept_ci95_bootstrap": [
+        0.08948700308586875,
+        0.20325709519089316
+      ],
+      "slopes": {
+        "d_mean_change_in_edit": -0.0029867697851019173,
+        "d_seam_added_gradient": -0.0005109999968327034,
+        "d_ring_ssim": -0.22133227283292806,
+        "d_ring_lpips": -0.6159423684602224,
+        "d_feature_drift": 2.5449807366976334,
+        "d_log_edit_area": 0.6921310012666373
+      },
+      "slope_p": {
+        "d_mean_change_in_edit": 0.03814376951294322,
+        "d_seam_added_gradient": 0.7903126458331893,
+        "d_ring_ssim": 0.3618614560019342,
+        "d_ring_lpips": 0.04803606162120422,
+        "d_feature_drift": 8.632185287835994e-05,
+        "d_log_edit_area": 0.6211737176428401
+      }
+    },
+    "mean_abs_quality_difference": {
+      "d_mean_change_in_edit": 18.121856944959163,
+      "d_seam_added_gradient": 16.332007759480888,
+      "d_ring_ssim": 0.08734221814463679,
+      "d_ring_lpips": 0.10677324413458324,
+      "d_feature_drift": 0.03522510969891428,
+      "d_log_edit_area": 0.01493723862183879
+    },
+    "subset500": {
+      "all_outcome_blind": {
+        "pairs": 1220,
+        "images": 355,
+        "image_weighted_mean": 0.26231779371648123,
+        "ci95": [
+          0.09999112968456648,
+          0.44125389570951756
+        ],
+        "sign_flip_p": 0.0035498225088745564
+      },
+      "intercept": {
+        "pairs": 1220,
+        "images": 355,
+        "covariates": [
+          "d_mean_change_in_edit",
+          "d_seam_added_gradient",
+          "d_ring_ssim",
+          "d_ring_lpips",
+          "d_feature_drift",
+          "d_log_edit_area"
+        ],
+        "intercept": 0.10159611542663588,
+        "intercept_ci95_cluster": [
+          -0.04066224130657212,
+          0.24385447215984388
+        ],
+        "intercept_ci95_bootstrap": [
+          -0.008550362064068276,
+          0.2034047655522752
+        ],
+        "slopes": {
+          "d_mean_change_in_edit": -0.003861740230049773,
+          "d_seam_added_gradient": 0.010355299601152904,
+          "d_ring_ssim": 0.021771464529934448,
+          "d_ring_lpips": -1.259727917622138,
+          "d_feature_drift": 3.030269034692485,
+          "d_log_edit_area": 0.9602624560661264
+        },
+        "slope_p": {
+          "d_mean_change_in_edit": 0.17972244371930046,
+          "d_seam_added_gradient": 0.013569638104862393,
+          "d_ring_ssim": 0.9663657003193351,
+          "d_ring_lpips": 0.08124939644499794,
+          "d_feature_drift": 0.003558331616053161,
+          "d_log_edit_area": 0.7322448661273195
+        }
+      }
+    }
+  },
+  "localstat_coverage": {
+    "surviving_objects_scored": 7831,
+    "with_localstat_pair": 4908,
+    "share": 0.6267398799642446
+  }
+}

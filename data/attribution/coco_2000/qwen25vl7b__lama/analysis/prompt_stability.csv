@@ -1,0 +1,4 @@
+prompt_left,prompt_right,ablation_pairs,spearman_specificity,same_effect_direction
+evidence_strict,neutral,796,0.7934803096255649,0.7839195979899497
+evidence_strict,visible_strict,687,0.8314802473918625,0.7874818049490538
+neutral,visible_strict,682,0.766760875091512,0.749266862170088

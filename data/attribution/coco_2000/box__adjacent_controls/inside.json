@@ -1,0 +1,255 @@
+{
+ "objects_with_adjacent_control": 1043,
+ "wholly_inside_target_rectangle": 466,
+ "images_with_such_objects": 241,
+ "models": {
+  "qwen25vl7b": {
+   "persisting_objects": 96,
+   "persisting_inside": 30,
+   "persisting_exact_zero": 16,
+   "exact_zero_inside": 16,
+   "inside|adjacent|persisting": {
+    "mean": 0.001,
+    "ci95": [
+     -0.023,
+     0.03
+    ],
+    "images": 22,
+    "objects": 30
+   },
+   "beyond|adjacent|persisting": {
+    "mean": 2.476,
+    "ci95": [
+     1.511,
+     3.546
+    ],
+    "images": 55,
+    "objects": 66
+   },
+   "beyond|adjacent|not_persisting": {
+    "mean": 0.301,
+    "ci95": [
+     0.132,
+     0.476
+    ],
+    "images": 389,
+    "objects": 511
+   },
+   "beyond|same_objects|s_adj": {
+    "mean": 2.454,
+    "ci95": [
+     1.329,
+     3.599
+    ],
+    "images": 46,
+    "objects": 55
+   },
+   "beyond|same_objects|s_far": {
+    "mean": 2.936,
+    "ci95": [
+     1.918,
+     3.989
+    ],
+    "images": 46,
+    "objects": 55
+   },
+   "inside|same_objects|s_far": {
+    "mean": -0.107,
+    "ci95": [
+     -0.338,
+     0.077
+    ],
+    "images": 19,
+    "objects": 27
+   },
+   "beyond_share_positive": 0.697,
+   "beyond_median": 0.392
+  },
+  "llava_ov7b": {
+   "persisting_objects": 180,
+   "persisting_inside": 52,
+   "persisting_exact_zero": 52,
+   "exact_zero_inside": 52,
+   "inside|adjacent|persisting": {
+    "mean": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "images": 39,
+    "objects": 52
+   },
+   "beyond|adjacent|persisting": {
+    "mean": 0.514,
+    "ci95": [
+     0.195,
+     0.826
+    ],
+    "images": 104,
+    "objects": 128
+   },
+   "beyond|adjacent|not_persisting": {
+    "mean": 0.103,
+    "ci95": [
+     0.003,
+     0.197
+    ],
+    "images": 340,
+    "objects": 449
+   },
+   "beyond|same_objects|s_adj": {
+    "mean": 0.465,
+    "ci95": [
+     0.155,
+     0.779
+    ],
+    "images": 90,
+    "objects": 107
+   },
+   "beyond|same_objects|s_far": {
+    "mean": 0.72,
+    "ci95": [
+     0.472,
+     0.997
+    ],
+    "images": 90,
+    "objects": 107
+   },
+   "inside|same_objects|s_far": {
+    "mean": -0.057,
+    "ci95": [
+     -0.112,
+     -0.0
+    ],
+    "images": 36,
+    "objects": 47
+   },
+   "beyond_share_positive": 0.617,
+   "beyond_median": 0.125
+  },
+  "internvl35_8b": {
+   "persisting_objects": 402,
+   "persisting_inside": 179,
+   "persisting_exact_zero": 150,
+   "exact_zero_inside": 138,
+   "inside|adjacent|persisting": {
+    "mean": 0.005,
+    "ci95": [
+     -0.006,
+     0.016
+    ],
+    "images": 92,
+    "objects": 179
+   },
+   "beyond|adjacent|persisting": {
+    "mean": 0.916,
+    "ci95": [
+     0.543,
+     1.327
+    ],
+    "images": 176,
+    "objects": 223
+   },
+   "beyond|adjacent|not_persisting": {
+    "mean": 0.136,
+    "ci95": [
+     -0.017,
+     0.298
+    ],
+    "images": 268,
+    "objects": 354
+   },
+   "beyond|same_objects|s_adj": {
+    "mean": 0.864,
+    "ci95": [
+     0.5,
+     1.248
+    ],
+    "images": 159,
+    "objects": 195
+   },
+   "beyond|same_objects|s_far": {
+    "mean": 1.107,
+    "ci95": [
+     0.755,
+     1.478
+    ],
+    "images": 159,
+    "objects": 195
+   },
+   "inside|same_objects|s_far": {
+    "mean": -0.043,
+    "ci95": [
+     -0.177,
+     0.071
+    ],
+    "images": 87,
+    "objects": 165
+   },
+   "beyond_share_positive": 0.578,
+   "beyond_median": 0.25
+  },
+  "qwen3vl32b": {
+   "persisting_objects": 237,
+   "persisting_inside": 94,
+   "persisting_exact_zero": 60,
+   "exact_zero_inside": 60,
+   "inside|adjacent|persisting": {
+    "mean": -0.009,
+    "ci95": [
+     -0.031,
+     0.01
+    ],
+    "images": 54,
+    "objects": 94
+   },
+   "beyond|adjacent|persisting": {
+    "mean": 2.166,
+    "ci95": [
+     1.152,
+     3.223
+    ],
+    "images": 116,
+    "objects": 143
+   },
+   "beyond|adjacent|not_persisting": {
+    "mean": 0.78,
+    "ci95": [
+     0.371,
+     1.207
+    ],
+    "images": 328,
+    "objects": 434
+   },
+   "beyond|same_objects|s_adj": {
+    "mean": 1.947,
+    "ci95": [
+     0.893,
+     3.076
+    ],
+    "images": 103,
+    "objects": 122
+   },
+   "beyond|same_objects|s_far": {
+    "mean": 2.455,
+    "ci95": [
+     1.459,
+     3.568
+    ],
+    "images": 103,
+    "objects": 122
+   },
+   "inside|same_objects|s_far": {
+    "mean": -0.255,
+    "ci95": [
+     -0.67,
+     0.123
+    ],
+    "images": 50,
+    "objects": 87
+   },
+   "beyond_share_positive": 0.552,
+   "beyond_median": 0.337
+  }
+ }
+}

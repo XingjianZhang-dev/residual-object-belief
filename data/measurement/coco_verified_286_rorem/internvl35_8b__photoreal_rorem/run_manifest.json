@@ -1,0 +1,22 @@
+{
+  "views_file": "measurement/coco_verified_286_rorem/qwen25vl7b__photoreal_rorem/views.jsonl",
+  "rows_allowlist": "cohorts/coco_verified_286.jsonl",
+  "model_id": "models/InternVL3_5-8B-HF",
+  "rows": 286,
+  "views": 1430,
+  "prompts": [
+    "neutral",
+    "visible_strict",
+    "evidence_strict"
+  ],
+  "score_records": 4290,
+  "generation_audit_records": 89,
+  "generation_score_agreement": 0.9887640449438202,
+  "runtime_seconds": {
+    "model_load": 3.0418760161846876,
+    "scoring_pending_tasks": 2744.6748505681753,
+    "generation_audit": 50.91162815876305,
+    "total_current_invocation": 2798.7402799269184
+  },
+  "cuda_peak_memory_allocated_mib": 28225.20654296875
+}

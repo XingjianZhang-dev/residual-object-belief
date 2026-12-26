@@ -1,0 +1,13 @@
+{
+  "primary_population_only": true,
+  "matched_random_specificity_outcome": true,
+  "cluster_robust_unit": "row_id",
+  "regression_formula": "specificity_log_odds ~ z_coco_val_pmi + z_log_residual_area_frac + z_target_center_distance_norm + z_control_minus_residual_distance + z_target_bbox_gap_norm + z_control_minus_residual_gap + z_log_edit_area_ratio + z_object_count + C(prompt_id)",
+  "standardized_continuous_predictors": true,
+  "semantic_external_evidence": "COCO val image-level co-occurrence PMI",
+  "multiobject_interactions": {
+    "available": false
+  },
+  "rows": 212,
+  "ablation_pairs": 1536
+}

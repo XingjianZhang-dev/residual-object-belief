@@ -1,0 +1,4 @@
+score_source,model_id,erasure,prompt_id,attempted_controls,unique_rows,valid_zero_overlap_controls,zero_overlap_control_rate,mean_forbidden_overlap_frac
+attribution/coco_2000/qwen25vl7b__telea_1000/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,telea,evidence_strict,3997,1000,2742,0.6860145108831623,0.14251759509740458
+attribution/coco_2000/qwen25vl7b__telea_1000/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,telea,neutral,3997,1000,2742,0.6860145108831623,0.14251759509740458
+attribution/coco_2000/qwen25vl7b__telea_1000/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,telea,visible_strict,3997,1000,2742,0.6860145108831623,0.14251759509740458

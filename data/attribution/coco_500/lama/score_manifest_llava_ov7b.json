@@ -1,0 +1,13 @@
+{
+  "model_id": "models/LLaVA-OneVision-Qwen2-7B-OV-HF",
+  "prompts": [
+    "neutral"
+  ],
+  "views_scored": 4844,
+  "score_records": 4844,
+  "generation_audit_records": 46,
+  "generation_score_agreement": 0.9782608695652174,
+  "max_pixels": 294912,
+  "batch_size": 1,
+  "mock": false
+}

@@ -1,0 +1,6 @@
+score_source,model_id,erasure,metric,valid_controls,invalid_controls,valid_mean,invalid_mean,standardized_mean_difference_valid_minus_invalid
+attribution/visual_genome_500/qwen25vl7b__box/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,bbox_mean,mask_area_frac,747,112,0.04189531312408116,0.2786654598806943,-1.9512072940057088
+attribution/visual_genome_500/qwen25vl7b__box/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,bbox_mean,target_center_distance_norm,747,112,0.283801772311853,0.24984062037461932,0.23866225840704144
+attribution/visual_genome_500/qwen25vl7b__box/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,bbox_mean,target_bbox_gap_norm,747,112,0.14479076930430287,0.04174186569090693,0.8923706233743602
+attribution/visual_genome_500/qwen25vl7b__box/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,bbox_mean,target_area_frac,747,112,0.06734399741856625,0.1602778995024284,-0.7780055575869406
+attribution/visual_genome_500/qwen25vl7b__box/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,bbox_mean,object_count,747,112,3.0133868808567605,3.169642857142857,-0.2025123522383018

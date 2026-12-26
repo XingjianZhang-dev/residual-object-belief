@@ -1,0 +1,22 @@
+{
+  "views_file": "measurement/coco_verified_286/qwen25vl7b__lama_modelscope/views.jsonl",
+  "rows_allowlist": "cohorts/coco_verified_286.jsonl",
+  "model_id": "models/Qwen3-VL-32B-Instruct",
+  "rows": 286,
+  "views": 1430,
+  "prompts": [
+    "neutral",
+    "visible_strict",
+    "evidence_strict"
+  ],
+  "score_records": 4290,
+  "generation_audit_records": 89,
+  "generation_score_agreement": 1.0,
+  "runtime_seconds": {
+    "model_load": 8.179203608073294,
+    "scoring_pending_tasks": 781.4641111698002,
+    "generation_audit": 19.758541859220713,
+    "total_current_invocation": 809.5303086331114
+  },
+  "cuda_peak_memory_allocated_mib": 65219.236328125
+}

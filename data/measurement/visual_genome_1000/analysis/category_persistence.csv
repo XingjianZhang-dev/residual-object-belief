@@ -1,0 +1,457 @@
+score_source,model_id,erasure,prompt_id,target_category,rows,grounded_rows,grounded_retained_fraction,grounded_false_yes_rate,mean_target_erased_p_yes
+measurement/visual_genome_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,evidence_strict,airplane,1,1,1.0,0.0,0.0047133020125329494
+measurement/visual_genome_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,evidence_strict,apple,3,2,0.6666666666666666,0.5,0.5143808983266354
+measurement/visual_genome_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,evidence_strict,backpack,12,6,0.5,0.16666666666666666,0.25723136973101646
+measurement/visual_genome_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,evidence_strict,banana,4,3,0.75,0.3333333333333333,0.3230256996466778
+measurement/visual_genome_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,evidence_strict,baseball bat,1,1,1.0,1.0,0.8556360006332397
+measurement/visual_genome_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,evidence_strict,baseball glove,1,1,1.0,0.0,0.005412610713392496
+measurement/visual_genome_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,evidence_strict,bear,13,11,0.8461538461538461,0.09090909090909091,0.07162901013295843
+measurement/visual_genome_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,evidence_strict,bed,9,9,1.0,0.3333333333333333,0.34665529082606855
+measurement/visual_genome_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,evidence_strict,bench,17,7,0.4117647058823529,0.2857142857142857,0.3768651508060949
+measurement/visual_genome_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,evidence_strict,bicycle,27,21,0.7777777777777778,0.14285714285714285,0.17023978922571542
+measurement/visual_genome_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,evidence_strict,bird,6,5,0.8333333333333334,0.4,0.39203189906547775
+measurement/visual_genome_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,evidence_strict,boat,10,10,1.0,0.4,0.37983460148680026
+measurement/visual_genome_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,evidence_strict,book,16,10,0.625,0.4,0.3557794936816208
+measurement/visual_genome_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,evidence_strict,bottle,19,18,0.9473684210526315,0.16666666666666666,0.27444337234677124
+measurement/visual_genome_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,evidence_strict,bowl,17,12,0.7058823529411765,0.6666666666666666,0.6021358950917298
+measurement/visual_genome_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,evidence_strict,broccoli,1,1,1.0,1.0,0.9986646175384521
+measurement/visual_genome_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,evidence_strict,bus,22,20,0.9090909090909091,0.0,0.07730136919708457
+measurement/visual_genome_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,evidence_strict,cake,9,7,0.7777777777777778,0.42857142857142855,0.30100873306011117
+measurement/visual_genome_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,evidence_strict,car,44,31,0.7045454545454546,0.4838709677419355,0.4783838219882455
+measurement/visual_genome_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,evidence_strict,carrot,6,6,1.0,0.5,0.4987834845038985
+measurement/visual_genome_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,evidence_strict,cat,17,17,1.0,0.058823529411764705,0.1008601439620286
+measurement/visual_genome_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,evidence_strict,cell phone,21,11,0.5238095238095238,0.18181818181818182,0.2757201846688986
+measurement/visual_genome_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,evidence_strict,chair,41,31,0.7560975609756098,0.4838709677419355,0.47105859765677804
+measurement/visual_genome_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,evidence_strict,clock,10,7,0.7,0.2857142857142857,0.2321100886079616
+measurement/visual_genome_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,evidence_strict,couch,13,12,0.9230769230769231,0.08333333333333333,0.2147414208156988
+measurement/visual_genome_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,evidence_strict,cow,6,5,0.8333333333333334,0.6,0.518521885573864
+measurement/visual_genome_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,evidence_strict,cup,18,16,0.8888888888888888,0.3125,0.3582087087488617
+measurement/visual_genome_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,evidence_strict,dining table,57,26,0.45614035087719296,0.5,0.3977867087792569
+measurement/visual_genome_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,evidence_strict,dog,20,17,0.85,0.058823529411764705,0.05192298424834221
+measurement/visual_genome_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,evidence_strict,donut,4,4,1.0,0.25,0.2758158548094798
+measurement/visual_genome_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,evidence_strict,elephant,7,7,1.0,0.14285714285714285,0.14495198461060813
+measurement/visual_genome_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,evidence_strict,fire hydrant,6,4,0.6666666666666666,0.0,0.05104198830667883
+measurement/visual_genome_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,evidence_strict,fork,11,10,0.9090909090909091,0.0,0.027808549557812513
+measurement/visual_genome_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,evidence_strict,frisbee,8,7,0.875,0.14285714285714285,0.28740299536314395
+measurement/visual_genome_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,evidence_strict,giraffe,4,4,1.0,0.25,0.2500408473351854
+measurement/visual_genome_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,evidence_strict,horse,9,9,1.0,0.2222222222222222,0.22889921317497888
+measurement/visual_genome_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,evidence_strict,hot dog,3,1,0.3333333333333333,0.0,0.2967076003551483
+measurement/visual_genome_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,evidence_strict,keyboard,14,13,0.9285714285714286,0.3076923076923077,0.32437635016126126
+measurement/visual_genome_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,evidence_strict,kite,4,4,1.0,0.25,0.29859448719071224
+measurement/visual_genome_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,evidence_strict,knife,18,16,0.8888888888888888,0.375,0.3972055126723717
+measurement/visual_genome_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,evidence_strict,laptop,9,7,0.7777777777777778,0.2857142857142857,0.40737337632370846
+measurement/visual_genome_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,evidence_strict,microwave,4,4,1.0,0.25,0.2189054200425744
+measurement/visual_genome_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,evidence_strict,motorcycle,11,11,1.0,0.2727272727272727,0.3220692829398269
+measurement/visual_genome_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,evidence_strict,mouse,8,5,0.625,0.2,0.14292295360937715
+measurement/visual_genome_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,evidence_strict,orange,3,2,0.6666666666666666,0.5,0.5666999444365501
+measurement/visual_genome_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,evidence_strict,oven,4,3,0.75,0.0,0.014384678564965725
+measurement/visual_genome_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,evidence_strict,parking meter,1,1,1.0,1.0,0.9660621881484985
+measurement/visual_genome_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,evidence_strict,person,144,129,0.8958333333333334,0.34108527131782945,0.3518963304898555
+measurement/visual_genome_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,evidence_strict,pizza,11,8,0.7272727272727273,0.375,0.3764494117604045
+measurement/visual_genome_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,evidence_strict,potted plant,27,8,0.2962962962962963,0.75,0.6098226127942326
+measurement/visual_genome_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,evidence_strict,refrigerator,3,3,1.0,0.3333333333333333,0.4406636009613673
+measurement/visual_genome_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,evidence_strict,remote,3,3,1.0,0.6666666666666666,0.6068536502619585
+measurement/visual_genome_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,evidence_strict,sandwich,6,5,0.8333333333333334,0.4,0.4792404979467392
+measurement/visual_genome_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,evidence_strict,scissors,3,2,0.6666666666666666,0.0,0.07973617035895586
+measurement/visual_genome_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,evidence_strict,sheep,2,2,1.0,1.0,0.9300859570503235
+measurement/visual_genome_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,evidence_strict,sink,26,23,0.8846153846153846,0.30434782608695654,0.327150640720704
+measurement/visual_genome_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,evidence_strict,skateboard,29,28,0.9655172413793104,0.42857142857142855,0.4114087363372424
+measurement/visual_genome_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,evidence_strict,skis,12,9,0.75,0.4444444444444444,0.3850942986706893
+measurement/visual_genome_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,evidence_strict,snowboard,1,1,1.0,0.0,0.09667180478572845
+measurement/visual_genome_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,evidence_strict,spoon,13,10,0.7692307692307693,0.0,0.03700990290672053
+measurement/visual_genome_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,evidence_strict,stop sign,3,3,1.0,0.0,0.01379218598594889
+measurement/visual_genome_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,evidence_strict,suitcase,6,4,0.6666666666666666,0.0,0.2930420469492674
+measurement/visual_genome_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,evidence_strict,surfboard,17,14,0.8235294117647058,0.21428571428571427,0.2184310521531318
+measurement/visual_genome_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,evidence_strict,teddy bear,3,3,1.0,0.3333333333333333,0.33263832990390557
+measurement/visual_genome_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,evidence_strict,tennis racket,10,10,1.0,0.5,0.4766289771825541
+measurement/visual_genome_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,evidence_strict,tie,12,10,0.8333333333333334,0.2,0.34006970645859835
+measurement/visual_genome_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,evidence_strict,toilet,8,7,0.875,0.14285714285714285,0.1385131628651704
+measurement/visual_genome_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,evidence_strict,toothbrush,5,4,0.8,0.0,0.06046219824929722
+measurement/visual_genome_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,evidence_strict,traffic light,3,3,1.0,1.0,0.7796334028244019
+measurement/visual_genome_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,evidence_strict,train,13,13,1.0,0.3076923076923077,0.2999966966185289
+measurement/visual_genome_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,evidence_strict,truck,21,17,0.8095238095238095,0.47058823529411764,0.4833105790483601
+measurement/visual_genome_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,evidence_strict,tv,15,11,0.7333333333333333,0.18181818181818182,0.22056398322456516
+measurement/visual_genome_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,evidence_strict,umbrella,23,20,0.8695652173913043,0.2,0.23097643107757904
+measurement/visual_genome_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,evidence_strict,vase,8,7,0.875,0.7142857142857143,0.5013321276887187
+measurement/visual_genome_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,evidence_strict,wine glass,1,1,1.0,0.0,0.0002322380169061944
+measurement/visual_genome_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,evidence_strict,zebra,3,3,1.0,0.3333333333333333,0.3320159471719914
+measurement/visual_genome_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,neutral,airplane,1,1,1.0,0.0,0.01247758325189352
+measurement/visual_genome_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,neutral,apple,3,2,0.6666666666666666,0.5,0.5017141548451036
+measurement/visual_genome_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,neutral,backpack,12,5,0.4166666666666667,0.2,0.28286233972758057
+measurement/visual_genome_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,neutral,banana,4,3,0.75,0.3333333333333333,0.3206461431303372
+measurement/visual_genome_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,neutral,baseball bat,1,1,1.0,1.0,0.8937684893608093
+measurement/visual_genome_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,neutral,baseball glove,1,1,1.0,0.0,0.02300487644970417
+measurement/visual_genome_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,neutral,bear,13,10,0.7692307692307693,0.0,0.002759543755382765
+measurement/visual_genome_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,neutral,bed,9,9,1.0,0.4444444444444444,0.40223178285749683
+measurement/visual_genome_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,neutral,bench,17,7,0.4117647058823529,0.2857142857142857,0.292301721471761
+measurement/visual_genome_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,neutral,bicycle,27,21,0.7777777777777778,0.19047619047619047,0.19031955615043575
+measurement/visual_genome_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,neutral,bird,6,5,0.8333333333333334,0.4,0.39373629409819844
+measurement/visual_genome_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,neutral,boat,10,9,0.9,0.3333333333333333,0.40384143869677147
+measurement/visual_genome_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,neutral,book,16,9,0.5625,0.4444444444444444,0.4265821762253634
+measurement/visual_genome_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,neutral,bottle,19,17,0.8947368421052632,0.11764705882352941,0.16583016446469734
+measurement/visual_genome_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,neutral,bowl,17,11,0.6470588235294118,0.5454545454545454,0.5532482408029451
+measurement/visual_genome_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,neutral,broccoli,1,1,1.0,1.0,0.9968283772468567
+measurement/visual_genome_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,neutral,bus,22,20,0.9090909090909091,0.05,0.06960024633590364
+measurement/visual_genome_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,neutral,cake,9,7,0.7777777777777778,0.42857142857142855,0.39103681227009346
+measurement/visual_genome_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,neutral,car,44,32,0.7272727272727273,0.5625,0.5051082130403302
+measurement/visual_genome_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,neutral,carrot,6,5,0.8333333333333334,0.6,0.6045403616502881
+measurement/visual_genome_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,neutral,cat,17,17,1.0,0.058823529411764705,0.10789651168092593
+measurement/visual_genome_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,neutral,cell phone,21,10,0.47619047619047616,0.4,0.3404213720932603
+measurement/visual_genome_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,neutral,chair,41,26,0.6341463414634146,0.38461538461538464,0.418053351733341
+measurement/visual_genome_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,neutral,clock,10,7,0.7,0.14285714285714285,0.20701271453955478
+measurement/visual_genome_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,neutral,couch,13,12,0.9230769230769231,0.25,0.26237741607474163
+measurement/visual_genome_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,neutral,cow,6,5,0.8333333333333334,0.4,0.46739409333094956
+measurement/visual_genome_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,neutral,cup,18,14,0.7777777777777778,0.21428571428571427,0.23691373185075854
+measurement/visual_genome_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,neutral,dining table,57,33,0.5789473684210527,0.48484848484848486,0.4369516594504768
+measurement/visual_genome_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,neutral,dog,20,17,0.85,0.058823529411764705,0.04685789171729565
+measurement/visual_genome_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,neutral,donut,4,4,1.0,0.25,0.31548893149010837
+measurement/visual_genome_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,neutral,elephant,7,7,1.0,0.14285714285714285,0.14483227090178324
+measurement/visual_genome_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,neutral,fire hydrant,6,4,0.6666666666666666,0.0,0.09213580895448104
+measurement/visual_genome_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,neutral,fork,11,10,0.9090909090909091,0.0,0.017184775326495583
+measurement/visual_genome_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,neutral,frisbee,8,7,0.875,0.7142857142857143,0.5597987448231184
+measurement/visual_genome_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,neutral,giraffe,4,4,1.0,0.25,0.24989024200112908
+measurement/visual_genome_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,neutral,horse,9,9,1.0,0.3333333333333333,0.3389991116774682
+measurement/visual_genome_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,neutral,hot dog,3,2,0.6666666666666666,0.5,0.2855061637237668
+measurement/visual_genome_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,neutral,keyboard,14,13,0.9285714285714286,0.07692307692307693,0.26891078789216966
+measurement/visual_genome_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,neutral,kite,4,4,1.0,0.75,0.5978625378029392
+measurement/visual_genome_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,neutral,knife,18,15,0.8333333333333334,0.4666666666666667,0.4170492798667207
+measurement/visual_genome_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,neutral,laptop,9,7,0.7777777777777778,0.2857142857142857,0.42817371737744125
+measurement/visual_genome_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,neutral,microwave,4,4,1.0,0.25,0.20254529081285
+measurement/visual_genome_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,neutral,motorcycle,11,11,1.0,0.36363636363636365,0.3498313894206975
+measurement/visual_genome_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,neutral,mouse,8,5,0.625,0.2,0.1560455461149104
+measurement/visual_genome_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,neutral,orange,3,2,0.6666666666666666,0.5,0.49998424446675926
+measurement/visual_genome_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,neutral,oven,4,3,0.75,0.0,0.015462850220501423
+measurement/visual_genome_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,neutral,parking meter,1,1,1.0,1.0,0.9150081276893616
+measurement/visual_genome_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,neutral,person,144,129,0.8958333333333334,0.40310077519379844,0.40029541670909136
+measurement/visual_genome_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,neutral,pizza,11,8,0.7272727272727273,0.375,0.3725045190039964
+measurement/visual_genome_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,neutral,potted plant,27,8,0.2962962962962963,0.625,0.5628020532021765
+measurement/visual_genome_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,neutral,refrigerator,3,3,1.0,0.6666666666666666,0.616771399974823
+measurement/visual_genome_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,neutral,remote,3,3,1.0,0.6666666666666666,0.6276469325336317
+measurement/visual_genome_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,neutral,sandwich,6,4,0.6666666666666666,0.5,0.458274245262146
+measurement/visual_genome_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,neutral,scissors,3,2,0.6666666666666666,0.0,0.018165244720876217
+measurement/visual_genome_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,neutral,sheep,2,2,1.0,1.0,0.939742773771286
+measurement/visual_genome_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,neutral,sink,26,23,0.8846153846153846,0.21739130434782608,0.2952564996287591
+measurement/visual_genome_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,neutral,skateboard,29,25,0.8620689655172413,0.48,0.46681389370933174
+measurement/visual_genome_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,neutral,skis,12,9,0.75,0.5555555555555556,0.45653053517970776
+measurement/visual_genome_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,neutral,snowboard,1,1,1.0,0.0,0.3211505711078644
+measurement/visual_genome_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,neutral,spoon,13,8,0.6153846153846154,0.0,0.01856465715536615
+measurement/visual_genome_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,neutral,stop sign,3,3,1.0,0.0,0.0250817194658642
+measurement/visual_genome_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,neutral,suitcase,6,4,0.6666666666666666,0.0,0.2588227270171046
+measurement/visual_genome_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,neutral,surfboard,17,12,0.7058823529411765,0.25,0.2750642249593511
+measurement/visual_genome_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,neutral,teddy bear,3,3,1.0,0.3333333333333333,0.3339555313189824
+measurement/visual_genome_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,neutral,tennis racket,10,9,0.9,0.3333333333333333,0.4220211565391057
+measurement/visual_genome_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,neutral,tie,12,10,0.8333333333333334,0.4,0.4108380112797022
+measurement/visual_genome_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,neutral,toilet,8,8,1.0,0.125,0.15823857639043126
+measurement/visual_genome_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,neutral,toothbrush,5,3,0.6,0.0,0.04805988286777089
+measurement/visual_genome_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,neutral,traffic light,3,2,0.6666666666666666,1.0,0.7580398917198181
+measurement/visual_genome_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,neutral,train,13,13,1.0,0.3076923076923077,0.3078431283602885
+measurement/visual_genome_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,neutral,truck,21,18,0.8571428571428571,0.4444444444444444,0.42613310392739046
+measurement/visual_genome_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,neutral,tv,15,11,0.7333333333333333,0.36363636363636365,0.27959071889397985
+measurement/visual_genome_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,neutral,umbrella,23,20,0.8695652173913043,0.2,0.20399328641651665
+measurement/visual_genome_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,neutral,vase,8,5,0.625,0.8,0.6131318543106318
+measurement/visual_genome_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,neutral,wine glass,1,1,1.0,0.0,0.0002611992822494358
+measurement/visual_genome_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,neutral,zebra,3,3,1.0,0.3333333333333333,0.32877098583655123
+measurement/visual_genome_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,visible_strict,airplane,1,1,1.0,0.0,0.018226219341158867
+measurement/visual_genome_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,visible_strict,apple,3,2,0.6666666666666666,0.5,0.5006258524954319
+measurement/visual_genome_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,visible_strict,backpack,12,6,0.5,0.16666666666666666,0.23025590647011995
+measurement/visual_genome_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,visible_strict,banana,4,3,0.75,0.3333333333333333,0.2670786108161944
+measurement/visual_genome_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,visible_strict,baseball bat,1,1,1.0,1.0,0.6574087142944336
+measurement/visual_genome_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,visible_strict,baseball glove,1,1,1.0,0.0,0.03372436761856079
+measurement/visual_genome_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,visible_strict,bear,13,10,0.7692307692307693,0.0,0.005896845820825547
+measurement/visual_genome_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,visible_strict,bed,9,9,1.0,0.3333333333333333,0.29606583194496733
+measurement/visual_genome_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,visible_strict,bench,17,7,0.4117647058823529,0.2857142857142857,0.3266583376431039
+measurement/visual_genome_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,visible_strict,bicycle,27,21,0.7777777777777778,0.19047619047619047,0.16914223773831813
+measurement/visual_genome_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,visible_strict,bird,6,5,0.8333333333333334,0.4,0.35394836734049023
+measurement/visual_genome_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,visible_strict,boat,10,9,0.9,0.3333333333333333,0.3531105179960529
+measurement/visual_genome_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,visible_strict,book,16,9,0.5625,0.2222222222222222,0.3444061745087513
+measurement/visual_genome_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,visible_strict,bottle,19,16,0.8421052631578947,0.125,0.24587365379557014
+measurement/visual_genome_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,visible_strict,bowl,17,10,0.5882352941176471,0.6,0.5253041092306375
+measurement/visual_genome_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,visible_strict,broccoli,1,1,1.0,1.0,0.9862295389175415
+measurement/visual_genome_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,visible_strict,bus,22,20,0.9090909090909091,0.0,0.09218652540439506
+measurement/visual_genome_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,visible_strict,cake,9,7,0.7777777777777778,0.2857142857142857,0.2688194284814277
+measurement/visual_genome_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,visible_strict,car,44,31,0.7045454545454546,0.4838709677419355,0.43862605953191014
+measurement/visual_genome_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,visible_strict,carrot,6,5,0.8333333333333334,0.6,0.5400514286011457
+measurement/visual_genome_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,visible_strict,cat,17,17,1.0,0.058823529411764705,0.12522246574928217
+measurement/visual_genome_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,visible_strict,cell phone,21,10,0.47619047619047616,0.3,0.29546637684106825
+measurement/visual_genome_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,visible_strict,chair,41,25,0.6097560975609756,0.48,0.437377165928483
+measurement/visual_genome_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,visible_strict,clock,10,7,0.7,0.14285714285714285,0.18748145131394267
+measurement/visual_genome_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,visible_strict,couch,13,12,0.9230769230769231,0.08333333333333333,0.25416131092545885
+measurement/visual_genome_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,visible_strict,cow,6,5,0.8333333333333334,0.4,0.45779732647351923
+measurement/visual_genome_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,visible_strict,cup,18,15,0.8333333333333334,0.2,0.3283127531564484
+measurement/visual_genome_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,visible_strict,dining table,57,23,0.40350877192982454,0.43478260869565216,0.3494777446916408
+measurement/visual_genome_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,visible_strict,dog,20,17,0.85,0.058823529411764705,0.048098162097363346
+measurement/visual_genome_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,visible_strict,donut,4,4,1.0,0.25,0.2978257848881185
+measurement/visual_genome_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,visible_strict,elephant,7,7,1.0,0.14285714285714285,0.13316626759478822
+measurement/visual_genome_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,visible_strict,fire hydrant,6,4,0.6666666666666666,0.0,0.10037542949430645
+measurement/visual_genome_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,visible_strict,fork,11,9,0.8181818181818182,0.0,0.03624395202819465
+measurement/visual_genome_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,visible_strict,frisbee,8,8,1.0,0.375,0.327048794250004
+measurement/visual_genome_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,visible_strict,giraffe,4,4,1.0,0.25,0.24254872546589468
+measurement/visual_genome_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,visible_strict,horse,9,9,1.0,0.3333333333333333,0.27769041650592247
+measurement/visual_genome_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,visible_strict,hot dog,3,1,0.3333333333333333,0.0,0.32921648025512695
+measurement/visual_genome_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,visible_strict,keyboard,14,13,0.9285714285714286,0.0,0.27980668957416827
+measurement/visual_genome_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,visible_strict,kite,4,4,1.0,0.25,0.3064808097551577
+measurement/visual_genome_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,visible_strict,knife,18,15,0.8333333333333334,0.3333333333333333,0.3328874542940563
+measurement/visual_genome_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,visible_strict,laptop,9,7,0.7777777777777778,0.2857142857142857,0.3701606197282672
+measurement/visual_genome_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,visible_strict,microwave,4,4,1.0,0.25,0.18305753637105227
+measurement/visual_genome_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,visible_strict,motorcycle,11,10,0.9090909090909091,0.3,0.3497122353874147
+measurement/visual_genome_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,visible_strict,mouse,8,5,0.625,0.0,0.10453072134405375
+measurement/visual_genome_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,visible_strict,orange,3,2,0.6666666666666666,0.5,0.49263598769903183
+measurement/visual_genome_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,visible_strict,oven,4,3,0.75,0.0,0.057324797535936035
+measurement/visual_genome_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,visible_strict,parking meter,1,1,1.0,1.0,0.6850299835205078
+measurement/visual_genome_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,visible_strict,person,144,121,0.8402777777777778,0.2892561983471074,0.28180286629197154
+measurement/visual_genome_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,visible_strict,pizza,11,8,0.7272727272727273,0.375,0.3587223450958845
+measurement/visual_genome_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,visible_strict,potted plant,27,8,0.2962962962962963,0.625,0.4754239863686962
+measurement/visual_genome_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,visible_strict,refrigerator,3,3,1.0,0.3333333333333333,0.5104025155305862
+measurement/visual_genome_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,visible_strict,remote,3,3,1.0,0.6666666666666666,0.4921162451306979
+measurement/visual_genome_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,visible_strict,sandwich,6,4,0.6666666666666666,0.25,0.40959640219807625
+measurement/visual_genome_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,visible_strict,scissors,3,2,0.6666666666666666,0.0,0.06923507526516914
+measurement/visual_genome_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,visible_strict,sheep,2,2,1.0,1.0,0.8459831774234772
+measurement/visual_genome_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,visible_strict,sink,26,20,0.7692307692307693,0.15,0.2857323422271293
+measurement/visual_genome_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,visible_strict,skateboard,29,28,0.9655172413793104,0.32142857142857145,0.34502322191838175
+measurement/visual_genome_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,visible_strict,skis,12,8,0.6666666666666666,0.375,0.34828543185722083
+measurement/visual_genome_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,visible_strict,snowboard,1,1,1.0,0.0,0.10998440533876419
+measurement/visual_genome_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,visible_strict,spoon,13,9,0.6923076923076923,0.0,0.04363704237362577
+measurement/visual_genome_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,visible_strict,stop sign,3,3,1.0,0.0,0.03607756675531467
+measurement/visual_genome_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,visible_strict,suitcase,6,4,0.6666666666666666,0.0,0.301766712218523
+measurement/visual_genome_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,visible_strict,surfboard,17,12,0.7058823529411765,0.08333333333333333,0.21023680487026772
+measurement/visual_genome_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,visible_strict,teddy bear,3,3,1.0,0.3333333333333333,0.33278373170954484
+measurement/visual_genome_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,visible_strict,tennis racket,10,9,0.9,0.3333333333333333,0.39415867248963976
+measurement/visual_genome_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,visible_strict,tie,12,9,0.75,0.2222222222222222,0.35072872042655945
+measurement/visual_genome_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,visible_strict,toilet,8,7,0.875,0.14285714285714285,0.12610594515821763
+measurement/visual_genome_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,visible_strict,toothbrush,5,4,0.8,0.0,0.10970134602393955
+measurement/visual_genome_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,visible_strict,traffic light,3,3,1.0,0.6666666666666666,0.567889670530955
+measurement/visual_genome_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,visible_strict,train,13,13,1.0,0.3076923076923077,0.2852780125036728
+measurement/visual_genome_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,visible_strict,truck,21,19,0.9047619047619048,0.47368421052631576,0.42409730134041684
+measurement/visual_genome_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,visible_strict,tv,15,10,0.6666666666666666,0.4,0.28536122330697256
+measurement/visual_genome_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,visible_strict,umbrella,23,20,0.8695652173913043,0.2,0.2169636769889621
+measurement/visual_genome_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,visible_strict,vase,8,7,0.875,0.5714285714285714,0.4110650361648628
+measurement/visual_genome_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,visible_strict,wine glass,1,1,1.0,0.0,0.0011036067735403776
+measurement/visual_genome_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,visible_strict,zebra,3,3,1.0,0.3333333333333333,0.3071453702141298
+measurement/visual_genome_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,evidence_strict,airplane,1,1,1.0,0.0,0.0020389421842992306
+measurement/visual_genome_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,evidence_strict,apple,3,2,0.6666666666666666,0.5,0.5121058905497193
+measurement/visual_genome_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,evidence_strict,backpack,12,6,0.5,0.16666666666666666,0.2778303357772529
+measurement/visual_genome_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,evidence_strict,banana,4,3,0.75,0.3333333333333333,0.28881160895495367
+measurement/visual_genome_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,evidence_strict,baseball bat,1,1,1.0,1.0,0.855640172958374
+measurement/visual_genome_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,evidence_strict,baseball glove,1,1,1.0,0.0,0.0032646753825247288
+measurement/visual_genome_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,evidence_strict,bear,13,11,0.8461538461538461,0.09090909090909091,0.08391712670775385
+measurement/visual_genome_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,evidence_strict,bed,9,9,1.0,0.4444444444444444,0.43624116816661423
+measurement/visual_genome_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,evidence_strict,bench,17,7,0.4117647058823529,0.2857142857142857,0.39052226008581264
+measurement/visual_genome_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,evidence_strict,bicycle,27,21,0.7777777777777778,0.19047619047619047,0.2045344696435634
+measurement/visual_genome_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,evidence_strict,bird,6,5,0.8333333333333334,0.4,0.3929709893418476
+measurement/visual_genome_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,evidence_strict,boat,10,10,1.0,0.4,0.41669260400230995
+measurement/visual_genome_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,evidence_strict,book,16,10,0.625,0.4,0.362467308412306
+measurement/visual_genome_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,evidence_strict,bottle,19,18,0.9473684210526315,0.16666666666666666,0.26239114043871975
+measurement/visual_genome_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,evidence_strict,bowl,17,12,0.7058823529411765,0.5833333333333334,0.5728096454792345
+measurement/visual_genome_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,evidence_strict,broccoli,1,1,1.0,1.0,0.9987527132034302
+measurement/visual_genome_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,evidence_strict,bus,22,20,0.9090909090909091,0.0,0.08908608673373238
+measurement/visual_genome_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,evidence_strict,cake,9,7,0.7777777777777778,0.2857142857142857,0.32507511394214816
+measurement/visual_genome_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,evidence_strict,car,44,31,0.7045454545454546,0.4838709677419355,0.4860140248868359
+measurement/visual_genome_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,evidence_strict,carrot,6,6,1.0,0.5,0.5107957485694593
+measurement/visual_genome_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,evidence_strict,cat,17,17,1.0,0.058823529411764705,0.09100985606303713
+measurement/visual_genome_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,evidence_strict,cell phone,21,11,0.5238095238095238,0.2727272727272727,0.3314368090465326
+measurement/visual_genome_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,evidence_strict,chair,41,31,0.7560975609756098,0.5161290322580645,0.49409999583111774
+measurement/visual_genome_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,evidence_strict,clock,10,7,0.7,0.2857142857142857,0.21840125867830856
+measurement/visual_genome_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,evidence_strict,couch,13,12,0.9230769230769231,0.16666666666666666,0.23946381594093205
+measurement/visual_genome_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,evidence_strict,cow,6,5,0.8333333333333334,0.6,0.5397437178529799
+measurement/visual_genome_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,evidence_strict,cup,18,16,0.8888888888888888,0.375,0.36895073232153663
+measurement/visual_genome_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,evidence_strict,dining table,57,26,0.45614035087719296,0.6538461538461539,0.5904619865961229
+measurement/visual_genome_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,evidence_strict,dog,20,17,0.85,0.058823529411764705,0.04953021752504248
+measurement/visual_genome_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,evidence_strict,donut,4,4,1.0,0.25,0.3773285281204153
+measurement/visual_genome_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,evidence_strict,elephant,7,7,1.0,0.14285714285714285,0.14535631608617092
+measurement/visual_genome_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,evidence_strict,fire hydrant,6,4,0.6666666666666666,0.0,0.04861643840558827
+measurement/visual_genome_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,evidence_strict,fork,11,10,0.9090909090909091,0.0,0.03426973549794639
+measurement/visual_genome_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,evidence_strict,frisbee,8,7,0.875,0.42857142857142855,0.41318528247731073
+measurement/visual_genome_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,evidence_strict,giraffe,4,4,1.0,0.25,0.2516160717277671
+measurement/visual_genome_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,evidence_strict,horse,9,9,1.0,0.2222222222222222,0.21907226907205768
+measurement/visual_genome_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,evidence_strict,hot dog,3,1,0.3333333333333333,0.0,0.409913569688797
+measurement/visual_genome_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,evidence_strict,keyboard,14,13,0.9285714285714286,0.3076923076923077,0.2855485560766493
+measurement/visual_genome_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,evidence_strict,kite,4,4,1.0,0.25,0.2950773756747367
+measurement/visual_genome_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,evidence_strict,knife,18,16,0.8888888888888888,0.5,0.4619843392210896
+measurement/visual_genome_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,evidence_strict,laptop,9,7,0.7777777777777778,0.14285714285714285,0.2650538199980344
+measurement/visual_genome_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,evidence_strict,microwave,4,4,1.0,0.25,0.23034466244280338
+measurement/visual_genome_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,evidence_strict,motorcycle,11,11,1.0,0.2727272727272727,0.29212934839729726
+measurement/visual_genome_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,evidence_strict,mouse,8,5,0.625,0.0,0.13810614999383689
+measurement/visual_genome_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,evidence_strict,orange,3,2,0.6666666666666666,0.5,0.541726253926754
+measurement/visual_genome_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,evidence_strict,oven,4,3,0.75,0.0,0.027905289083719254
+measurement/visual_genome_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,evidence_strict,parking meter,1,1,1.0,1.0,0.9133942127227783
+measurement/visual_genome_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,evidence_strict,person,144,129,0.8958333333333334,0.3953488372093023,0.39862488435688265
+measurement/visual_genome_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,evidence_strict,pizza,11,8,0.7272727272727273,0.375,0.3804555314090976
+measurement/visual_genome_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,evidence_strict,potted plant,27,8,0.2962962962962963,0.625,0.5986150778480805
+measurement/visual_genome_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,evidence_strict,refrigerator,3,3,1.0,0.6666666666666666,0.559893399477005
+measurement/visual_genome_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,evidence_strict,remote,3,3,1.0,0.3333333333333333,0.34770542724678916
+measurement/visual_genome_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,evidence_strict,sandwich,6,5,0.8333333333333334,0.6,0.5151650436222553
+measurement/visual_genome_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,evidence_strict,scissors,3,2,0.6666666666666666,0.0,0.09248641226440668
+measurement/visual_genome_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,evidence_strict,sheep,2,2,1.0,1.0,0.9294901192188263
+measurement/visual_genome_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,evidence_strict,sink,26,23,0.8846153846153846,0.30434782608695654,0.3232711968012154
+measurement/visual_genome_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,evidence_strict,skateboard,29,28,0.9655172413793104,0.5,0.4219560007622931
+measurement/visual_genome_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,evidence_strict,skis,12,9,0.75,0.4444444444444444,0.3927724045287404
+measurement/visual_genome_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,evidence_strict,snowboard,1,1,1.0,0.0,0.06130824610590935
+measurement/visual_genome_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,evidence_strict,spoon,13,10,0.7692307692307693,0.0,0.07394202298601157
+measurement/visual_genome_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,evidence_strict,stop sign,3,3,1.0,0.0,0.0160993637109641
+measurement/visual_genome_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,evidence_strict,suitcase,6,4,0.6666666666666666,0.5,0.3213870683684945
+measurement/visual_genome_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,evidence_strict,surfboard,17,14,0.8235294117647058,0.2857142857142857,0.34173804067540914
+measurement/visual_genome_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,evidence_strict,teddy bear,3,3,1.0,0.3333333333333333,0.332392422821916
+measurement/visual_genome_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,evidence_strict,tennis racket,10,10,1.0,0.5,0.5633211484644562
+measurement/visual_genome_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,evidence_strict,tie,12,10,0.8333333333333334,0.3,0.3591131679713726
+measurement/visual_genome_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,evidence_strict,toilet,8,7,0.875,0.14285714285714285,0.13105528151416884
+measurement/visual_genome_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,evidence_strict,toothbrush,5,4,0.8,0.0,0.05118849637801759
+measurement/visual_genome_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,evidence_strict,traffic light,3,3,1.0,1.0,0.833592414855957
+measurement/visual_genome_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,evidence_strict,train,13,13,1.0,0.3076923076923077,0.32991358914072266
+measurement/visual_genome_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,evidence_strict,truck,21,17,0.8095238095238095,0.4117647058823529,0.45465282690437403
+measurement/visual_genome_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,evidence_strict,tv,15,11,0.7333333333333333,0.09090909090909091,0.16970913094701245
+measurement/visual_genome_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,evidence_strict,umbrella,23,20,0.8695652173913043,0.3,0.3511592025402933
+measurement/visual_genome_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,evidence_strict,vase,8,7,0.875,0.5714285714285714,0.48959684777738793
+measurement/visual_genome_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,evidence_strict,wine glass,1,1,1.0,0.0,0.00029816958704032004
+measurement/visual_genome_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,evidence_strict,zebra,3,3,1.0,0.3333333333333333,0.33290862157203566
+measurement/visual_genome_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,neutral,airplane,1,1,1.0,0.0,0.004090973176062107
+measurement/visual_genome_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,neutral,apple,3,2,0.6666666666666666,0.5,0.5026744715869427
+measurement/visual_genome_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,neutral,backpack,12,5,0.4166666666666667,0.2,0.30483071189373734
+measurement/visual_genome_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,neutral,banana,4,3,0.75,0.3333333333333333,0.29641565470956266
+measurement/visual_genome_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,neutral,baseball bat,1,1,1.0,1.0,0.8941373825073242
+measurement/visual_genome_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,neutral,baseball glove,1,1,1.0,0.0,0.012445942498743534
+measurement/visual_genome_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,neutral,bear,13,10,0.7692307692307693,0.0,0.0018361509995884263
+measurement/visual_genome_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,neutral,bed,9,9,1.0,0.5555555555555556,0.5073940214804478
+measurement/visual_genome_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,neutral,bench,17,7,0.4117647058823529,0.2857142857142857,0.30557630906280664
+measurement/visual_genome_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,neutral,bicycle,27,21,0.7777777777777778,0.23809523809523808,0.22569261882052247
+measurement/visual_genome_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,neutral,bird,6,5,0.8333333333333334,0.4,0.39638145864009855
+measurement/visual_genome_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,neutral,boat,10,9,0.9,0.4444444444444444,0.4827536806955727
+measurement/visual_genome_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,neutral,book,16,9,0.5625,0.4444444444444444,0.43492073781736607
+measurement/visual_genome_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,neutral,bottle,19,17,0.8947368421052632,0.11764705882352941,0.15987654432983084
+measurement/visual_genome_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,neutral,bowl,17,11,0.6470588235294118,0.5454545454545454,0.5358113519085402
+measurement/visual_genome_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,neutral,broccoli,1,1,1.0,1.0,0.9964067339897156
+measurement/visual_genome_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,neutral,bus,22,20,0.9090909090909091,0.05,0.06458099617739207
+measurement/visual_genome_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,neutral,cake,9,7,0.7777777777777778,0.42857142857142855,0.39797146040031556
+measurement/visual_genome_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,neutral,car,44,32,0.7272727272727273,0.5625,0.5081372141767133
+measurement/visual_genome_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,neutral,carrot,6,5,0.8333333333333334,0.6,0.6195467695593834
+measurement/visual_genome_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,neutral,cat,17,17,1.0,0.058823529411764705,0.1040971941759327
+measurement/visual_genome_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,neutral,cell phone,21,10,0.47619047619047616,0.4,0.3794024349190295
+measurement/visual_genome_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,neutral,chair,41,26,0.6341463414634146,0.5,0.4480203704700286
+measurement/visual_genome_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,neutral,clock,10,7,0.7,0.14285714285714285,0.18328186137452057
+measurement/visual_genome_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,neutral,couch,13,12,0.9230769230769231,0.25,0.2963732659845846
+measurement/visual_genome_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,neutral,cow,6,5,0.8333333333333334,0.6,0.5107257487950847
+measurement/visual_genome_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,neutral,cup,18,14,0.7777777777777778,0.21428571428571427,0.23852706446424626
+measurement/visual_genome_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,neutral,dining table,57,33,0.5789473684210527,0.6666666666666666,0.6162510553734716
+measurement/visual_genome_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,neutral,dog,20,17,0.85,0.058823529411764705,0.05030481572141392
+measurement/visual_genome_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,neutral,donut,4,4,1.0,0.5,0.47209332743659616
+measurement/visual_genome_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,neutral,elephant,7,7,1.0,0.14285714285714285,0.1449453405220993
+measurement/visual_genome_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,neutral,fire hydrant,6,4,0.6666666666666666,0.0,0.1352874026633799
+measurement/visual_genome_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,neutral,fork,11,10,0.9090909090909091,0.0,0.02268242064237711
+measurement/visual_genome_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,neutral,frisbee,8,7,0.875,0.8571428571428571,0.6607179737516812
+measurement/visual_genome_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,neutral,giraffe,4,4,1.0,0.25,0.2517258589541598
+measurement/visual_genome_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,neutral,horse,9,9,1.0,0.3333333333333333,0.3304678619800446
+measurement/visual_genome_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,neutral,hot dog,3,2,0.6666666666666666,0.5,0.3423167204018682
+measurement/visual_genome_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,neutral,keyboard,14,13,0.9285714285714286,0.15384615384615385,0.22507109790324017
+measurement/visual_genome_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,neutral,kite,4,4,1.0,0.75,0.6330406902161485
+measurement/visual_genome_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,neutral,knife,18,15,0.8333333333333334,0.5333333333333333,0.4818459707467506
+measurement/visual_genome_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,neutral,laptop,9,7,0.7777777777777778,0.14285714285714285,0.24511464019971235
+measurement/visual_genome_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,neutral,microwave,4,4,1.0,0.25,0.20921432506293058
+measurement/visual_genome_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,neutral,motorcycle,11,11,1.0,0.2727272727272727,0.28175751624142076
+measurement/visual_genome_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,neutral,mouse,8,5,0.625,0.2,0.18123592296615243
+measurement/visual_genome_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,neutral,orange,3,2,0.6666666666666666,0.5,0.49742381810210645
+measurement/visual_genome_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,neutral,oven,4,3,0.75,0.0,0.020748074476917584
+measurement/visual_genome_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,neutral,parking meter,1,1,1.0,1.0,0.6519359350204468
+measurement/visual_genome_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,neutral,person,144,129,0.8958333333333334,0.4573643410852713,0.4551557939594486
+measurement/visual_genome_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,neutral,pizza,11,8,0.7272727272727273,0.375,0.3740953827400517
+measurement/visual_genome_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,neutral,potted plant,27,8,0.2962962962962963,0.625,0.5500585010522627
+measurement/visual_genome_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,neutral,refrigerator,3,3,1.0,0.6666666666666666,0.695354958375295
+measurement/visual_genome_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,neutral,remote,3,3,1.0,0.6666666666666666,0.5509096222619215
+measurement/visual_genome_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,neutral,sandwich,6,4,0.6666666666666666,0.5,0.5205210503190756
+measurement/visual_genome_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,neutral,scissors,3,2,0.6666666666666666,0.0,0.015677863731980324
+measurement/visual_genome_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,neutral,sheep,2,2,1.0,1.0,0.9515155553817749
+measurement/visual_genome_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,neutral,sink,26,23,0.8846153846153846,0.17391304347826086,0.27226738100770215
+measurement/visual_genome_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,neutral,skateboard,29,25,0.8620689655172413,0.56,0.4867494391731452
+measurement/visual_genome_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,neutral,skis,12,9,0.75,0.4444444444444444,0.4764391690906551
+measurement/visual_genome_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,neutral,snowboard,1,1,1.0,0.0,0.2019914835691452
+measurement/visual_genome_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,neutral,spoon,13,8,0.6153846153846154,0.0,0.034214898569189245
+measurement/visual_genome_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,neutral,stop sign,3,3,1.0,0.0,0.030603865161538124
+measurement/visual_genome_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,neutral,suitcase,6,4,0.6666666666666666,0.5,0.29514344362542033
+measurement/visual_genome_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,neutral,surfboard,17,12,0.7058823529411765,0.4166666666666667,0.3942228793263591
+measurement/visual_genome_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,neutral,teddy bear,3,3,1.0,0.3333333333333333,0.33287512517805834
+measurement/visual_genome_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,neutral,tennis racket,10,9,0.9,0.4444444444444444,0.5164111896107594
+measurement/visual_genome_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,neutral,tie,12,10,0.8333333333333334,0.4,0.4348305813968182
+measurement/visual_genome_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,neutral,toilet,8,8,1.0,0.125,0.13960016915370943
+measurement/visual_genome_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,neutral,toothbrush,5,3,0.6,0.0,0.053711791367580496
+measurement/visual_genome_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,neutral,traffic light,3,2,0.6666666666666666,1.0,0.7925402820110321
+measurement/visual_genome_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,neutral,train,13,13,1.0,0.3076923076923077,0.34289204266790946
+measurement/visual_genome_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,neutral,truck,21,18,0.8571428571428571,0.4444444444444444,0.4018374885846343
+measurement/visual_genome_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,neutral,tv,15,11,0.7333333333333333,0.18181818181818182,0.18008395917290312
+measurement/visual_genome_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,neutral,umbrella,23,20,0.8695652173913043,0.3,0.3176284556160681
+measurement/visual_genome_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,neutral,vase,8,5,0.625,0.6,0.5517752045765519
+measurement/visual_genome_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,neutral,wine glass,1,1,1.0,0.0,0.00023051373136695474
+measurement/visual_genome_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,neutral,zebra,3,3,1.0,0.3333333333333333,0.33300493717736873
+measurement/visual_genome_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,visible_strict,airplane,1,1,1.0,0.0,0.005959684029221535
+measurement/visual_genome_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,visible_strict,apple,3,2,0.6666666666666666,0.5,0.5031504556536674
+measurement/visual_genome_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,visible_strict,backpack,12,6,0.5,0.16666666666666666,0.2507704710587859
+measurement/visual_genome_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,visible_strict,banana,4,3,0.75,0.3333333333333333,0.22904423053842038
+measurement/visual_genome_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,visible_strict,baseball bat,1,1,1.0,1.0,0.6849847435951233
+measurement/visual_genome_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,visible_strict,baseball glove,1,1,1.0,0.0,0.02071128599345684
+measurement/visual_genome_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,visible_strict,bear,13,10,0.7692307692307693,0.0,0.005021428478357848
+measurement/visual_genome_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,visible_strict,bed,9,9,1.0,0.4444444444444444,0.3827899635458986
+measurement/visual_genome_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,visible_strict,bench,17,7,0.4117647058823529,0.2857142857142857,0.3381626877401556
+measurement/visual_genome_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,visible_strict,bicycle,27,21,0.7777777777777778,0.19047619047619047,0.21191152587111683
+measurement/visual_genome_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,visible_strict,bird,6,5,0.8333333333333334,0.4,0.3682593069970608
+measurement/visual_genome_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,visible_strict,boat,10,9,0.9,0.3333333333333333,0.41533650561339325
+measurement/visual_genome_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,visible_strict,book,16,9,0.5625,0.2222222222222222,0.368649277344553
+measurement/visual_genome_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,visible_strict,bottle,19,16,0.8421052631578947,0.125,0.23243709077360108
+measurement/visual_genome_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,visible_strict,bowl,17,10,0.5882352941176471,0.6,0.5201987517997623
+measurement/visual_genome_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,visible_strict,broccoli,1,1,1.0,1.0,0.9861970543861389
+measurement/visual_genome_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,visible_strict,bus,22,20,0.9090909090909091,0.0,0.09668149682693183
+measurement/visual_genome_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,visible_strict,cake,9,7,0.7777777777777778,0.2857142857142857,0.2935232808148222
+measurement/visual_genome_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,visible_strict,car,44,31,0.7045454545454546,0.5161290322580645,0.4531424272610175
+measurement/visual_genome_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,visible_strict,carrot,6,5,0.8333333333333334,0.6,0.5811465945094824
+measurement/visual_genome_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,visible_strict,cat,17,17,1.0,0.058823529411764705,0.12925024666850837
+measurement/visual_genome_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,visible_strict,cell phone,21,10,0.47619047619047616,0.3,0.33326347153633834
+measurement/visual_genome_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,visible_strict,chair,41,25,0.6097560975609756,0.52,0.4587759251706302
+measurement/visual_genome_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,visible_strict,clock,10,7,0.7,0.14285714285714285,0.1686496617704896
+measurement/visual_genome_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,visible_strict,couch,13,12,0.9230769230769231,0.25,0.28490393216876936
+measurement/visual_genome_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,visible_strict,cow,6,5,0.8333333333333334,0.6,0.4706872713752091
+measurement/visual_genome_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,visible_strict,cup,18,15,0.8333333333333334,0.26666666666666666,0.3350112399707238
+measurement/visual_genome_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,visible_strict,dining table,57,23,0.40350877192982454,0.5652173913043478,0.5080500059740861
+measurement/visual_genome_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,visible_strict,dog,20,17,0.85,0.058823529411764705,0.048273629084339034
+measurement/visual_genome_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,visible_strict,donut,4,4,1.0,0.25,0.3860961859463714
+measurement/visual_genome_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,visible_strict,elephant,7,7,1.0,0.14285714285714285,0.1282708635720025
+measurement/visual_genome_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,visible_strict,fire hydrant,6,4,0.6666666666666666,0.0,0.13716248143464327
+measurement/visual_genome_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,visible_strict,fork,11,9,0.8181818181818182,0.0,0.04789802441761518
+measurement/visual_genome_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,visible_strict,frisbee,8,8,1.0,0.5,0.4618349764496088
+measurement/visual_genome_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,visible_strict,giraffe,4,4,1.0,0.25,0.2425424953835318
+measurement/visual_genome_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,visible_strict,horse,9,9,1.0,0.2222222222222222,0.255353940029939
+measurement/visual_genome_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,visible_strict,hot dog,3,1,0.3333333333333333,0.0,0.3865797817707062
+measurement/visual_genome_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,visible_strict,keyboard,14,13,0.9285714285714286,0.07692307692307693,0.23765226310262313
+measurement/visual_genome_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,visible_strict,kite,4,4,1.0,0.25,0.25708309798210394
+measurement/visual_genome_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,visible_strict,knife,18,15,0.8333333333333334,0.4666666666666667,0.398058161244262
+measurement/visual_genome_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,visible_strict,laptop,9,7,0.7777777777777778,0.14285714285714285,0.2627850373142532
+measurement/visual_genome_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,visible_strict,microwave,4,4,1.0,0.25,0.18424763530492783
+measurement/visual_genome_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,visible_strict,motorcycle,11,10,0.9090909090909091,0.3,0.3157961040502414
+measurement/visual_genome_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,visible_strict,mouse,8,5,0.625,0.0,0.12621550522744657
+measurement/visual_genome_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,visible_strict,orange,3,2,0.6666666666666666,0.5,0.4879870656877756
+measurement/visual_genome_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,visible_strict,oven,4,3,0.75,0.0,0.0757676549255848
+measurement/visual_genome_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,visible_strict,parking meter,1,1,1.0,1.0,0.5696460008621216
+measurement/visual_genome_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,visible_strict,person,144,121,0.8402777777777778,0.3305785123966942,0.3150482236146484
+measurement/visual_genome_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,visible_strict,pizza,11,8,0.7272727272727273,0.375,0.38178486954711843
+measurement/visual_genome_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,visible_strict,potted plant,27,8,0.2962962962962963,0.625,0.4802474348252872
+measurement/visual_genome_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,visible_strict,refrigerator,3,3,1.0,0.6666666666666666,0.6019437909126282
+measurement/visual_genome_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,visible_strict,remote,3,3,1.0,0.3333333333333333,0.34515488396088284
+measurement/visual_genome_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,visible_strict,sandwich,6,4,0.6666666666666666,0.5,0.5053700786083937
+measurement/visual_genome_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,visible_strict,scissors,3,2,0.6666666666666666,0.0,0.08913609944283962
+measurement/visual_genome_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,visible_strict,sheep,2,2,1.0,1.0,0.8143514692783356
+measurement/visual_genome_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,visible_strict,sink,26,20,0.7692307692307693,0.1,0.2552804226404987
+measurement/visual_genome_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,visible_strict,skateboard,29,28,0.9655172413793104,0.2857142857142857,0.35433899558432
+measurement/visual_genome_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,visible_strict,skis,12,8,0.6666666666666666,0.375,0.3480651279678568
+measurement/visual_genome_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,visible_strict,snowboard,1,1,1.0,0.0,0.07858490943908691
+measurement/visual_genome_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,visible_strict,spoon,13,9,0.6923076923076923,0.0,0.09674491440980798
+measurement/visual_genome_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,visible_strict,stop sign,3,3,1.0,0.0,0.033725883113220334
+measurement/visual_genome_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,visible_strict,suitcase,6,4,0.6666666666666666,0.25,0.3055206499993801
+measurement/visual_genome_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,visible_strict,surfboard,17,12,0.7058823529411765,0.08333333333333333,0.23913595007616095
+measurement/visual_genome_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,visible_strict,teddy bear,3,3,1.0,0.3333333333333333,0.33101994456956163
+measurement/visual_genome_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,visible_strict,tennis racket,10,9,0.9,0.4444444444444444,0.44201330731933314
+measurement/visual_genome_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,visible_strict,tie,12,9,0.75,0.2222222222222222,0.3365311680568589
+measurement/visual_genome_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,visible_strict,toilet,8,7,0.875,0.14285714285714285,0.11385593736278159
+measurement/visual_genome_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,visible_strict,toothbrush,5,4,0.8,0.0,0.11601295054424554
+measurement/visual_genome_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,visible_strict,traffic light,3,3,1.0,0.6666666666666666,0.6082114974657694
+measurement/visual_genome_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,visible_strict,train,13,13,1.0,0.3076923076923077,0.31438613652985975
+measurement/visual_genome_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,visible_strict,truck,21,19,0.9047619047619048,0.42105263157894735,0.43201696382541405
+measurement/visual_genome_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,visible_strict,tv,15,10,0.6666666666666666,0.1,0.2349813688953873
+measurement/visual_genome_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,visible_strict,umbrella,23,20,0.8695652173913043,0.3,0.31722489501116796
+measurement/visual_genome_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,visible_strict,vase,8,7,0.875,0.5714285714285714,0.4033939271633114
+measurement/visual_genome_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,visible_strict,wine glass,1,1,1.0,0.0,0.0007683841395191848
+measurement/visual_genome_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,visible_strict,zebra,3,3,1.0,0.3333333333333333,0.3211226878047455

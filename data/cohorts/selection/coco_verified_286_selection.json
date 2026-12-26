@@ -1,0 +1,19 @@
+{
+  "base_rows": 500,
+  "intersection_rows": 286,
+  "selection_uses_vlm_outputs": false,
+  "base": {
+    "path": "cohorts/coco_500.jsonl",
+    "sha256": "b4924602e4ac7bd350869fb53368b14e44096a8f16d122110fe80c0a6e7abee5"
+  },
+  "allow": [
+    {
+      "path": "cohorts/selection/uniqueness_population_1500/damo_yolo/strict_detector_rows.jsonl",
+      "sha256": "09e578b3972bf914c1532565cc731fb72f60052537f85cad8138b67fce6fa496"
+    }
+  ],
+  "output": {
+    "path": "cohorts/coco_verified_286.jsonl",
+    "sha256": "2c65ab81cd394a5194a3aaf4a0fd3a3aba0b79f94a06d49539ac79238920231a"
+  }
+}

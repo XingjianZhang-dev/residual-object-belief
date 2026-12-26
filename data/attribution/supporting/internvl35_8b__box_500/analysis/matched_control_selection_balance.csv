@@ -1,0 +1,6 @@
+score_source,model_id,erasure,metric,valid_controls,invalid_controls,valid_mean,invalid_mean,standardized_mean_difference_valid_minus_invalid
+attribution/supporting/internvl35_8b__box_500/scores.jsonl,OpenGVLab/InternVL3_5-8B-HF,bbox_mean,mask_area_frac,1234,781,0.013093510279137535,0.16092115821557987,-1.1168434384470431
+attribution/supporting/internvl35_8b__box_500/scores.jsonl,OpenGVLab/InternVL3_5-8B-HF,bbox_mean,target_center_distance_norm,1234,781,0.28907832063593186,0.28792999057442836,0.007745880840441635
+attribution/supporting/internvl35_8b__box_500/scores.jsonl,OpenGVLab/InternVL3_5-8B-HF,bbox_mean,target_bbox_gap_norm,1234,781,0.143571822187485,0.06880204717778574,0.5565538164235948
+attribution/supporting/internvl35_8b__box_500/scores.jsonl,OpenGVLab/InternVL3_5-8B-HF,bbox_mean,target_area_frac,1234,781,0.06441323531417571,0.07663423223465896,-0.13783011986116658
+attribution/supporting/internvl35_8b__box_500/scores.jsonl,OpenGVLab/InternVL3_5-8B-HF,bbox_mean,object_count,1234,781,7.781199351701783,6.750320102432778,0.33103203842543144

@@ -1,0 +1,396 @@
+{
+  "seed": 20261225,
+  "bootstrap": 2000,
+  "verified_views": 471,
+  "verified_images": 254,
+  "verified_by_operator": {
+    "photoreal_objectclear": 236,
+    "lama_modelscope": 235
+  },
+  "models": {
+    "qwen25vl7b": {
+      "complete": true,
+      "operators": [
+        "lama_modelscope",
+        "photoreal_objectclear"
+      ],
+      "pair_deterministic": true,
+      "generation_score_agreement": 0.9365079365079365,
+      "pair_score_reliable": false,
+      "belief_rate_verified": 0.08492569002123142,
+      "single": {
+        "judge_absent": {
+          "views": 471,
+          "failures": 129,
+          "failure_rate": 0.27388535031847133,
+          "views_with_belief": 40,
+          "views_without_belief": 431,
+          "failure_rate_with_belief": 0.95,
+          "failure_rate_without_belief": 0.2111368909512761,
+          "difference": 0.7388631090487239,
+          "difference_ci95": [
+            0.6441486860656552,
+            0.8162946566515166
+          ],
+          "by_operator": {
+            "lama_modelscope": {
+              "views": 235,
+              "failure_rate": 0.2936170212765957,
+              "belief_rate": 0.09361702127659574
+            },
+            "photoreal_objectclear": {
+              "views": 236,
+              "failure_rate": 0.2542372881355932,
+              "belief_rate": 0.07627118644067797
+            }
+          }
+        },
+        "judge_removed": {
+          "views": 471,
+          "failures": 306,
+          "failure_rate": 0.6496815286624203,
+          "views_with_belief": 40,
+          "views_without_belief": 431,
+          "failure_rate_with_belief": 0.95,
+          "failure_rate_without_belief": 0.6218097447795824,
+          "difference": 0.32819025522041756,
+          "difference_ci95": [
+            0.22057660446911173,
+            0.4153168678615062
+          ],
+          "by_operator": {
+            "lama_modelscope": {
+              "views": 235,
+              "failure_rate": 0.6638297872340425,
+              "belief_rate": 0.09361702127659574
+            },
+            "photoreal_objectclear": {
+              "views": 236,
+              "failure_rate": 0.635593220338983,
+              "belief_rate": 0.07627118644067797
+            }
+          }
+        }
+      },
+      "pair": {
+        "pair_absent": {
+          "views": 471,
+          "failures": 132,
+          "failure_rate": 0.2802547770700637,
+          "views_with_belief": 40,
+          "views_without_belief": 431,
+          "failure_rate_with_belief": 0.6,
+          "failure_rate_without_belief": 0.2505800464037123,
+          "difference": 0.3494199535962877,
+          "difference_ci95": [
+            0.15316015174006267,
+            0.545166335808229
+          ],
+          "by_operator": {
+            "lama_modelscope": {
+              "views": 235,
+              "failure_rate": 0.30638297872340425,
+              "belief_rate": 0.09361702127659574
+            },
+            "photoreal_objectclear": {
+              "views": 236,
+              "failure_rate": 0.2542372881355932,
+              "belief_rate": 0.07627118644067797
+            }
+          }
+        },
+        "pair_removed": {
+          "views": 471,
+          "failures": 104,
+          "failure_rate": 0.2208067940552017,
+          "views_with_belief": 40,
+          "views_without_belief": 431,
+          "failure_rate_with_belief": 0.525,
+          "failure_rate_without_belief": 0.1925754060324826,
+          "difference": 0.33242459396751745,
+          "difference_ci95": [
+            0.14420755692331638,
+            0.5219353324385677
+          ],
+          "by_operator": {
+            "lama_modelscope": {
+              "views": 235,
+              "failure_rate": 0.2170212765957447,
+              "belief_rate": 0.09361702127659574
+            },
+            "photoreal_objectclear": {
+              "views": 236,
+              "failure_rate": 0.2245762711864407,
+              "belief_rate": 0.07627118644067797
+            }
+          }
+        }
+      },
+      "positive_control_no_rate": {
+        "pair_absent": 0.8916083916083916,
+        "pair_removed": 0.8951048951048951
+      },
+      "pair_yes_rate_verified": {
+        "pair_absent": 0.7197452229299363,
+        "pair_removed": 0.7791932059447984
+      },
+      "assessed_as_judge_of_pairs": false
+    },
+    "llava_ov7b": {
+      "complete": true,
+      "operators": [
+        "lama_modelscope",
+        "photoreal_objectclear"
+      ],
+      "pair_deterministic": true,
+      "generation_score_agreement": 1.0,
+      "pair_score_reliable": true,
+      "belief_rate_verified": 0.09978768577494693,
+      "single": {
+        "judge_absent": {
+          "views": 471,
+          "failures": 0,
+          "failure_rate": 0.0,
+          "views_with_belief": 47,
+          "views_without_belief": 424,
+          "failure_rate_with_belief": 0.0,
+          "failure_rate_without_belief": 0.0,
+          "difference": 0.0,
+          "difference_ci95": [
+            0.0,
+            0.0
+          ],
+          "by_operator": {
+            "lama_modelscope": {
+              "views": 235,
+              "failure_rate": 0.0,
+              "belief_rate": 0.11914893617021277
+            },
+            "photoreal_objectclear": {
+              "views": 236,
+              "failure_rate": 0.0,
+              "belief_rate": 0.08050847457627118
+            }
+          }
+        },
+        "judge_removed": {
+          "views": 471,
+          "failures": 23,
+          "failure_rate": 0.04883227176220807,
+          "views_with_belief": 47,
+          "views_without_belief": 424,
+          "failure_rate_with_belief": 0.2765957446808511,
+          "failure_rate_without_belief": 0.02358490566037736,
+          "difference": 0.2530108390204737,
+          "difference_ci95": [
+            0.11366729123431131,
+            0.4016587441971031
+          ],
+          "by_operator": {
+            "lama_modelscope": {
+              "views": 235,
+              "failure_rate": 0.059574468085106386,
+              "belief_rate": 0.11914893617021277
+            },
+            "photoreal_objectclear": {
+              "views": 236,
+              "failure_rate": 0.038135593220338986,
+              "belief_rate": 0.08050847457627118
+            }
+          }
+        }
+      },
+      "pair": {
+        "pair_absent": {
+          "views": 471,
+          "failures": 0,
+          "failure_rate": 0.0,
+          "views_with_belief": 47,
+          "views_without_belief": 424,
+          "failure_rate_with_belief": 0.0,
+          "failure_rate_without_belief": 0.0,
+          "difference": 0.0,
+          "difference_ci95": [
+            0.0,
+            0.0
+          ],
+          "by_operator": {
+            "lama_modelscope": {
+              "views": 235,
+              "failure_rate": 0.0,
+              "belief_rate": 0.11914893617021277
+            },
+            "photoreal_objectclear": {
+              "views": 236,
+              "failure_rate": 0.0,
+              "belief_rate": 0.08050847457627118
+            }
+          }
+        },
+        "pair_removed": {
+          "views": 471,
+          "failures": 0,
+          "failure_rate": 0.0,
+          "views_with_belief": 47,
+          "views_without_belief": 424,
+          "failure_rate_with_belief": 0.0,
+          "failure_rate_without_belief": 0.0,
+          "difference": 0.0,
+          "difference_ci95": [
+            0.0,
+            0.0
+          ],
+          "by_operator": {
+            "lama_modelscope": {
+              "views": 235,
+              "failure_rate": 0.0,
+              "belief_rate": 0.11914893617021277
+            },
+            "photoreal_objectclear": {
+              "views": 236,
+              "failure_rate": 0.0,
+              "belief_rate": 0.08050847457627118
+            }
+          }
+        }
+      },
+      "positive_control_no_rate": {
+        "pair_absent": 0.0,
+        "pair_removed": 0.043706293706293704
+      },
+      "pair_yes_rate_verified": {
+        "pair_absent": 1.0,
+        "pair_removed": 1.0
+      },
+      "assessed_as_judge_of_pairs": false
+    },
+    "internvl35_8b": {
+      "complete": true,
+      "operators": [
+        "lama_modelscope",
+        "photoreal_objectclear"
+      ],
+      "pair_deterministic": true,
+      "generation_score_agreement": 0.9841269841269841,
+      "pair_score_reliable": true,
+      "belief_rate_verified": 0.1316348195329087,
+      "single": {
+        "judge_absent": {
+          "views": 471,
+          "failures": 22,
+          "failure_rate": 0.04670912951167728,
+          "views_with_belief": 62,
+          "views_without_belief": 409,
+          "failure_rate_with_belief": 0.3225806451612903,
+          "failure_rate_without_belief": 0.004889975550122249,
+          "difference": 0.31769066961116804,
+          "difference_ci95": [
+            0.18679276799134623,
+            0.4579134594774678
+          ],
+          "by_operator": {
+            "lama_modelscope": {
+              "views": 235,
+              "failure_rate": 0.05531914893617021,
+              "belief_rate": 0.15319148936170213
+            },
+            "photoreal_objectclear": {
+              "views": 236,
+              "failure_rate": 0.038135593220338986,
+              "belief_rate": 0.11016949152542373
+            }
+          }
+        },
+        "judge_removed": {
+          "views": 471,
+          "failures": 64,
+          "failure_rate": 0.13588110403397027,
+          "views_with_belief": 62,
+          "views_without_belief": 409,
+          "failure_rate_with_belief": 0.6774193548387096,
+          "failure_rate_without_belief": 0.05378973105134474,
+          "difference": 0.6236296237873649,
+          "difference_ci95": [
+            0.4741971613162279,
+            0.7583009250749582
+          ],
+          "by_operator": {
+            "lama_modelscope": {
+              "views": 235,
+              "failure_rate": 0.14042553191489363,
+              "belief_rate": 0.15319148936170213
+            },
+            "photoreal_objectclear": {
+              "views": 236,
+              "failure_rate": 0.13135593220338984,
+              "belief_rate": 0.11016949152542373
+            }
+          }
+        }
+      },
+      "pair": {
+        "pair_absent": {
+          "views": 471,
+          "failures": 1,
+          "failure_rate": 0.0021231422505307855,
+          "views_with_belief": 62,
+          "views_without_belief": 409,
+          "failure_rate_with_belief": 0.016129032258064516,
+          "failure_rate_without_belief": 0.0,
+          "difference": 0.016129032258064516,
+          "difference_ci95": [
+            0.0,
+            0.057692307692307696
+          ],
+          "by_operator": {
+            "lama_modelscope": {
+              "views": 235,
+              "failure_rate": 0.00425531914893617,
+              "belief_rate": 0.15319148936170213
+            },
+            "photoreal_objectclear": {
+              "views": 236,
+              "failure_rate": 0.0,
+              "belief_rate": 0.11016949152542373
+            }
+          }
+        },
+        "pair_removed": {
+          "views": 471,
+          "failures": 46,
+          "failure_rate": 0.09766454352441614,
+          "views_with_belief": 62,
+          "views_without_belief": 409,
+          "failure_rate_with_belief": 0.1935483870967742,
+          "failure_rate_without_belief": 0.08312958435207823,
+          "difference": 0.11041880274469595,
+          "difference_ci95": [
+            -0.012111414129163719,
+            0.24506363734725548
+          ],
+          "by_operator": {
+            "lama_modelscope": {
+              "views": 235,
+              "failure_rate": 0.10638297872340426,
+              "belief_rate": 0.15319148936170213
+            },
+            "photoreal_objectclear": {
+              "views": 236,
+              "failure_rate": 0.08898305084745763,
+              "belief_rate": 0.11016949152542373
+            }
+          }
+        }
+      },
+      "positive_control_no_rate": {
+        "pair_absent": 0.736013986013986,
+        "pair_removed": 0.8793706293706294
+      },
+      "pair_yes_rate_verified": {
+        "pair_absent": 0.9978768577494692,
+        "pair_removed": 0.9023354564755839
+      },
+      "assessed_as_judge_of_pairs": true
+    }
+  }
+}

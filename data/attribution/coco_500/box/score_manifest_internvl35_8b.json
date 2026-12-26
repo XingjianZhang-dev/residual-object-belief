@@ -1,0 +1,13 @@
+{
+  "model_id": "models/InternVL3_5-8B-HF",
+  "prompts": [
+    "neutral"
+  ],
+  "views_scored": 6064,
+  "score_records": 6064,
+  "generation_audit_records": 58,
+  "generation_score_agreement": 0.9827586206896551,
+  "max_pixels": null,
+  "batch_size": 4,
+  "mock": false
+}

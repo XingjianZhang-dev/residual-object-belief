@@ -1,0 +1,81 @@
+score_source,model_id,erasure,residual_category,attempted_controls,valid_controls,valid_rate
+attribution/coco_2000/qwen25vl7b__lama/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,lama,airplane,12,9,0.75
+attribution/coco_2000/qwen25vl7b__lama/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,lama,apple,38,28,0.7368421052631579
+attribution/coco_2000/qwen25vl7b__lama/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,lama,backpack,61,59,0.9672131147540983
+attribution/coco_2000/qwen25vl7b__lama/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,lama,banana,47,42,0.8936170212765957
+attribution/coco_2000/qwen25vl7b__lama/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,lama,baseball bat,21,18,0.8571428571428571
+attribution/coco_2000/qwen25vl7b__lama/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,lama,baseball glove,13,13,1.0
+attribution/coco_2000/qwen25vl7b__lama/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,lama,bear,1,False,0.0
+attribution/coco_2000/qwen25vl7b__lama/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,lama,bed,72,14,0.19444444444444445
+attribution/coco_2000/qwen25vl7b__lama/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,lama,bench,90,65,0.7222222222222222
+attribution/coco_2000/qwen25vl7b__lama/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,lama,bicycle,60,51,0.85
+attribution/coco_2000/qwen25vl7b__lama/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,lama,bird,53,50,0.9433962264150944
+attribution/coco_2000/qwen25vl7b__lama/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,lama,boat,49,42,0.8571428571428571
+attribution/coco_2000/qwen25vl7b__lama/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,lama,book,221,202,0.9140271493212669
+attribution/coco_2000/qwen25vl7b__lama/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,lama,bottle,254,220,0.8661417322834646
+attribution/coco_2000/qwen25vl7b__lama/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,lama,bowl,199,109,0.5477386934673367
+attribution/coco_2000/qwen25vl7b__lama/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,lama,broccoli,77,27,0.35064935064935066
+attribution/coco_2000/qwen25vl7b__lama/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,lama,bus,44,19,0.4318181818181818
+attribution/coco_2000/qwen25vl7b__lama/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,lama,cake,54,24,0.4444444444444444
+attribution/coco_2000/qwen25vl7b__lama/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,lama,car,481,430,0.893970893970894
+attribution/coco_2000/qwen25vl7b__lama/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,lama,carrot,126,89,0.7063492063492064
+attribution/coco_2000/qwen25vl7b__lama/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,lama,cat,72,20,0.2777777777777778
+attribution/coco_2000/qwen25vl7b__lama/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,lama,cell phone,99,84,0.8484848484848485
+attribution/coco_2000/qwen25vl7b__lama/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,lama,chair,304,246,0.8092105263157895
+attribution/coco_2000/qwen25vl7b__lama/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,lama,clock,40,39,0.975
+attribution/coco_2000/qwen25vl7b__lama/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,lama,couch,100,55,0.55
+attribution/coco_2000/qwen25vl7b__lama/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,lama,cow,26,16,0.6153846153846154
+attribution/coco_2000/qwen25vl7b__lama/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,lama,cup,227,162,0.7136563876651982
+attribution/coco_2000/qwen25vl7b__lama/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,lama,dining table,172,42,0.2441860465116279
+attribution/coco_2000/qwen25vl7b__lama/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,lama,dog,82,34,0.4146341463414634
+attribution/coco_2000/qwen25vl7b__lama/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,lama,donut,53,35,0.660377358490566
+attribution/coco_2000/qwen25vl7b__lama/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,lama,elephant,11,4,0.36363636363636365
+attribution/coco_2000/qwen25vl7b__lama/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,lama,fire hydrant,20,18,0.9
+attribution/coco_2000/qwen25vl7b__lama/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,lama,fork,58,26,0.4482758620689655
+attribution/coco_2000/qwen25vl7b__lama/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,lama,frisbee,22,22,1.0
+attribution/coco_2000/qwen25vl7b__lama/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,lama,giraffe,18,13,0.7222222222222222
+attribution/coco_2000/qwen25vl7b__lama/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,lama,hair drier,5,5,1.0
+attribution/coco_2000/qwen25vl7b__lama/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,lama,handbag,87,76,0.8735632183908046
+attribution/coco_2000/qwen25vl7b__lama/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,lama,horse,44,28,0.6363636363636364
+attribution/coco_2000/qwen25vl7b__lama/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,lama,hot dog,36,15,0.4166666666666667
+attribution/coco_2000/qwen25vl7b__lama/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,lama,keyboard,71,47,0.6619718309859155
+attribution/coco_2000/qwen25vl7b__lama/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,lama,kite,25,20,0.8
+attribution/coco_2000/qwen25vl7b__lama/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,lama,knife,73,58,0.7945205479452054
+attribution/coco_2000/qwen25vl7b__lama/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,lama,laptop,94,44,0.46808510638297873
+attribution/coco_2000/qwen25vl7b__lama/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,lama,microwave,16,12,0.75
+attribution/coco_2000/qwen25vl7b__lama/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,lama,motorcycle,62,38,0.6129032258064516
+attribution/coco_2000/qwen25vl7b__lama/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,lama,mouse,50,49,0.98
+attribution/coco_2000/qwen25vl7b__lama/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,lama,orange,37,21,0.5675675675675675
+attribution/coco_2000/qwen25vl7b__lama/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,lama,oven,52,30,0.5769230769230769
+attribution/coco_2000/qwen25vl7b__lama/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,lama,parking meter,18,16,0.8888888888888888
+attribution/coco_2000/qwen25vl7b__lama/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,lama,person,2258,1430,0.633303808680248
+attribution/coco_2000/qwen25vl7b__lama/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,lama,pizza,83,35,0.42168674698795183
+attribution/coco_2000/qwen25vl7b__lama/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,lama,potted plant,102,84,0.8235294117647058
+attribution/coco_2000/qwen25vl7b__lama/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,lama,refrigerator,39,15,0.38461538461538464
+attribution/coco_2000/qwen25vl7b__lama/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,lama,remote,127,119,0.937007874015748
+attribution/coco_2000/qwen25vl7b__lama/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,lama,sandwich,69,25,0.36231884057971014
+attribution/coco_2000/qwen25vl7b__lama/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,lama,scissors,4,4,1.0
+attribution/coco_2000/qwen25vl7b__lama/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,lama,sheep,25,12,0.48
+attribution/coco_2000/qwen25vl7b__lama/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,lama,sink,75,69,0.92
+attribution/coco_2000/qwen25vl7b__lama/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,lama,skateboard,37,34,0.918918918918919
+attribution/coco_2000/qwen25vl7b__lama/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,lama,skis,38,34,0.8947368421052632
+attribution/coco_2000/qwen25vl7b__lama/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,lama,snowboard,14,13,0.9285714285714286
+attribution/coco_2000/qwen25vl7b__lama/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,lama,spoon,76,53,0.6973684210526315
+attribution/coco_2000/qwen25vl7b__lama/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,lama,sports ball,77,76,0.987012987012987
+attribution/coco_2000/qwen25vl7b__lama/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,lama,stop sign,18,16,0.8888888888888888
+attribution/coco_2000/qwen25vl7b__lama/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,lama,suitcase,42,29,0.6904761904761905
+attribution/coco_2000/qwen25vl7b__lama/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,lama,surfboard,54,40,0.7407407407407407
+attribution/coco_2000/qwen25vl7b__lama/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,lama,teddy bear,55,26,0.4727272727272727
+attribution/coco_2000/qwen25vl7b__lama/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,lama,tennis racket,51,47,0.9215686274509803
+attribution/coco_2000/qwen25vl7b__lama/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,lama,tie,32,25,0.78125
+attribution/coco_2000/qwen25vl7b__lama/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,lama,toaster,2,1,0.5
+attribution/coco_2000/qwen25vl7b__lama/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,lama,toilet,47,31,0.6595744680851063
+attribution/coco_2000/qwen25vl7b__lama/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,lama,toothbrush,31,31,1.0
+attribution/coco_2000/qwen25vl7b__lama/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,lama,traffic light,127,125,0.984251968503937
+attribution/coco_2000/qwen25vl7b__lama/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,lama,train,19,5,0.2631578947368421
+attribution/coco_2000/qwen25vl7b__lama/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,lama,truck,103,70,0.6796116504854369
+attribution/coco_2000/qwen25vl7b__lama/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,lama,tv,102,51,0.5
+attribution/coco_2000/qwen25vl7b__lama/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,lama,umbrella,56,29,0.5178571428571429
+attribution/coco_2000/qwen25vl7b__lama/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,lama,vase,62,57,0.9193548387096774
+attribution/coco_2000/qwen25vl7b__lama/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,lama,wine glass,51,27,0.5294117647058824
+attribution/coco_2000/qwen25vl7b__lama/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,lama,zebra,8,7,0.875

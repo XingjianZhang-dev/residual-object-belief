@@ -1,0 +1,4 @@
+erasure,view_type,edits,unique_rows,mean_edited_fraction,outside_mean_abs_change,outside_max_abs_change,inside_mean_abs_change,boundary_mean_abs_change
+automatic_bbox_mean,target_erased,1329,1329,0.17608632253240816,0.0,0,57.601782239370515,24.539322451436014
+automatic_bbox_mean,target_matched_random_edit,1329,1329,0.168252603470912,0.0,0,46.56431850829214,24.34837221684963
+automatic_bbox_mean,wrong_object_erased,907,907,0.1766666482840346,0.0,0,57.422880301189565,25.246901282433257

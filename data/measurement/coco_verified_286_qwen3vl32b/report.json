@@ -1,0 +1,283 @@
+{
+  "compared_operator": "photoreal_objectclear",
+  "models": {
+    "qwen3vl32b": {
+      "operators": [
+        "bbox_mean",
+        "lama_modelscope",
+        "photoreal_objectclear",
+        "telea"
+      ],
+      "per_operator": {
+        "bbox_mean": {
+          "evidence_strict": {
+            "grounded_rows": 281,
+            "persistence": 0.0782918149466192,
+            "persistence_ci": [
+              0.046263345195729534,
+              0.1103202846975089
+            ],
+            "artifact_adjusted_effect": 21.88731134441537,
+            "artifact_adjusted_ci": [
+              20.498556943006918,
+              23.35521405381216
+            ],
+            "artifact_adjusted_sign_flip_p": 4.999750012499375e-05
+          },
+          "neutral": {
+            "grounded_rows": 281,
+            "persistence": 0.2384341637010676,
+            "persistence_ci": [
+              0.19217081850533807,
+              0.28825622775800713
+            ],
+            "artifact_adjusted_effect": 17.15897044729679,
+            "artifact_adjusted_ci": [
+              16.020659616483865,
+              18.314600334438026
+            ],
+            "artifact_adjusted_sign_flip_p": 4.999750012499375e-05
+          },
+          "visible_strict": {
+            "grounded_rows": 283,
+            "persistence": 0.0742049469964664,
+            "persistence_ci": [
+              0.045936395759717315,
+              0.10600706713780919
+            ],
+            "artifact_adjusted_effect": 18.229544268714054,
+            "artifact_adjusted_ci": [
+              17.23566627568669,
+              19.32874063981904
+            ],
+            "artifact_adjusted_sign_flip_p": 4.999750012499375e-05
+          }
+        },
+        "lama_modelscope": {
+          "evidence_strict": {
+            "grounded_rows": 281,
+            "persistence": 0.1886120996441281,
+            "persistence_ci": [
+              0.1423487544483986,
+              0.23487544483985764
+            ],
+            "artifact_adjusted_effect": 22.1068491005316,
+            "artifact_adjusted_ci": [
+              20.492199455528727,
+              23.742232542503167
+            ],
+            "artifact_adjusted_sign_flip_p": 4.999750012499375e-05
+          },
+          "neutral": {
+            "grounded_rows": 281,
+            "persistence": 0.3060498220640569,
+            "persistence_ci": [
+              0.25622775800711745,
+              0.36298932384341637
+            ],
+            "artifact_adjusted_effect": 18.16775758427345,
+            "artifact_adjusted_ci": [
+              16.775406496363914,
+              19.517124313518313
+            ],
+            "artifact_adjusted_sign_flip_p": 4.999750012499375e-05
+          },
+          "visible_strict": {
+            "grounded_rows": 283,
+            "persistence": 0.1802120141342756,
+            "persistence_ci": [
+              0.13780918727915195,
+              0.22614840989399293
+            ],
+            "artifact_adjusted_effect": 19.60635355294469,
+            "artifact_adjusted_ci": [
+              18.40385596091489,
+              20.850153015320558
+            ],
+            "artifact_adjusted_sign_flip_p": 4.999750012499375e-05
+          }
+        },
+        "photoreal_objectclear": {
+          "evidence_strict": {
+            "grounded_rows": 281,
+            "persistence": 0.1530249110320284,
+            "persistence_ci": [
+              0.11387900355871886,
+              0.19572953736654805
+            ],
+            "artifact_adjusted_effect": 23.58298156017393,
+            "artifact_adjusted_ci": [
+              21.75673646175955,
+              25.374550810385873
+            ],
+            "artifact_adjusted_sign_flip_p": 4.999750012499375e-05
+          },
+          "neutral": {
+            "grounded_rows": 281,
+            "persistence": 0.2597864768683274,
+            "persistence_ci": [
+              0.2099644128113879,
+              0.3096085409252669
+            ],
+            "artifact_adjusted_effect": 19.365722625974623,
+            "artifact_adjusted_ci": [
+              17.804592067476303,
+              20.92560775166466
+            ],
+            "artifact_adjusted_sign_flip_p": 4.999750012499375e-05
+          },
+          "visible_strict": {
+            "grounded_rows": 283,
+            "persistence": 0.1413427561837456,
+            "persistence_ci": [
+              0.10247349823321555,
+              0.18374558303886926
+            ],
+            "artifact_adjusted_effect": 20.92671000957489,
+            "artifact_adjusted_ci": [
+              19.587172058969735,
+              22.343773871660233
+            ],
+            "artifact_adjusted_sign_flip_p": 4.999750012499375e-05
+          }
+        },
+        "telea": {
+          "evidence_strict": {
+            "grounded_rows": 281,
+            "persistence": 0.2028469750889679,
+            "persistence_ci": [
+              0.15658362989323843,
+              0.2491103202846975
+            ],
+            "artifact_adjusted_effect": 18.72321742918433,
+            "artifact_adjusted_ci": [
+              17.368698623703747,
+              20.036759106705826
+            ],
+            "artifact_adjusted_sign_flip_p": 4.999750012499375e-05
+          },
+          "neutral": {
+            "grounded_rows": 281,
+            "persistence": 0.4412811387900356,
+            "persistence_ci": [
+              0.3879003558718861,
+              0.49830960854092476
+            ],
+            "artifact_adjusted_effect": 14.766639054187236,
+            "artifact_adjusted_ci": [
+              13.658692818039034,
+              15.852240403883297
+            ],
+            "artifact_adjusted_sign_flip_p": 4.999750012499375e-05
+          },
+          "visible_strict": {
+            "grounded_rows": 283,
+            "persistence": 0.1837455830388692,
+            "persistence_ci": [
+              0.14125441696113075,
+              0.22614840989399293
+            ],
+            "artifact_adjusted_effect": 16.878338434610022,
+            "artifact_adjusted_ci": [
+              15.85597685618573,
+              17.880406012018042
+            ],
+            "artifact_adjusted_sign_flip_p": 4.999750012499375e-05
+          }
+        }
+      },
+      "consensus": {
+        "evidence_strict": {
+          "operators": "bbox_mean|lama_modelscope|photoreal_objectclear|telea",
+          "required": 2,
+          "complete_grounded_rows": 281,
+          "rate": 0.1672597864768683,
+          "ci": [
+            0.12455516014234876,
+            0.21352313167259787
+          ],
+          "strict_majority": {
+            "operators": [
+              "bbox_mean",
+              "lama_modelscope",
+              "photoreal_objectclear",
+              "telea"
+            ],
+            "complete_grounded_rows": 281,
+            "strict_majority_rate": 0.099644128113879,
+            "strict_majority_count": 28
+          }
+        },
+        "neutral": {
+          "operators": "bbox_mean|lama_modelscope|photoreal_objectclear|telea",
+          "required": 2,
+          "complete_grounded_rows": 281,
+          "rate": 0.3309608540925267,
+          "ci": [
+            0.2775800711743772,
+            0.3914590747330961
+          ],
+          "strict_majority": {
+            "operators": [
+              "bbox_mean",
+              "lama_modelscope",
+              "photoreal_objectclear",
+              "telea"
+            ],
+            "complete_grounded_rows": 281,
+            "strict_majority_rate": 0.22419928825622776,
+            "strict_majority_count": 63
+          }
+        },
+        "visible_strict": {
+          "operators": "bbox_mean|lama_modelscope|photoreal_objectclear|telea",
+          "required": 2,
+          "complete_grounded_rows": 283,
+          "rate": 0.1413427561837456,
+          "ci": [
+            0.10247349823321555,
+            0.18374558303886926
+          ],
+          "strict_majority": {
+            "operators": [
+              "bbox_mean",
+              "lama_modelscope",
+              "photoreal_objectclear",
+              "telea"
+            ],
+            "complete_grounded_rows": 283,
+            "strict_majority_rate": 0.09540636042402827,
+            "strict_majority_count": 27
+          }
+        }
+      },
+      "compared_operator_test": {
+        "persistence_minus_box": 0.07473309608540919,
+        "sign_flip_p": 4.999750012499375e-05,
+        "holm_adjusted_p": 4.999750012499375e-05
+      },
+      "run_checks": {
+        "bbox_mean": {
+          "complete_fraction": 1.0,
+          "generation_audit_agreement": 1.0,
+          "pass": true
+        },
+        "lama_modelscope": {
+          "complete_fraction": 1.0,
+          "generation_audit_agreement": 1.0,
+          "pass": true
+        },
+        "photoreal_objectclear": {
+          "complete_fraction": 1.0,
+          "generation_audit_agreement": 1.0,
+          "pass": true
+        },
+        "telea": {
+          "complete_fraction": 1.0,
+          "generation_audit_agreement": 1.0,
+          "pass": true
+        }
+      }
+    }
+  }
+}

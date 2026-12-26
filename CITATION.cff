@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+message: "If you use this code or these data, please cite the article below."
+title: "Residual Object Belief after Visual Deletion: code and data"
+type: software
+version: 1.0.0
+date-released: 2026-12-26
+license: MIT
+repository-code: "https://github.com/XingjianZhang-dev/residual-object-belief"
+authors:
+  - family-names: Zhang
+    given-names: Xingjian
+    orcid: "https://orcid.org/0009-0009-9141-8819"
+    affiliation: "Department of Electrical and Computer Engineering, Carnegie Mellon University"
+  - family-names: Wang
+    given-names: Jiangnan
+    orcid: "https://orcid.org/0009-0007-3421-3011"
+    affiliation: "Department of Environmental Sciences and Engineering, Gillings School of Global Public Health, University of North Carolina at Chapel Hill"
+keywords:
+  - vision-language models
+  - object hallucination
+  - counterfactual evaluation
+  - visual grounding
+  - image editing
+  - attribution
+preferred-citation:
+  type: article
+  title: "Residual Object Belief after Visual Deletion: Measurement and Attribution in Vision-Language Models"
+  authors:
+    - family-names: Zhang
+      given-names: Xingjian
+      orcid: "https://orcid.org/0009-0009-9141-8819"
+    - family-names: Wang
+      given-names: Jiangnan
+      orcid: "https://orcid.org/0009-0007-3421-3011"
+  year: 2026

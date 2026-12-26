@@ -1,0 +1,20 @@
+{
+  "selection_seed": 20260810,
+  "selection_uses_model_outputs": false,
+  "candidate_rows": 4976,
+  "population_rows": 1500,
+  "stratified_rows": 1000,
+  "population_stratified_image_overlap": 0,
+  "cohorts_are_image_disjoint": true,
+  "unique_images_downloaded": 2500,
+  "annotation_source": "datasets/coco2017/annotations/instances_val2017.json",
+  "image_source": "datasets/coco2017/val2017",
+  "uses_existing_source_data": true,
+  "filters": {
+    "unique_target_category_within_image": true,
+    "min_area_frac": 0.002,
+    "max_area_frac": 0.4,
+    "max_objects": 12,
+    "at_least_one_residual_object": true
+  }
+}

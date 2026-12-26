@@ -1,0 +1,4 @@
+model_id,prompt_id,engines,required_positive_engines,complete_grounded_rows,consensus_false_yes_rate,consensus_false_yes_rate_ci,consensus_category_macro_false_yes_rate,consensus_category_macro_false_yes_rate_ci
+models/Qwen3-VL-32B-Instruct,evidence_strict,bbox_mean|lama_modelscope|photoreal_objectclear|telea,2,281,0.16725978647686832,"[0.12455516014234876, 0.21352313167259787]",0.21240763546798028,"[0.1472436167227834, 0.2606249253259681]"
+models/Qwen3-VL-32B-Instruct,neutral,bbox_mean|lama_modelscope|photoreal_objectclear|telea,2,281,0.3309608540925267,"[0.2775800711743772, 0.3914590747330961]",0.34086965294592414,"[0.2811562450716503, 0.39958683286594343]"
+models/Qwen3-VL-32B-Instruct,visible_strict,bbox_mean|lama_modelscope|photoreal_objectclear|telea,2,283,0.1413427561837456,"[0.10247349823321555, 0.18374558303886926]",0.18009031198686373,"[0.12149343682584525, 0.22943773196876627]"

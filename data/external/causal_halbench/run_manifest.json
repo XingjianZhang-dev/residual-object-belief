@@ -1,0 +1,23 @@
+{
+  "dataset_id": "MM-Hallu/Causal-HalBench",
+  "split": "train",
+  "dataset_records": 9709,
+  "evaluated_records": 9709,
+  "model_id": "models/Qwen2.5-VL-7B-Instruct",
+  "max_pixels": 262144,
+  "gpu_memory_fraction": 0.3,
+  "official_metrics": [
+    "CAC",
+    "NAC",
+    "CHR",
+    "CPR-target",
+    "CPR-absent"
+  ],
+  "additional_uncertainty": "scene-level paired bootstrap",
+  "runtime_seconds": {
+    "model_load": 4.902524050325155,
+    "scoring_pending_tasks": 1006.103543408215,
+    "total_current_invocation": 1242.402944944799
+  },
+  "cuda_peak_memory_allocated_mib": 18424.482421875
+}

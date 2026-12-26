@@ -1,0 +1,18 @@
+{
+  "model_id": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "erasure": "bbox_mean",
+  "rows": 2000,
+  "views": 27493,
+  "prompts": [
+    "neutral",
+    "visible_strict",
+    "evidence_strict"
+  ],
+  "score_records": 82479,
+  "generation_audit_records": 64,
+  "generation_audit_parse_rate": 1.0,
+  "generation_score_agreement": 1.0,
+  "max_residuals": 12,
+  "include_pairs": false,
+  "selection_outcome_blind": true
+}

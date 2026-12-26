@@ -1,0 +1,240 @@
+{
+  "subset": {
+    "skip": 0,
+    "count": null,
+    "rows_scored": 1360,
+    "design_A_rows_with_views": 1360
+  },
+  "design_A": {
+    "localstat_ablation|audit": {
+      "images": 274,
+      "top1": 0.5802919708029197,
+      "top1_ci95": [
+        0.5218978102189781,
+        0.6386861313868614
+      ],
+      "mrr": 0.7307250028965357,
+      "mean_candidates": 4.711678832116788
+    },
+    "localstat_ablation|cooccurrence_prior": {
+      "images": 274,
+      "top1": 0.43795620437956206,
+      "top1_ci95": [
+        0.3831204379562044,
+        0.5
+      ],
+      "mrr": 0.6403415015641293,
+      "mean_candidates": 4.711678832116788
+    },
+    "localstat_ablation|largest": {
+      "images": 274,
+      "top1": 0.40145985401459855,
+      "top1_ci95": [
+        0.3467153284671533,
+        0.45985401459854014
+      ],
+      "mrr": 0.6200005793071487,
+      "mean_candidates": 4.711678832116788
+    },
+    "localstat_ablation|nearest": {
+      "images": 274,
+      "top1": 0.44525547445255476,
+      "top1_ci95": [
+        0.38686131386861317,
+        0.5036496350364964
+      ],
+      "mrr": 0.6591878113775924,
+      "mean_candidates": 4.711678832116788
+    },
+    "localstat_ablation|random": {
+      "images": 274,
+      "top1": 0.28102189781021897,
+      "top1_ci95": [
+        0.22992700729927007,
+        0.3357664233576642
+      ],
+      "mrr": 0.528086258834434,
+      "mean_candidates": 4.711678832116788
+    },
+    "matched_random_ablation|audit": {
+      "images": 267,
+      "top1": 0.5655430711610487,
+      "top1_ci95": [
+        0.5056179775280899,
+        0.6254681647940075
+      ],
+      "mrr": 0.7183046354394669,
+      "mean_candidates": 4.681647940074907
+    },
+    "matched_random_ablation|cooccurrence_prior": {
+      "images": 267,
+      "top1": 0.44569288389513106,
+      "top1_ci95": [
+        0.3857677902621723,
+        0.5019662921348301
+      ],
+      "mrr": 0.6433297663634743,
+      "mean_candidates": 4.681647940074907
+    },
+    "matched_random_ablation|largest": {
+      "images": 267,
+      "top1": 0.4044943820224719,
+      "top1_ci95": [
+        0.3445692883895131,
+        0.4606741573033708
+      ],
+      "mrr": 0.6237753403483741,
+      "mean_candidates": 4.681647940074907
+    },
+    "matched_random_ablation|nearest": {
+      "images": 267,
+      "top1": 0.4419475655430712,
+      "top1_ci95": [
+        0.38202247191011235,
+        0.50187265917603
+      ],
+      "mrr": 0.658367516794483,
+      "mean_candidates": 4.681647940074907
+    },
+    "matched_random_ablation|random": {
+      "images": 267,
+      "top1": 0.2808988764044944,
+      "top1_ci95": [
+        0.22846441947565543,
+        0.3333333333333333
+      ],
+      "mrr": 0.5290618869270555,
+      "mean_candidates": 4.681647940074907
+    }
+  },
+  "design_A_paired": {
+    "localstat_ablation|audit_minus_cooccurrence_prior": {
+      "images": 274,
+      "top1_difference": 0.14233576642335766,
+      "ci95": [
+        0.06934306569343066,
+        0.21532846715328466
+      ],
+      "mrr_difference": 0.09038350133240645,
+      "mrr_ci95": [
+        0.04290424776966749,
+        0.13936493453829205
+      ]
+    },
+    "localstat_ablation|audit_minus_largest": {
+      "images": 274,
+      "top1_difference": 0.17883211678832117,
+      "ci95": [
+        0.10948905109489052,
+        0.24817518248175183
+      ],
+      "mrr_difference": 0.1107244235893871,
+      "mrr_ci95": [
+        0.06728333912640481,
+        0.15399917448731315
+      ]
+    },
+    "localstat_ablation|audit_minus_nearest": {
+      "images": 274,
+      "top1_difference": 0.13503649635036497,
+      "ci95": [
+        0.05474452554744526,
+        0.2116788321167883
+      ],
+      "mrr_difference": 0.07153719151894333,
+      "mrr_ci95": [
+        0.02030728623566215,
+        0.1224435899664002
+      ]
+    },
+    "localstat_ablation|audit_minus_random": {
+      "images": 274,
+      "top1_difference": 0.29927007299270075,
+      "ci95": [
+        0.22262773722627738,
+        0.3759124087591241
+      ],
+      "mrr_difference": 0.20263874406210172,
+      "mrr_ci95": [
+        0.1540142364731781,
+        0.25258103058741743
+      ]
+    },
+    "matched_random_ablation|audit_minus_cooccurrence_prior": {
+      "images": 267,
+      "top1_difference": 0.1198501872659176,
+      "ci95": [
+        0.0449438202247191,
+        0.19850187265917604
+      ],
+      "mrr_difference": 0.07497486907599267,
+      "mrr_ci95": [
+        0.024786863417481392,
+        0.12645239176138048
+      ]
+    },
+    "matched_random_ablation|audit_minus_largest": {
+      "images": 267,
+      "top1_difference": 0.16104868913857678,
+      "ci95": [
+        0.0898876404494382,
+        0.23220973782771537
+      ],
+      "mrr_difference": 0.09452929509109285,
+      "mrr_ci95": [
+        0.05063329252935995,
+        0.1382030882662905
+      ]
+    },
+    "matched_random_ablation|audit_minus_nearest": {
+      "images": 267,
+      "top1_difference": 0.12359550561797752,
+      "ci95": [
+        0.04119850187265917,
+        0.20599250936329588
+      ],
+      "mrr_difference": 0.059937118644983814,
+      "mrr_ci95": [
+        0.005119415800595578,
+        0.11372145072987766
+      ]
+    },
+    "matched_random_ablation|audit_minus_random": {
+      "images": 267,
+      "top1_difference": 0.2846441947565543,
+      "ci95": [
+        0.20973782771535582,
+        0.355898876404493
+      ],
+      "mrr_difference": 0.18924274851241146,
+      "mrr_ci95": [
+        0.13949009557857872,
+        0.23871151320589515
+      ]
+    }
+  },
+  "design_B": {
+    "cue": {
+      "images": 75,
+      "share_first_above_second": 0.49333333333333335,
+      "ci95": [
+        0.38666666666666666,
+        0.6133333333333333
+      ],
+      "mean_s_first": 0.24146387736002603,
+      "mean_s_second": 0.14338160196940103,
+      "note": "cue: first = planted cue, second = planted irrelevant; negative: two irrelevant plants (chance 0.5)"
+    },
+    "negative": {
+      "images": 72,
+      "share_first_above_second": 0.4583333333333333,
+      "ci95": [
+        0.3472222222222222,
+        0.5694444444444444
+      ],
+      "mean_s_first": 0.027484205034044053,
+      "mean_s_second": -0.04240120781792535,
+      "note": "cue: first = planted cue, second = planted irrelevant; negative: two irrelevant plants (chance 0.5)"
+    }
+  }
+}

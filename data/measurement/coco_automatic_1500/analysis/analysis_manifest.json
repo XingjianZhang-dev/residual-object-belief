@@ -1,0 +1,11 @@
+{
+  "automatic_rows": "measurement/coco_automatic_1500/views/automatic_rows.jsonl",
+  "scores": "measurement/coco_automatic_1500/qwen25vl7b/scores.jsonl",
+  "multiplicity_audit": "measurement/coco_automatic_1500/views/multiplicity_audit/automatic_detector_multiplicity_audit.jsonl",
+  "selection_uses_ground_truth": false,
+  "ground_truth_scope": "evaluation-only subsets after target selection",
+  "detector_input_coverage": 0.886,
+  "detector_same_label_iou50_precision": 0.964635063957863,
+  "bootstrap_unit": "image/row",
+  "binary_test": "exact McNemar"
+}

@@ -1,0 +1,11 @@
+# Packages for the analyses, tables and figures (no model library, no GPU).
+# scripts/reproduce_summaries.py agrees with the released summaries value by value under these versions.
+numpy==2.3.2
+pandas==3.0.5
+scipy==1.18.0
+statsmodels==0.14.6
+pillow==11.3.0
+opencv-python-headless
+pycocotools==2.0.11
+tqdm==4.70.0
+matplotlib==3.10.5

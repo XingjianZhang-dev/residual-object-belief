@@ -1,0 +1,30 @@
+{
+  "model": "internvl35_8b",
+  "operators": [
+    "lama_modelscope",
+    "photoreal_objectclear"
+  ],
+  "settings": {
+    "max_pixels": 262144,
+    "gpu_memory_fraction": 0.6,
+    "batch_size": 4,
+    "generation_audit_fraction": 0.02
+  },
+  "pair_deterministic": true,
+  "generation_audit_records": 63,
+  "generation_audit_parsed": 63,
+  "generation_score_agreement": 0.9841269841269841,
+  "expected": {
+    "presence": 572,
+    "single": 1144,
+    "pair": 2288
+  },
+  "have": {
+    "presence": 572,
+    "single": 1144,
+    "pair": 2288
+  },
+  "complete": true,
+  "mock": false,
+  "seconds": 5328.1
+}

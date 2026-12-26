@@ -1,0 +1,30 @@
+{
+  "model_id": "models/Qwen2.5-VL-7B-Instruct",
+  "erasure": "bbox_mean",
+  "lama_model": null,
+  "rows": 1000,
+  "views": 5000,
+  "prompts": [
+    "neutral",
+    "visible_strict",
+    "evidence_strict"
+  ],
+  "score_records": 18000,
+  "max_residuals": 0,
+  "include_pairs": false,
+  "include_hard_absent": true,
+  "hard_absent_selection_uses_model_outputs": false,
+  "max_pixels": 262144,
+  "gpu_memory_fraction": 0.3,
+  "generation_audit_fraction": 0.02,
+  "generation_audit_records": 346,
+  "generation_score_agreement": 0.9855491329479769,
+  "selection_outcome_blind": false,
+  "runtime_seconds": {
+    "model_load": 11.61450370028615,
+    "scoring_pending_tasks": 2416.258150752634,
+    "generation_audit": 36.894166611135006,
+    "total_current_invocation": 2580.2213569544256
+  },
+  "cuda_peak_memory_allocated_mib": 18536.603515625
+}

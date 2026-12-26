@@ -1,0 +1,50 @@
+{
+  "bbox_mean|damoyolo": {
+    "detections": 4,
+    "at_removed_region": 2,
+    "elsewhere": 2,
+    "score_reproduced": true
+  },
+  "bbox_mean|owlv2": {
+    "detections": 26,
+    "at_removed_region": 11,
+    "elsewhere": 15,
+    "score_reproduced": true
+  },
+  "lama_modelscope|damoyolo": {
+    "detections": 3,
+    "at_removed_region": 3,
+    "elsewhere": 0,
+    "score_reproduced": true
+  },
+  "lama_modelscope|owlv2": {
+    "detections": 43,
+    "at_removed_region": 28,
+    "elsewhere": 15,
+    "score_reproduced": true
+  },
+  "photoreal_objectclear|damoyolo": {
+    "detections": 8,
+    "at_removed_region": 8,
+    "elsewhere": 0,
+    "score_reproduced": true
+  },
+  "photoreal_objectclear|owlv2": {
+    "detections": 38,
+    "at_removed_region": 24,
+    "elsewhere": 14,
+    "score_reproduced": true
+  },
+  "telea|damoyolo": {
+    "detections": 4,
+    "at_removed_region": 4,
+    "elsewhere": 0,
+    "score_reproduced": true
+  },
+  "telea|owlv2": {
+    "detections": 56,
+    "at_removed_region": 44,
+    "elsewhere": 12,
+    "score_reproduced": true
+  }
+}

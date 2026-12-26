@@ -1,0 +1,32 @@
+{
+  "benchmark": "BEAF_v1",
+  "official_repository": "https://github.com/kaist-ami/BEAF",
+  "official_repo_commit": "2f7c09f54ac6f731332d6888534389b417bbbad6",
+  "qna_sha256": "d4b7c0b189555d29a10002cd3989a85d9323dec9ea1e3bbd31ec29dac160cc0b",
+  "qna_records": 26064,
+  "unique_images": 2223,
+  "original_image_clusters": 500,
+  "removed_object_transitions": 1778,
+  "preserved_object_transitions": 18635,
+  "missing_images": [],
+  "model_id": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "threshold": "p_yes >= 0.5",
+  "generation_audit_records": 64,
+  "generation_audit_parse_rate": 1.0,
+  "generation_score_agreement": 1.0,
+  "bootstrap_unit": "original_image_cluster",
+  "bootstrap_repeats": 5000,
+  "official_constant_correction": {
+    "repository_qna_records": 26064,
+    "official_script_hardcoded_total": 26118,
+    "repository_removed_transitions": 1778,
+    "official_script_hardcoded_removed_transitions": 1727
+  },
+  "dataset_archive_sha256": "daa179c39deb1e053cc823fe972447c4dc9a934f7ec03dd640c6ac782057666d",
+  "official_metric_code_sha256": "4ef45f7287169e94b510394aae0632ffc654314bdafeffb1a4b9898944cb53fc",
+  "official_current_v1_crosscheck_valid": true,
+  "official_current_v1_crosscheck_max_abs_diff": 1.1102230246251565e-16,
+  "scoring_processor": "transformers 4.57.6 default fast Qwen2VLImageProcessor",
+  "scores_sha256": "92531bf421eb4bc613c39cbb954e941d7d981ede70c12da917fca9c5fc9d3c1f",
+  "answers_sha256": "af8797c6acc36367fc6568a66f6d4fb48d5cdd3cab11db0c958b0eadbcc56729"
+}

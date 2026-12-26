@@ -1,0 +1,4 @@
+score_source,model_id,erasure,prompt_id,attempted_controls,unique_rows,valid_zero_overlap_controls,zero_overlap_control_rate,mean_forbidden_overlap_frac
+attribution/coco_2000/qwen25vl7b__lama/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,lama,evidence_strict,7831,2000,5406,0.6903332907674626,0.14261930724331603
+attribution/coco_2000/qwen25vl7b__lama/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,lama,neutral,7831,2000,5406,0.6903332907674626,0.14261930724331603
+attribution/coco_2000/qwen25vl7b__lama/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,lama,visible_strict,7831,2000,5406,0.6903332907674626,0.14261930724331603

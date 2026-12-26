@@ -1,0 +1,22 @@
+{
+  "scores": [
+    "measurement/coco_verified_286/llava_ov7b__bbox_mean/scores.jsonl",
+    "measurement/coco_verified_286/llava_ov7b__lama_modelscope/scores.jsonl",
+    "measurement/coco_verified_286/llava_ov7b__photoreal_objectclear/scores.jsonl",
+    "measurement/coco_verified_286/llava_ov7b__telea/scores.jsonl"
+  ],
+  "rows": 286,
+  "score_records": 17160,
+  "separates_ablation_tests_from_unique_rows": true,
+  "uses_max_selected_rate_as_specificity": false,
+  "matched_random_region_control": true,
+  "target_matched_random_edit_control": true,
+  "wrong_object_erasure_control": true,
+  "hard_absent_label_control": false,
+  "grounded_definition": "observed p_yes >= 0.5 and target-crop p_yes >= 0.5",
+  "continuous_yes_no_log_odds": true,
+  "cluster_bootstrap_unit": "row",
+  "permutation_test_unit": "row",
+  "binary_control_test": "exact McNemar with row-bootstrap paired risk-difference CI",
+  "multiple_testing": "Benjamini-Hochberg within model/edit/prompt"
+}

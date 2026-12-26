@@ -1,0 +1,15 @@
+{
+  "source_groups": 12500,
+  "missing_images": 0,
+  "coco_overlap_excluded": 6078,
+  "insufficient_mapped_boxes": 2344,
+  "no_unique_target": 1978,
+  "small_target": 212,
+  "eligible_candidates": 1888,
+  "selected_rows": 500,
+  "selection_uses_model_outputs": false,
+  "coco_overlap_rule": "vg_image_data.coco_id is null",
+  "source_localization_boxes_per_group": 4,
+  "mapped_category_vocabulary": "COCO-80 aliases",
+  "seed": 20260810
+}

@@ -1,0 +1,8 @@
+{
+  "view_files": [
+    "measurement/coco_automatic_1500/views/views.jsonl"
+  ],
+  "audited_edits": 3565,
+  "invalid_shapes": 0,
+  "lossless_outside_invariance_pass": true
+}

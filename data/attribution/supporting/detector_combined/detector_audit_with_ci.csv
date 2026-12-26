@@ -1,0 +1,16 @@
+pairs_source,erasure,rows,detector_grounded_rows,metric,point_estimate,ci_lower,ci_upper,interval
+attribution/supporting/detector_box_500/detector_audit_pairs.csv,bbox_mean,500,314,observed_detector_recall,0.628,0.5848089173303663,0.6692392515114762,Wilson
+attribution/supporting/detector_box_500/detector_audit_pairs.csv,bbox_mean,500,314,erased_detection_rate_all,0.03,0.018263213197913387,0.048903666835945735,Wilson
+attribution/supporting/detector_box_500/detector_audit_pairs.csv,bbox_mean,500,314,erased_detection_rate_detector_grounded,0.041401273885350316,0.02435225531975872,0.06953561862663156,Wilson
+attribution/supporting/detector_box_500/detector_audit_pairs.csv,bbox_mean,500,314,mean_detector_score_drop,0.4658252604007721,0.43194387211799623,0.5003753962635993,row_bootstrap
+attribution/supporting/detector_box_500/detector_audit_pairs.csv,bbox_mean,500,314,median_detector_score_drop,0.6792988479137421,0.6466501355171204,0.7023590207099915,row_bootstrap
+attribution/supporting/detector_lama_500/detector_audit_pairs.csv,lama,500,314,observed_detector_recall,0.628,0.5848089173303663,0.6692392515114762,Wilson
+attribution/supporting/detector_lama_500/detector_audit_pairs.csv,lama,500,314,erased_detection_rate_all,0.02,0.01089918359621081,0.036420183246879345,Wilson
+attribution/supporting/detector_lama_500/detector_audit_pairs.csv,lama,500,314,erased_detection_rate_detector_grounded,0.03184713375796178,0.01738902025151459,0.057621517735425495,Wilson
+attribution/supporting/detector_lama_500/detector_audit_pairs.csv,lama,500,314,mean_detector_score_drop,0.4726898773908615,0.4382975104212761,0.506086973914504,row_bootstrap
+attribution/supporting/detector_lama_500/detector_audit_pairs.csv,lama,500,314,median_detector_score_drop,0.6828530132770538,0.6525426805019379,0.7073804438114166,row_bootstrap
+attribution/supporting/detector_telea_500/detector_audit_pairs.csv,telea,500,314,observed_detector_recall,0.628,0.5848089173303663,0.6692392515114762,Wilson
+attribution/supporting/detector_telea_500/detector_audit_pairs.csv,telea,500,314,erased_detection_rate_all,0.028,0.016750974720756446,0.046446402674948886,Wilson
+attribution/supporting/detector_telea_500/detector_audit_pairs.csv,telea,500,314,erased_detection_rate_detector_grounded,0.03821656050955414,0.021994364222962047,0.06560106440361149,Wilson
+attribution/supporting/detector_telea_500/detector_audit_pairs.csv,telea,500,314,mean_detector_score_drop,0.46740414726734164,0.4325975840985775,0.5011362297743559,row_bootstrap
+attribution/supporting/detector_telea_500/detector_audit_pairs.csv,telea,500,314,median_detector_score_drop,0.6792988479137421,0.6475927077233792,0.704635988920927,row_bootstrap

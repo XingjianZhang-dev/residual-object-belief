@@ -1,0 +1,25 @@
+{
+  "source_selection_operator": "Qwen2.5 neutral binary specificity",
+  "target_side_reselection": false,
+  "heldout_operators": [
+    "OpenGVLab/InternVL3_5-8B-HF:evidence_strict",
+    "OpenGVLab/InternVL3_5-8B-HF:neutral",
+    "OpenGVLab/InternVL3_5-8B-HF:visible_strict",
+    "Qwen/Qwen3-VL-32B-Instruct:evidence_strict",
+    "Qwen/Qwen3-VL-32B-Instruct:neutral",
+    "Qwen/Qwen3-VL-32B-Instruct:visible_strict",
+    "source_model:evidence_strict",
+    "source_model:visible_strict"
+  ],
+  "methods": [
+    "deterministic_random",
+    "largest_area",
+    "nearest_center",
+    "removal_audit_source_binary",
+    "semantic_coco_pmi"
+  ],
+  "rows_selected": 500,
+  "common_rows_evaluated": 500,
+  "all_methods_share_identical_candidate_set": true,
+  "bootstrap_repeats": 5000
+}

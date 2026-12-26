@@ -1,0 +1,9 @@
+{
+  "rows": 500,
+  "rows_rendered": 500,
+  "placements_file": null,
+  "placements_sha256": null,
+  "max_residuals": 12,
+  "renderer": "residual_belief/render/object_views.py",
+  "problems": []
+}

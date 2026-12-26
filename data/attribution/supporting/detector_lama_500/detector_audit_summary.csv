@@ -1,0 +1,2 @@
+views_source,erasure,rows,observed_detector_recall,erased_detection_rate_all,erased_detection_rate_detector_grounded,mean_detector_score_drop,median_detector_score_drop
+attribution/coco_2000/qwen25vl7b__lama/views.jsonl,lama,500,0.628,0.02,0.03184713375796178,0.4726898773908615,0.6828530132770538

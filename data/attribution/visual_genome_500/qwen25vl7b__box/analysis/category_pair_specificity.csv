@@ -1,0 +1,4 @@
+score_source,model_id,erasure,prompt_id,target_category,residual_category,n,unique_rows,mean_delta_log_odds,mean_control_delta_log_odds,mean_specificity_log_odds,flip_rate,permutation_p,fdr_q
+attribution/visual_genome_500/qwen25vl7b__box/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,bbox_mean,neutral,person,dining table,10,8,0.11557722091674805,0.21106362342834473,-0.09548640251159668,0.0,0.45132743362831856,0.45132743362831856
+attribution/visual_genome_500/qwen25vl7b__box/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,bbox_mean,evidence_strict,orange,person,13,8,0.663054625193278,0.05940922101338705,0.603645404179891,0.125,0.31703414829258536,0.6340682965851707
+attribution/visual_genome_500/qwen25vl7b__box/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,bbox_mean,evidence_strict,person,dining table,10,8,0.12122988700866699,0.16258645057678223,-0.041356563568115234,0.25,0.6486675666216689,0.6486675666216689

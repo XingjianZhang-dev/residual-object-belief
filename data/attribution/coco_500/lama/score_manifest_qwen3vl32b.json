@@ -1,0 +1,13 @@
+{
+  "model_id": "models/Qwen3-VL-32B-Instruct",
+  "prompts": [
+    "neutral"
+  ],
+  "views_scored": 4844,
+  "score_records": 4844,
+  "generation_audit_records": 46,
+  "generation_score_agreement": 1.0,
+  "max_pixels": null,
+  "batch_size": 8,
+  "mock": false
+}

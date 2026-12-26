@@ -1,0 +1,12 @@
+{
+  "rows": 1625,
+  "rows_rendered": 1625,
+  "placements_file": "placements/controls_adjacent/placements.jsonl",
+  "placements_sha256": "ae2f2fa957200d6578c3adf5a7df0063ac3a7506a7a2841346463a2bf3bcc9f1",
+  "views": 23592,
+  "views_scored": 10247,
+  "adjacent_views": 1043,
+  "valid_placements": 1043,
+  "renderer": "residual_belief/render/object_views.py",
+  "problems": []
+}

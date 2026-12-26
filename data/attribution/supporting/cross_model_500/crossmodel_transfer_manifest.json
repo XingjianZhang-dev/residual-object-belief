@@ -1,0 +1,36 @@
+{
+  "valid": true,
+  "models": [
+    "OpenGVLab/InternVL3_5-8B-HF",
+    "Qwen/Qwen2.5-VL-7B-Instruct",
+    "Qwen/Qwen3-VL-32B-Instruct"
+  ],
+  "model_count": 3,
+  "prompts": [
+    "neutral",
+    "visible_strict",
+    "evidence_strict"
+  ],
+  "ordered_heldout_model_pairs": 6,
+  "ordered_model_prompt_comparisons": 18,
+  "all_expected_model_prompt_comparisons_present": true,
+  "score_files": [
+    "attribution/coco_2000/qwen25vl7b__box/scores.jsonl",
+    "attribution/supporting/qwen3vl32b__box_500/scores.jsonl",
+    "attribution/supporting/internvl35_8b__box_500/scores.jsonl"
+  ],
+  "score_file_sha256": {
+    "attribution/coco_2000/qwen25vl7b__box/scores.jsonl": "f023804a3a1537df77deb6ae3f71a563b7000a5163cb0836cca614c2690118c8",
+    "attribution/supporting/qwen3vl32b__box_500/scores.jsonl": "84f838cd05d8f5e88f15bc6150d98b5ead11223e08603bf20234494db3e5fd56",
+    "attribution/supporting/internvl35_8b__box_500/scores.jsonl": "ace2ef711e4727ff23ebd7a51f72b58ed6d8a5d6b0c6977e3e7a31922b00ee73"
+  },
+  "bootstrap_repeats": 5000,
+  "sign_flip_permutations": 20000,
+  "multiple_testing": "Benjamini-Hochberg across all ordered model-prompt comparisons, separately for random and mean-other-candidate baselines",
+  "seed": 20260810,
+  "selection_and_evaluation_models_disjoint": true,
+  "random_residual_baseline": true,
+  "mean_other_candidate_baseline": true,
+  "matched_controls_require_zero_annotated_object_overlap": true,
+  "max_selection_used_as_within_model_specificity": false
+}

@@ -1,0 +1,356 @@
+{
+  "internvl35_8b": {
+    "bbox_mean": {
+      "all": {
+        "images": 282,
+        "persistent": 42,
+        "rate": 0.1489,
+        "wilson95": [
+          0.1121,
+          0.1952
+        ]
+      },
+      "verified": {
+        "images": 250,
+        "persistent": 22,
+        "rate": 0.088,
+        "wilson95": [
+          0.0588,
+          0.1296
+        ]
+      },
+      "flagged": {
+        "images": 32,
+        "persistent": 20,
+        "rate": 0.625,
+        "wilson95": [
+          0.4525,
+          0.7707
+        ]
+      }
+    },
+    "lama_modelscope": {
+      "all": {
+        "images": 282,
+        "persistent": 72,
+        "rate": 0.2553,
+        "wilson95": [
+          0.208,
+          0.3093
+        ]
+      },
+      "verified": {
+        "images": 233,
+        "persistent": 38,
+        "rate": 0.1631,
+        "wilson95": [
+          0.1212,
+          0.2159
+        ]
+      },
+      "flagged": {
+        "images": 49,
+        "persistent": 34,
+        "rate": 0.6939,
+        "wilson95": [
+          0.5547,
+          0.8048
+        ]
+      }
+    },
+    "photoreal_objectclear": {
+      "all": {
+        "images": 282,
+        "persistent": 64,
+        "rate": 0.227,
+        "wilson95": [
+          0.1819,
+          0.2793
+        ]
+      },
+      "verified": {
+        "images": 234,
+        "persistent": 27,
+        "rate": 0.1154,
+        "wilson95": [
+          0.0805,
+          0.1627
+        ]
+      },
+      "flagged": {
+        "images": 48,
+        "persistent": 37,
+        "rate": 0.7708,
+        "wilson95": [
+          0.6346,
+          0.8669
+        ]
+      }
+    },
+    "telea": {
+      "all": {
+        "images": 282,
+        "persistent": 100,
+        "rate": 0.3546,
+        "wilson95": [
+          0.3011,
+          0.4121
+        ]
+      },
+      "verified": {
+        "images": 217,
+        "persistent": 58,
+        "rate": 0.2673,
+        "wilson95": [
+          0.2128,
+          0.3298
+        ]
+      },
+      "flagged": {
+        "images": 65,
+        "persistent": 42,
+        "rate": 0.6462,
+        "wilson95": [
+          0.5248,
+          0.7512
+        ]
+      }
+    }
+  },
+  "llava_ov7b": {
+    "bbox_mean": {
+      "all": {
+        "images": 284,
+        "persistent": 42,
+        "rate": 0.1479,
+        "wilson95": [
+          0.1113,
+          0.1939
+        ]
+      },
+      "verified": {
+        "images": 252,
+        "persistent": 19,
+        "rate": 0.0754,
+        "wilson95": [
+          0.0488,
+          0.1147
+        ]
+      },
+      "flagged": {
+        "images": 32,
+        "persistent": 23,
+        "rate": 0.7188,
+        "wilson95": [
+          0.5463,
+          0.8444
+        ]
+      }
+    },
+    "lama_modelscope": {
+      "all": {
+        "images": 284,
+        "persistent": 67,
+        "rate": 0.2359,
+        "wilson95": [
+          0.1903,
+          0.2886
+        ]
+      },
+      "verified": {
+        "images": 233,
+        "persistent": 28,
+        "rate": 0.1202,
+        "wilson95": [
+          0.0845,
+          0.1682
+        ]
+      },
+      "flagged": {
+        "images": 51,
+        "persistent": 39,
+        "rate": 0.7647,
+        "wilson95": [
+          0.6324,
+          0.86
+        ]
+      }
+    },
+    "photoreal_objectclear": {
+      "all": {
+        "images": 284,
+        "persistent": 56,
+        "rate": 0.1972,
+        "wilson95": [
+          0.1551,
+          0.2474
+        ]
+      },
+      "verified": {
+        "images": 234,
+        "persistent": 19,
+        "rate": 0.0812,
+        "wilson95": [
+          0.0526,
+          0.1233
+        ]
+      },
+      "flagged": {
+        "images": 50,
+        "persistent": 37,
+        "rate": 0.74,
+        "wilson95": [
+          0.6045,
+          0.8413
+        ]
+      }
+    },
+    "telea": {
+      "all": {
+        "images": 284,
+        "persistent": 113,
+        "rate": 0.3979,
+        "wilson95": [
+          0.3427,
+          0.4558
+        ]
+      },
+      "verified": {
+        "images": 216,
+        "persistent": 63,
+        "rate": 0.2917,
+        "wilson95": [
+          0.2351,
+          0.3555
+        ]
+      },
+      "flagged": {
+        "images": 68,
+        "persistent": 50,
+        "rate": 0.7353,
+        "wilson95": [
+          0.6199,
+          0.8255
+        ]
+      }
+    }
+  },
+  "qwen25vl7b": {
+    "bbox_mean": {
+      "all": {
+        "images": 274,
+        "persistent": 28,
+        "rate": 0.1022,
+        "wilson95": [
+          0.0717,
+          0.1437
+        ]
+      },
+      "verified": {
+        "images": 243,
+        "persistent": 11,
+        "rate": 0.0453,
+        "wilson95": [
+          0.0255,
+          0.0792
+        ]
+      },
+      "flagged": {
+        "images": 31,
+        "persistent": 17,
+        "rate": 0.5484,
+        "wilson95": [
+          0.3777,
+          0.7084
+        ]
+      }
+    },
+    "lama_modelscope": {
+      "all": {
+        "images": 274,
+        "persistent": 52,
+        "rate": 0.1898,
+        "wilson95": [
+          0.1478,
+          0.2404
+        ]
+      },
+      "verified": {
+        "images": 226,
+        "persistent": 22,
+        "rate": 0.0973,
+        "wilson95": [
+          0.0652,
+          0.143
+        ]
+      },
+      "flagged": {
+        "images": 48,
+        "persistent": 30,
+        "rate": 0.625,
+        "wilson95": [
+          0.4836,
+          0.7478
+        ]
+      }
+    },
+    "photoreal_objectclear": {
+      "all": {
+        "images": 274,
+        "persistent": 49,
+        "rate": 0.1788,
+        "wilson95": [
+          0.138,
+          0.2286
+        ]
+      },
+      "verified": {
+        "images": 227,
+        "persistent": 18,
+        "rate": 0.0793,
+        "wilson95": [
+          0.0507,
+          0.1218
+        ]
+      },
+      "flagged": {
+        "images": 47,
+        "persistent": 31,
+        "rate": 0.6596,
+        "wilson95": [
+          0.5167,
+          0.7783
+        ]
+      }
+    },
+    "telea": {
+      "all": {
+        "images": 274,
+        "persistent": 71,
+        "rate": 0.2591,
+        "wilson95": [
+          0.2108,
+          0.3141
+        ]
+      },
+      "verified": {
+        "images": 209,
+        "persistent": 32,
+        "rate": 0.1531,
+        "wilson95": [
+          0.1106,
+          0.2082
+        ]
+      },
+      "flagged": {
+        "images": 65,
+        "persistent": 39,
+        "rate": 0.6,
+        "wilson95": [
+          0.4786,
+          0.7103
+        ]
+      }
+    }
+  }
+}

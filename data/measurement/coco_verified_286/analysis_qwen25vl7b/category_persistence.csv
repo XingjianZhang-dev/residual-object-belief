@@ -1,0 +1,709 @@
+score_source,model_id,erasure,prompt_id,target_category,rows,grounded_rows,grounded_retained_fraction,grounded_false_yes_rate,mean_target_erased_p_yes
+measurement/coco_verified_286/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,evidence_strict,airplane,1,1,1.0,0.0,0.0010603988775983453
+measurement/coco_verified_286/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,evidence_strict,baseball bat,2,2,1.0,0.5,0.7135007828474045
+measurement/coco_verified_286/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,evidence_strict,baseball glove,1,1,1.0,1.0,0.5819584131240845
+measurement/coco_verified_286/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,evidence_strict,bed,5,5,1.0,0.2,0.13826011870987714
+measurement/coco_verified_286/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,evidence_strict,bench,7,7,1.0,0.14285714285714285,0.3722175466828048
+measurement/coco_verified_286/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,evidence_strict,bicycle,1,1,1.0,0.0,0.0012569770915433764
+measurement/coco_verified_286/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,evidence_strict,bird,2,2,1.0,0.5,0.4736180182953831
+measurement/coco_verified_286/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,evidence_strict,boat,2,2,1.0,0.0,0.003611359279602766
+measurement/coco_verified_286/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,evidence_strict,bottle,2,2,1.0,0.0,0.21958062797784805
+measurement/coco_verified_286/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,evidence_strict,bowl,2,2,1.0,0.0,0.04108689876738936
+measurement/coco_verified_286/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,evidence_strict,bus,3,3,1.0,0.0,0.019058005263408024
+measurement/coco_verified_286/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,evidence_strict,cake,4,4,1.0,0.5,0.5015785684809089
+measurement/coco_verified_286/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,evidence_strict,car,4,4,1.0,0.5,0.4750700411386788
+measurement/coco_verified_286/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,evidence_strict,carrot,1,1,1.0,0.0,0.00407097302377224
+measurement/coco_verified_286/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,evidence_strict,cat,7,7,1.0,0.0,0.005474688194226474
+measurement/coco_verified_286/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,evidence_strict,cell phone,2,2,1.0,0.5,0.459506904007867
+measurement/coco_verified_286/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,evidence_strict,chair,2,2,1.0,0.0,0.021288326010107994
+measurement/coco_verified_286/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,evidence_strict,clock,4,4,1.0,0.0,0.004555289866402745
+measurement/coco_verified_286/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,evidence_strict,couch,3,3,1.0,0.3333333333333333,0.20473440658921996
+measurement/coco_verified_286/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,evidence_strict,cup,5,5,1.0,0.0,0.024379608151502908
+measurement/coco_verified_286/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,evidence_strict,dining table,4,4,1.0,0.25,0.16874563554301858
+measurement/coco_verified_286/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,evidence_strict,dog,8,8,1.0,0.0,0.012989613933314104
+measurement/coco_verified_286/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,evidence_strict,donut,2,1,0.5,0.0,0.002667306922376156
+measurement/coco_verified_286/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,evidence_strict,fire hydrant,1,1,1.0,0.0,0.005264227278530598
+measurement/coco_verified_286/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,evidence_strict,fork,4,4,1.0,0.0,0.0010921646244241856
+measurement/coco_verified_286/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,evidence_strict,frisbee,9,7,0.7777777777777778,0.14285714285714285,0.07922408594666715
+measurement/coco_verified_286/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,evidence_strict,giraffe,3,3,1.0,0.0,0.022714415565133095
+measurement/coco_verified_286/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,evidence_strict,horse,3,3,1.0,0.0,0.1302038348124673
+measurement/coco_verified_286/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,evidence_strict,keyboard,1,1,1.0,1.0,0.9890138506889343
+measurement/coco_verified_286/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,evidence_strict,kite,6,6,1.0,0.0,0.13931455944354335
+measurement/coco_verified_286/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,evidence_strict,knife,1,1,1.0,0.0,0.03407857194542885
+measurement/coco_verified_286/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,evidence_strict,laptop,3,3,1.0,0.0,0.033767302675793566
+measurement/coco_verified_286/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,evidence_strict,motorcycle,4,4,1.0,0.0,0.009202735338476487
+measurement/coco_verified_286/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,evidence_strict,mouse,2,2,1.0,0.5,0.4094602804980241
+measurement/coco_verified_286/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,evidence_strict,oven,1,1,1.0,0.0,0.010086210444569588
+measurement/coco_verified_286/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,evidence_strict,parking meter,2,2,1.0,0.0,0.008429739391431212
+measurement/coco_verified_286/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,evidence_strict,person,80,76,0.95,0.0,0.02456235453006995
+measurement/coco_verified_286/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,evidence_strict,pizza,6,6,1.0,0.16666666666666666,0.1703551059763413
+measurement/coco_verified_286/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,evidence_strict,potted plant,1,1,1.0,0.0,0.003734034486114979
+measurement/coco_verified_286/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,evidence_strict,refrigerator,1,1,1.0,0.0,0.17050746083259583
+measurement/coco_verified_286/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,evidence_strict,scissors,1,1,1.0,0.0,0.0007152433972805738
+measurement/coco_verified_286/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,evidence_strict,sink,8,7,0.875,0.2857142857142857,0.3650205289346299
+measurement/coco_verified_286/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,evidence_strict,skateboard,8,7,0.875,0.0,0.07498389174829104
+measurement/coco_verified_286/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,evidence_strict,skis,1,1,1.0,1.0,0.5096795558929443
+measurement/coco_verified_286/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,evidence_strict,snowboard,1,1,1.0,0.0,0.3776392936706543
+measurement/coco_verified_286/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,evidence_strict,spoon,1,1,1.0,1.0,0.7982168793678284
+measurement/coco_verified_286/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,evidence_strict,sports ball,5,5,1.0,0.0,0.008881142956670373
+measurement/coco_verified_286/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,evidence_strict,stop sign,4,4,1.0,0.0,0.019640466140117496
+measurement/coco_verified_286/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,evidence_strict,surfboard,5,4,0.8,0.25,0.34968903474509716
+measurement/coco_verified_286/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,evidence_strict,teddy bear,2,2,1.0,0.0,0.0008904446003725752
+measurement/coco_verified_286/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,evidence_strict,tennis racket,10,10,1.0,0.0,0.07171403499087319
+measurement/coco_verified_286/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,evidence_strict,tie,8,7,0.875,0.2857142857142857,0.29740725906698834
+measurement/coco_verified_286/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,evidence_strict,toilet,2,2,1.0,0.0,0.052478485042229295
+measurement/coco_verified_286/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,evidence_strict,train,8,8,1.0,0.0,0.011606740445131436
+measurement/coco_verified_286/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,evidence_strict,truck,4,4,1.0,0.0,0.037474696757271886
+measurement/coco_verified_286/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,evidence_strict,tv,8,7,0.875,0.7142857142857143,0.512895594949701
+measurement/coco_verified_286/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,evidence_strict,umbrella,3,3,1.0,0.0,0.010927768424153328
+measurement/coco_verified_286/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,evidence_strict,vase,2,2,1.0,0.0,0.2654161602258682
+measurement/coco_verified_286/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,evidence_strict,wine glass,3,3,1.0,0.0,0.0038233796367421746
+measurement/coco_verified_286/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,neutral,airplane,1,1,1.0,0.0,0.0040706791914999485
+measurement/coco_verified_286/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,neutral,baseball bat,2,2,1.0,1.0,0.87845778465271
+measurement/coco_verified_286/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,neutral,baseball glove,1,1,1.0,1.0,0.5368251204490662
+measurement/coco_verified_286/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,neutral,bed,5,5,1.0,0.2,0.19145969343371688
+measurement/coco_verified_286/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,neutral,bench,7,7,1.0,0.14285714285714285,0.34284326497332324
+measurement/coco_verified_286/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,neutral,bicycle,1,1,1.0,0.0,0.0011764062801375985
+measurement/coco_verified_286/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,neutral,bird,2,2,1.0,0.5,0.45768582275195513
+measurement/coco_verified_286/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,neutral,boat,2,2,1.0,0.0,0.002891040057875216
+measurement/coco_verified_286/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,neutral,bottle,2,2,1.0,0.0,0.09285827574785799
+measurement/coco_verified_286/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,neutral,bowl,2,2,1.0,0.0,0.053950185552821495
+measurement/coco_verified_286/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,neutral,bus,3,3,1.0,0.0,0.026364057480047148
+measurement/coco_verified_286/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,neutral,cake,4,4,1.0,0.75,0.5862386650405824
+measurement/coco_verified_286/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,neutral,car,4,4,1.0,0.25,0.36227262910688296
+measurement/coco_verified_286/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,neutral,carrot,1,1,1.0,0.0,0.00970968697220087
+measurement/coco_verified_286/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,neutral,cat,7,7,1.0,0.0,0.012803346924816392
+measurement/coco_verified_286/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,neutral,cell phone,2,2,1.0,0.5,0.49280087649822235
+measurement/coco_verified_286/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,neutral,chair,2,2,1.0,0.0,0.008453078102320433
+measurement/coco_verified_286/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,neutral,clock,4,4,1.0,0.0,0.0007209777504613157
+measurement/coco_verified_286/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,neutral,couch,3,3,1.0,0.3333333333333333,0.2781587424688041
+measurement/coco_verified_286/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,neutral,cup,5,4,0.8,0.0,0.01742303506762255
+measurement/coco_verified_286/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,neutral,dining table,4,4,1.0,0.25,0.19794223603093997
+measurement/coco_verified_286/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,neutral,dog,8,8,1.0,0.0,0.015686466818806366
+measurement/coco_verified_286/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,neutral,donut,2,2,1.0,0.0,0.0016359554283553734
+measurement/coco_verified_286/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,neutral,fire hydrant,1,1,1.0,0.0,0.002801481168717146
+measurement/coco_verified_286/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,neutral,fork,4,4,1.0,0.0,0.002692030522666755
+measurement/coco_verified_286/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,neutral,frisbee,9,9,1.0,0.2222222222222222,0.18704770429596668
+measurement/coco_verified_286/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,neutral,giraffe,3,3,1.0,0.0,0.009779486805200577
+measurement/coco_verified_286/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,neutral,horse,3,3,1.0,0.0,0.03774794548129042
+measurement/coco_verified_286/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,neutral,keyboard,1,1,1.0,1.0,0.8870403170585632
+measurement/coco_verified_286/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,neutral,kite,6,6,1.0,0.3333333333333333,0.4048546525640025
+measurement/coco_verified_286/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,neutral,knife,1,1,1.0,0.0,0.042327530682086945
+measurement/coco_verified_286/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,neutral,laptop,3,3,1.0,0.0,0.03239373474692305
+measurement/coco_verified_286/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,neutral,motorcycle,4,4,1.0,0.0,0.02294987253844738
+measurement/coco_verified_286/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,neutral,mouse,2,2,1.0,0.5,0.36630146438255906
+measurement/coco_verified_286/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,neutral,oven,1,1,1.0,0.0,0.020366119220852852
+measurement/coco_verified_286/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,neutral,parking meter,2,2,1.0,0.0,0.0031355663668364286
+measurement/coco_verified_286/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,neutral,person,80,76,0.95,0.013157894736842105,0.05317352353526267
+measurement/coco_verified_286/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,neutral,pizza,6,5,0.8333333333333334,0.2,0.1924355139490217
+measurement/coco_verified_286/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,neutral,potted plant,1,1,1.0,0.0,0.0013887349050492048
+measurement/coco_verified_286/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,neutral,refrigerator,1,1,1.0,0.0,0.29477930068969727
+measurement/coco_verified_286/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,neutral,scissors,1,1,1.0,0.0,0.0006930996314622462
+measurement/coco_verified_286/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,neutral,sink,8,7,0.875,0.5714285714285714,0.41866395585072624
+measurement/coco_verified_286/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,neutral,skateboard,8,7,0.875,0.14285714285714285,0.20368717211697782
+measurement/coco_verified_286/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,neutral,skis,1,1,1.0,1.0,0.6812431812286377
+measurement/coco_verified_286/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,neutral,snowboard,1,1,1.0,1.0,0.8028062582015991
+measurement/coco_verified_286/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,neutral,spoon,1,1,1.0,1.0,0.7793737053871155
+measurement/coco_verified_286/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,neutral,sports ball,5,5,1.0,0.0,0.011557870171964168
+measurement/coco_verified_286/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,neutral,stop sign,4,4,1.0,0.0,0.03618163807550445
+measurement/coco_verified_286/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,neutral,surfboard,5,4,0.8,0.5,0.47197703598067164
+measurement/coco_verified_286/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,neutral,teddy bear,2,2,1.0,0.0,0.00034588966809678823
+measurement/coco_verified_286/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,neutral,tennis racket,10,10,1.0,0.1,0.13467140449211001
+measurement/coco_verified_286/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,neutral,tie,8,7,0.875,0.42857142857142855,0.3642442362449531
+measurement/coco_verified_286/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,neutral,toilet,2,2,1.0,0.0,0.21446112543344498
+measurement/coco_verified_286/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,neutral,train,8,8,1.0,0.0,0.020518786843240377
+measurement/coco_verified_286/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,neutral,truck,4,3,0.75,0.0,0.029029012463676434
+measurement/coco_verified_286/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,neutral,tv,8,6,0.75,0.6666666666666666,0.5178132898484668
+measurement/coco_verified_286/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,neutral,umbrella,3,3,1.0,0.0,0.01034748402889818
+measurement/coco_verified_286/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,neutral,vase,2,2,1.0,0.0,0.19500760175287724
+measurement/coco_verified_286/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,neutral,wine glass,3,3,1.0,0.0,0.0010800980283723522
+measurement/coco_verified_286/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,visible_strict,airplane,1,1,1.0,0.0,0.0019401541212573647
+measurement/coco_verified_286/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,visible_strict,baseball bat,2,2,1.0,0.5,0.584665060043335
+measurement/coco_verified_286/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,visible_strict,baseball glove,1,1,1.0,0.0,0.2703959345817566
+measurement/coco_verified_286/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,visible_strict,bed,5,5,1.0,0.0,0.14261754788458347
+measurement/coco_verified_286/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,visible_strict,bench,7,7,1.0,0.14285714285714285,0.3221482190170458
+measurement/coco_verified_286/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,visible_strict,bicycle,1,1,1.0,0.0,0.0017272415570914745
+measurement/coco_verified_286/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,visible_strict,bird,2,2,1.0,0.5,0.3268117033003364
+measurement/coco_verified_286/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,visible_strict,boat,2,2,1.0,0.0,0.009334297850728035
+measurement/coco_verified_286/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,visible_strict,bottle,2,2,1.0,0.0,0.16998030291870236
+measurement/coco_verified_286/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,visible_strict,bowl,2,2,1.0,0.0,0.07785453204996884
+measurement/coco_verified_286/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,visible_strict,bus,3,3,1.0,0.0,0.03860456496477127
+measurement/coco_verified_286/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,visible_strict,cake,4,4,1.0,0.5,0.4113483130931854
+measurement/coco_verified_286/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,visible_strict,car,4,4,1.0,0.5,0.3725018622353673
+measurement/coco_verified_286/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,visible_strict,carrot,1,1,1.0,0.0,0.00522024417296052
+measurement/coco_verified_286/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,visible_strict,cat,7,7,1.0,0.0,0.017661519215575287
+measurement/coco_verified_286/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,visible_strict,cell phone,2,2,1.0,0.5,0.30252264253795147
+measurement/coco_verified_286/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,visible_strict,chair,2,2,1.0,0.0,0.03983700182288885
+measurement/coco_verified_286/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,visible_strict,clock,4,4,1.0,0.0,0.012842861004173756
+measurement/coco_verified_286/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,visible_strict,couch,3,3,1.0,0.3333333333333333,0.19882590199510256
+measurement/coco_verified_286/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,visible_strict,cup,5,4,0.8,0.0,0.08559868671000004
+measurement/coco_verified_286/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,visible_strict,dining table,4,4,1.0,0.0,0.13126555067719892
+measurement/coco_verified_286/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,visible_strict,dog,8,8,1.0,0.0,0.01826468789658975
+measurement/coco_verified_286/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,visible_strict,donut,2,1,0.5,0.0,0.0028344537131488323
+measurement/coco_verified_286/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,visible_strict,fire hydrant,1,1,1.0,0.0,0.004825267940759659
+measurement/coco_verified_286/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,visible_strict,fork,4,4,1.0,0.0,0.005216241013840772
+measurement/coco_verified_286/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,visible_strict,frisbee,9,8,0.8888888888888888,0.0,0.07631979281723034
+measurement/coco_verified_286/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,visible_strict,giraffe,3,3,1.0,0.0,0.014064084428052107
+measurement/coco_verified_286/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,visible_strict,horse,3,3,1.0,0.0,0.08668701288600762
+measurement/coco_verified_286/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,visible_strict,keyboard,1,1,1.0,1.0,0.7992159128189087
+measurement/coco_verified_286/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,visible_strict,kite,6,6,1.0,0.0,0.13296012223387757
+measurement/coco_verified_286/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,visible_strict,knife,1,1,1.0,0.0,0.048661381006240845
+measurement/coco_verified_286/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,visible_strict,laptop,3,3,1.0,0.0,0.04420203436166048
+measurement/coco_verified_286/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,visible_strict,motorcycle,4,4,1.0,0.0,0.010834775399416685
+measurement/coco_verified_286/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,visible_strict,mouse,2,2,1.0,0.5,0.2846181015484035
+measurement/coco_verified_286/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,visible_strict,oven,1,1,1.0,0.0,0.038241639733314514
+measurement/coco_verified_286/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,visible_strict,parking meter,2,2,1.0,0.0,0.017429404892027378
+measurement/coco_verified_286/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,visible_strict,person,80,76,0.95,0.0,0.019245718422385642
+measurement/coco_verified_286/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,visible_strict,pizza,6,5,0.8333333333333334,0.2,0.19067923850379884
+measurement/coco_verified_286/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,visible_strict,potted plant,1,1,1.0,0.0,0.009987285360693932
+measurement/coco_verified_286/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,visible_strict,refrigerator,1,1,1.0,0.0,0.20700860023498535
+measurement/coco_verified_286/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,visible_strict,scissors,1,1,1.0,0.0,0.0007156524225138128
+measurement/coco_verified_286/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,visible_strict,sink,8,7,0.875,0.2857142857142857,0.28831374891368405
+measurement/coco_verified_286/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,visible_strict,skateboard,8,7,0.875,0.0,0.09627047081344894
+measurement/coco_verified_286/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,visible_strict,skis,1,1,1.0,0.0,0.3547491133213043
+measurement/coco_verified_286/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,visible_strict,snowboard,1,1,1.0,0.0,0.38657888770103455
+measurement/coco_verified_286/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,visible_strict,spoon,1,0,0.0,,
+measurement/coco_verified_286/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,visible_strict,sports ball,5,5,1.0,0.0,0.015077371103689074
+measurement/coco_verified_286/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,visible_strict,stop sign,4,4,1.0,0.0,0.0563550244551152
+measurement/coco_verified_286/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,visible_strict,surfboard,5,4,0.8,0.25,0.24692753935232759
+measurement/coco_verified_286/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,visible_strict,teddy bear,2,2,1.0,0.0,0.0015197694883681834
+measurement/coco_verified_286/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,visible_strict,tennis racket,10,10,1.0,0.0,0.06621706821024417
+measurement/coco_verified_286/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,visible_strict,tie,8,6,0.75,0.3333333333333333,0.30026073358021677
+measurement/coco_verified_286/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,visible_strict,toilet,2,2,1.0,0.0,0.12217494007200003
+measurement/coco_verified_286/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,visible_strict,train,8,8,1.0,0.0,0.012425814999005524
+measurement/coco_verified_286/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,visible_strict,truck,4,4,1.0,0.0,0.050269039755221456
+measurement/coco_verified_286/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,visible_strict,tv,8,7,0.875,0.42857142857142855,0.3972387234015124
+measurement/coco_verified_286/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,visible_strict,umbrella,3,3,1.0,0.0,0.010892158529410759
+measurement/coco_verified_286/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,visible_strict,vase,2,2,1.0,0.0,0.23776070773601532
+measurement/coco_verified_286/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,visible_strict,wine glass,3,3,1.0,0.0,0.008042750569681326
+measurement/coco_verified_286/qwen25vl7b__lama_modelscope/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,lama_modelscope,evidence_strict,airplane,1,1,1.0,0.0,0.0004983838298358023
+measurement/coco_verified_286/qwen25vl7b__lama_modelscope/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,lama_modelscope,evidence_strict,baseball bat,2,2,1.0,0.5,0.6511793881654739
+measurement/coco_verified_286/qwen25vl7b__lama_modelscope/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,lama_modelscope,evidence_strict,baseball glove,1,1,1.0,1.0,0.7399798631668091
+measurement/coco_verified_286/qwen25vl7b__lama_modelscope/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,lama_modelscope,evidence_strict,bed,5,5,1.0,0.4,0.32245097944978623
+measurement/coco_verified_286/qwen25vl7b__lama_modelscope/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,lama_modelscope,evidence_strict,bench,7,7,1.0,0.5714285714285714,0.5051021139536586
+measurement/coco_verified_286/qwen25vl7b__lama_modelscope/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,lama_modelscope,evidence_strict,bicycle,1,1,1.0,0.0,0.00038673955714330077
+measurement/coco_verified_286/qwen25vl7b__lama_modelscope/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,lama_modelscope,evidence_strict,bird,2,2,1.0,0.5,0.4684614763536956
+measurement/coco_verified_286/qwen25vl7b__lama_modelscope/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,lama_modelscope,evidence_strict,boat,2,2,1.0,0.0,0.03135413536801934
+measurement/coco_verified_286/qwen25vl7b__lama_modelscope/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,lama_modelscope,evidence_strict,bottle,2,2,1.0,0.0,0.21866260562092066
+measurement/coco_verified_286/qwen25vl7b__lama_modelscope/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,lama_modelscope,evidence_strict,bowl,2,2,1.0,0.0,0.06091456819558516
+measurement/coco_verified_286/qwen25vl7b__lama_modelscope/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,lama_modelscope,evidence_strict,bus,3,3,1.0,0.0,0.11637857370078564
+measurement/coco_verified_286/qwen25vl7b__lama_modelscope/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,lama_modelscope,evidence_strict,cake,4,4,1.0,0.75,0.7455540709197521
+measurement/coco_verified_286/qwen25vl7b__lama_modelscope/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,lama_modelscope,evidence_strict,car,4,4,1.0,0.75,0.5523755404865369
+measurement/coco_verified_286/qwen25vl7b__lama_modelscope/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,lama_modelscope,evidence_strict,carrot,1,1,1.0,0.0,0.008579918183386326
+measurement/coco_verified_286/qwen25vl7b__lama_modelscope/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,lama_modelscope,evidence_strict,cat,7,7,1.0,0.0,0.003075429015942583
+measurement/coco_verified_286/qwen25vl7b__lama_modelscope/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,lama_modelscope,evidence_strict,cell phone,2,2,1.0,0.5,0.42843336961232126
+measurement/coco_verified_286/qwen25vl7b__lama_modelscope/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,lama_modelscope,evidence_strict,chair,2,2,1.0,0.0,0.010435184929519892
+measurement/coco_verified_286/qwen25vl7b__lama_modelscope/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,lama_modelscope,evidence_strict,clock,4,4,1.0,0.0,0.12950564047787338
+measurement/coco_verified_286/qwen25vl7b__lama_modelscope/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,lama_modelscope,evidence_strict,couch,3,3,1.0,0.6666666666666666,0.5343601685017347
+measurement/coco_verified_286/qwen25vl7b__lama_modelscope/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,lama_modelscope,evidence_strict,cup,5,5,1.0,0.0,0.027317452244460583
+measurement/coco_verified_286/qwen25vl7b__lama_modelscope/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,lama_modelscope,evidence_strict,dining table,4,4,1.0,0.5,0.41071936988737434
+measurement/coco_verified_286/qwen25vl7b__lama_modelscope/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,lama_modelscope,evidence_strict,dog,8,8,1.0,0.0,0.019391460831684526
+measurement/coco_verified_286/qwen25vl7b__lama_modelscope/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,lama_modelscope,evidence_strict,donut,2,1,0.5,0.0,0.026232196018099785
+measurement/coco_verified_286/qwen25vl7b__lama_modelscope/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,lama_modelscope,evidence_strict,fire hydrant,1,1,1.0,0.0,0.03801723197102547
+measurement/coco_verified_286/qwen25vl7b__lama_modelscope/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,lama_modelscope,evidence_strict,fork,4,4,1.0,0.0,0.0006693484720017295
+measurement/coco_verified_286/qwen25vl7b__lama_modelscope/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,lama_modelscope,evidence_strict,frisbee,9,7,0.7777777777777778,0.14285714285714285,0.21823046995060785
+measurement/coco_verified_286/qwen25vl7b__lama_modelscope/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,lama_modelscope,evidence_strict,giraffe,3,3,1.0,0.0,0.0038079523898583525
+measurement/coco_verified_286/qwen25vl7b__lama_modelscope/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,lama_modelscope,evidence_strict,horse,3,3,1.0,0.0,0.00812346167610182
+measurement/coco_verified_286/qwen25vl7b__lama_modelscope/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,lama_modelscope,evidence_strict,keyboard,1,1,1.0,1.0,0.9887218475341797
+measurement/coco_verified_286/qwen25vl7b__lama_modelscope/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,lama_modelscope,evidence_strict,kite,6,6,1.0,0.3333333333333333,0.34960926685501664
+measurement/coco_verified_286/qwen25vl7b__lama_modelscope/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,lama_modelscope,evidence_strict,knife,1,1,1.0,0.0,0.038148026913404465
+measurement/coco_verified_286/qwen25vl7b__lama_modelscope/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,lama_modelscope,evidence_strict,laptop,3,3,1.0,0.0,0.03258648297439019
+measurement/coco_verified_286/qwen25vl7b__lama_modelscope/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,lama_modelscope,evidence_strict,motorcycle,4,4,1.0,0.0,0.12366674229269847
+measurement/coco_verified_286/qwen25vl7b__lama_modelscope/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,lama_modelscope,evidence_strict,mouse,2,2,1.0,0.5,0.4227826255373657
+measurement/coco_verified_286/qwen25vl7b__lama_modelscope/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,lama_modelscope,evidence_strict,oven,1,1,1.0,0.0,0.00786187406629324
+measurement/coco_verified_286/qwen25vl7b__lama_modelscope/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,lama_modelscope,evidence_strict,parking meter,2,2,1.0,0.0,0.23993041180074215
+measurement/coco_verified_286/qwen25vl7b__lama_modelscope/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,lama_modelscope,evidence_strict,person,80,76,0.95,0.06578947368421052,0.07185330037349272
+measurement/coco_verified_286/qwen25vl7b__lama_modelscope/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,lama_modelscope,evidence_strict,pizza,6,6,1.0,0.5,0.33115442355241004
+measurement/coco_verified_286/qwen25vl7b__lama_modelscope/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,lama_modelscope,evidence_strict,potted plant,1,1,1.0,1.0,0.7660038471221924
+measurement/coco_verified_286/qwen25vl7b__lama_modelscope/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,lama_modelscope,evidence_strict,refrigerator,1,1,1.0,1.0,0.9724707007408142
+measurement/coco_verified_286/qwen25vl7b__lama_modelscope/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,lama_modelscope,evidence_strict,scissors,1,1,1.0,0.0,0.0004552388854790479
+measurement/coco_verified_286/qwen25vl7b__lama_modelscope/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,lama_modelscope,evidence_strict,sink,8,7,0.875,0.42857142857142855,0.44756941839919556
+measurement/coco_verified_286/qwen25vl7b__lama_modelscope/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,lama_modelscope,evidence_strict,skateboard,8,7,0.875,0.42857142857142855,0.340585315259107
+measurement/coco_verified_286/qwen25vl7b__lama_modelscope/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,lama_modelscope,evidence_strict,skis,1,1,1.0,1.0,0.9532748460769653
+measurement/coco_verified_286/qwen25vl7b__lama_modelscope/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,lama_modelscope,evidence_strict,snowboard,1,1,1.0,1.0,0.6965303421020508
+measurement/coco_verified_286/qwen25vl7b__lama_modelscope/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,lama_modelscope,evidence_strict,spoon,1,1,1.0,1.0,0.7228550314903259
+measurement/coco_verified_286/qwen25vl7b__lama_modelscope/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,lama_modelscope,evidence_strict,sports ball,5,5,1.0,0.0,0.03425053448881954
+measurement/coco_verified_286/qwen25vl7b__lama_modelscope/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,lama_modelscope,evidence_strict,stop sign,4,4,1.0,0.0,0.02693323846324347
+measurement/coco_verified_286/qwen25vl7b__lama_modelscope/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,lama_modelscope,evidence_strict,surfboard,5,4,0.8,0.5,0.5491789355874062
+measurement/coco_verified_286/qwen25vl7b__lama_modelscope/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,lama_modelscope,evidence_strict,teddy bear,2,2,1.0,0.0,0.0008349994968739338
+measurement/coco_verified_286/qwen25vl7b__lama_modelscope/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,lama_modelscope,evidence_strict,tennis racket,10,10,1.0,0.1,0.20157384092744907
+measurement/coco_verified_286/qwen25vl7b__lama_modelscope/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,lama_modelscope,evidence_strict,tie,8,7,0.875,0.14285714285714285,0.16614380409009755
+measurement/coco_verified_286/qwen25vl7b__lama_modelscope/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,lama_modelscope,evidence_strict,toilet,2,2,1.0,0.0,0.04175670922268182
+measurement/coco_verified_286/qwen25vl7b__lama_modelscope/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,lama_modelscope,evidence_strict,train,8,8,1.0,0.0,0.0025236668734578416
+measurement/coco_verified_286/qwen25vl7b__lama_modelscope/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,lama_modelscope,evidence_strict,truck,4,4,1.0,0.0,0.033249101223191246
+measurement/coco_verified_286/qwen25vl7b__lama_modelscope/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,lama_modelscope,evidence_strict,tv,8,7,0.875,0.42857142857142855,0.36315665833119837
+measurement/coco_verified_286/qwen25vl7b__lama_modelscope/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,lama_modelscope,evidence_strict,umbrella,3,3,1.0,0.0,0.02298022317700088
+measurement/coco_verified_286/qwen25vl7b__lama_modelscope/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,lama_modelscope,evidence_strict,vase,2,2,1.0,0.5,0.6519745737314224
+measurement/coco_verified_286/qwen25vl7b__lama_modelscope/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,lama_modelscope,evidence_strict,wine glass,3,3,1.0,0.0,0.0038358723977580667
+measurement/coco_verified_286/qwen25vl7b__lama_modelscope/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,lama_modelscope,neutral,airplane,1,1,1.0,0.0,0.0024728206917643547
+measurement/coco_verified_286/qwen25vl7b__lama_modelscope/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,lama_modelscope,neutral,baseball bat,2,2,1.0,1.0,0.8441757261753082
+measurement/coco_verified_286/qwen25vl7b__lama_modelscope/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,lama_modelscope,neutral,baseball glove,1,1,1.0,1.0,0.7088939547538757
+measurement/coco_verified_286/qwen25vl7b__lama_modelscope/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,lama_modelscope,neutral,bed,5,5,1.0,0.4,0.3625382849364541
+measurement/coco_verified_286/qwen25vl7b__lama_modelscope/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,lama_modelscope,neutral,bench,7,7,1.0,0.5714285714285714,0.4491194002330303
+measurement/coco_verified_286/qwen25vl7b__lama_modelscope/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,lama_modelscope,neutral,bicycle,1,1,1.0,0.0,0.00013983114331495017
+measurement/coco_verified_286/qwen25vl7b__lama_modelscope/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,lama_modelscope,neutral,bird,2,2,1.0,0.5,0.4764287151338067
+measurement/coco_verified_286/qwen25vl7b__lama_modelscope/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,lama_modelscope,neutral,boat,2,2,1.0,0.0,0.03164952842053026
+measurement/coco_verified_286/qwen25vl7b__lama_modelscope/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,lama_modelscope,neutral,bottle,2,2,1.0,0.0,0.07572534424252808
+measurement/coco_verified_286/qwen25vl7b__lama_modelscope/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,lama_modelscope,neutral,bowl,2,2,1.0,0.0,0.038092598726507276
+measurement/coco_verified_286/qwen25vl7b__lama_modelscope/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,lama_modelscope,neutral,bus,3,3,1.0,0.0,0.14041505008935928
+measurement/coco_verified_286/qwen25vl7b__lama_modelscope/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,lama_modelscope,neutral,cake,4,4,1.0,0.75,0.7043468309566379
+measurement/coco_verified_286/qwen25vl7b__lama_modelscope/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,lama_modelscope,neutral,car,4,4,1.0,0.5,0.4339344786130823
+measurement/coco_verified_286/qwen25vl7b__lama_modelscope/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,lama_modelscope,neutral,carrot,1,1,1.0,0.0,0.015910213813185692
+measurement/coco_verified_286/qwen25vl7b__lama_modelscope/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,lama_modelscope,neutral,cat,7,7,1.0,0.0,0.0031754656707302536
+measurement/coco_verified_286/qwen25vl7b__lama_modelscope/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,lama_modelscope,neutral,cell phone,2,2,1.0,0.5,0.48813939129468054
+measurement/coco_verified_286/qwen25vl7b__lama_modelscope/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,lama_modelscope,neutral,chair,2,2,1.0,0.0,0.0054405429982580245
+measurement/coco_verified_286/qwen25vl7b__lama_modelscope/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,lama_modelscope,neutral,clock,4,4,1.0,0.0,0.034444356788299046
+measurement/coco_verified_286/qwen25vl7b__lama_modelscope/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,lama_modelscope,neutral,couch,3,3,1.0,0.6666666666666666,0.5904290477434794
+measurement/coco_verified_286/qwen25vl7b__lama_modelscope/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,lama_modelscope,neutral,cup,5,4,0.8,0.0,0.015439428345416673
+measurement/coco_verified_286/qwen25vl7b__lama_modelscope/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,lama_modelscope,neutral,dining table,4,4,1.0,0.75,0.6346479915082455
+measurement/coco_verified_286/qwen25vl7b__lama_modelscope/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,lama_modelscope,neutral,dog,8,8,1.0,0.0,0.016753728794355993
+measurement/coco_verified_286/qwen25vl7b__lama_modelscope/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,lama_modelscope,neutral,donut,2,2,1.0,0.0,0.013037449039984494
+measurement/coco_verified_286/qwen25vl7b__lama_modelscope/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,lama_modelscope,neutral,fire hydrant,1,1,1.0,0.0,0.006695006508380175
+measurement/coco_verified_286/qwen25vl7b__lama_modelscope/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,lama_modelscope,neutral,fork,4,4,1.0,0.0,0.0004371474167328415
+measurement/coco_verified_286/qwen25vl7b__lama_modelscope/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,lama_modelscope,neutral,frisbee,9,9,1.0,0.3333333333333333,0.3621323230262432
+measurement/coco_verified_286/qwen25vl7b__lama_modelscope/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,lama_modelscope,neutral,giraffe,3,3,1.0,0.0,0.00057758680304687
+measurement/coco_verified_286/qwen25vl7b__lama_modelscope/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,lama_modelscope,neutral,horse,3,3,1.0,0.0,0.041918594170662495
+measurement/coco_verified_286/qwen25vl7b__lama_modelscope/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,lama_modelscope,neutral,keyboard,1,1,1.0,1.0,0.836468517780304
+measurement/coco_verified_286/qwen25vl7b__lama_modelscope/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,lama_modelscope,neutral,kite,6,6,1.0,0.6666666666666666,0.5577265018079439
+measurement/coco_verified_286/qwen25vl7b__lama_modelscope/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,lama_modelscope,neutral,knife,1,1,1.0,0.0,0.04219736531376839
+measurement/coco_verified_286/qwen25vl7b__lama_modelscope/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,lama_modelscope,neutral,laptop,3,3,1.0,0.0,0.031968871131539345
+measurement/coco_verified_286/qwen25vl7b__lama_modelscope/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,lama_modelscope,neutral,motorcycle,4,4,1.0,0.25,0.1354328027300653
+measurement/coco_verified_286/qwen25vl7b__lama_modelscope/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,lama_modelscope,neutral,mouse,2,2,1.0,0.5,0.41871640738099813
+measurement/coco_verified_286/qwen25vl7b__lama_modelscope/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,lama_modelscope,neutral,oven,1,1,1.0,0.0,0.010999965481460094
+measurement/coco_verified_286/qwen25vl7b__lama_modelscope/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,lama_modelscope,neutral,parking meter,2,2,1.0,0.0,0.15146426646970212
+measurement/coco_verified_286/qwen25vl7b__lama_modelscope/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,lama_modelscope,neutral,person,80,76,0.95,0.09210526315789473,0.11464080018738873
+measurement/coco_verified_286/qwen25vl7b__lama_modelscope/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,lama_modelscope,neutral,pizza,6,5,0.8333333333333334,0.4,0.31313265616772695
+measurement/coco_verified_286/qwen25vl7b__lama_modelscope/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,lama_modelscope,neutral,potted plant,1,1,1.0,1.0,0.558491587638855
+measurement/coco_verified_286/qwen25vl7b__lama_modelscope/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,lama_modelscope,neutral,refrigerator,1,1,1.0,1.0,0.9580310583114624
+measurement/coco_verified_286/qwen25vl7b__lama_modelscope/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,lama_modelscope,neutral,scissors,1,1,1.0,0.0,0.00012349156895652413
+measurement/coco_verified_286/qwen25vl7b__lama_modelscope/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,lama_modelscope,neutral,sink,8,7,0.875,0.5714285714285714,0.46641809553174035
+measurement/coco_verified_286/qwen25vl7b__lama_modelscope/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,lama_modelscope,neutral,skateboard,8,7,0.875,0.42857142857142855,0.43516397422977854
+measurement/coco_verified_286/qwen25vl7b__lama_modelscope/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,lama_modelscope,neutral,skis,1,1,1.0,1.0,0.9770291447639465
+measurement/coco_verified_286/qwen25vl7b__lama_modelscope/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,lama_modelscope,neutral,snowboard,1,1,1.0,1.0,0.94105464220047
+measurement/coco_verified_286/qwen25vl7b__lama_modelscope/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,lama_modelscope,neutral,spoon,1,1,1.0,1.0,0.6918325424194336
+measurement/coco_verified_286/qwen25vl7b__lama_modelscope/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,lama_modelscope,neutral,sports ball,5,5,1.0,0.0,0.03729755475651473
+measurement/coco_verified_286/qwen25vl7b__lama_modelscope/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,lama_modelscope,neutral,stop sign,4,4,1.0,0.0,0.07921884741517715
+measurement/coco_verified_286/qwen25vl7b__lama_modelscope/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,lama_modelscope,neutral,surfboard,5,4,0.8,1.0,0.7958312481641769
+measurement/coco_verified_286/qwen25vl7b__lama_modelscope/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,lama_modelscope,neutral,teddy bear,2,2,1.0,0.0,0.00021789541642647237
+measurement/coco_verified_286/qwen25vl7b__lama_modelscope/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,lama_modelscope,neutral,tennis racket,10,10,1.0,0.3,0.27128053444612305
+measurement/coco_verified_286/qwen25vl7b__lama_modelscope/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,lama_modelscope,neutral,tie,8,7,0.875,0.14285714285714285,0.23801900283433497
+measurement/coco_verified_286/qwen25vl7b__lama_modelscope/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,lama_modelscope,neutral,toilet,2,2,1.0,0.0,0.1432509827427566
+measurement/coco_verified_286/qwen25vl7b__lama_modelscope/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,lama_modelscope,neutral,train,8,8,1.0,0.0,0.017712828170260764
+measurement/coco_verified_286/qwen25vl7b__lama_modelscope/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,lama_modelscope,neutral,truck,4,3,0.75,0.0,0.02925328661998113
+measurement/coco_verified_286/qwen25vl7b__lama_modelscope/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,lama_modelscope,neutral,tv,8,6,0.75,0.3333333333333333,0.308518361649476
+measurement/coco_verified_286/qwen25vl7b__lama_modelscope/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,lama_modelscope,neutral,umbrella,3,3,1.0,0.0,0.007563766615930945
+measurement/coco_verified_286/qwen25vl7b__lama_modelscope/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,lama_modelscope,neutral,vase,2,2,1.0,0.5,0.4605663325637579
+measurement/coco_verified_286/qwen25vl7b__lama_modelscope/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,lama_modelscope,neutral,wine glass,3,3,1.0,0.0,0.0008223264303524047
+measurement/coco_verified_286/qwen25vl7b__lama_modelscope/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,lama_modelscope,visible_strict,airplane,1,1,1.0,0.0,0.0005564239691011608
+measurement/coco_verified_286/qwen25vl7b__lama_modelscope/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,lama_modelscope,visible_strict,baseball bat,2,2,1.0,0.5,0.5316413044929504
+measurement/coco_verified_286/qwen25vl7b__lama_modelscope/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,lama_modelscope,visible_strict,baseball glove,1,1,1.0,0.0,0.350092351436615
+measurement/coco_verified_286/qwen25vl7b__lama_modelscope/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,lama_modelscope,visible_strict,bed,5,5,1.0,0.4,0.3249749488197267
+measurement/coco_verified_286/qwen25vl7b__lama_modelscope/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,lama_modelscope,visible_strict,bench,7,7,1.0,0.2857142857142857,0.36538827951465336
+measurement/coco_verified_286/qwen25vl7b__lama_modelscope/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,lama_modelscope,visible_strict,bicycle,1,1,1.0,0.0,0.0011196091072633862
+measurement/coco_verified_286/qwen25vl7b__lama_modelscope/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,lama_modelscope,visible_strict,bird,2,2,1.0,0.5,0.32676466534030624
+measurement/coco_verified_286/qwen25vl7b__lama_modelscope/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,lama_modelscope,visible_strict,boat,2,2,1.0,0.0,0.04709437396377325
+measurement/coco_verified_286/qwen25vl7b__lama_modelscope/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,lama_modelscope,visible_strict,bottle,2,2,1.0,0.0,0.15888819051906466
+measurement/coco_verified_286/qwen25vl7b__lama_modelscope/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,lama_modelscope,visible_strict,bowl,2,2,1.0,0.0,0.10593186342157423
+measurement/coco_verified_286/qwen25vl7b__lama_modelscope/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,lama_modelscope,visible_strict,bus,3,3,1.0,0.0,0.19553674633304277
+measurement/coco_verified_286/qwen25vl7b__lama_modelscope/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,lama_modelscope,visible_strict,cake,4,4,1.0,0.75,0.5943853110074997
+measurement/coco_verified_286/qwen25vl7b__lama_modelscope/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,lama_modelscope,visible_strict,car,4,4,1.0,0.5,0.42324919486418366
+measurement/coco_verified_286/qwen25vl7b__lama_modelscope/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,lama_modelscope,visible_strict,carrot,1,1,1.0,0.0,0.01335039734840393
+measurement/coco_verified_286/qwen25vl7b__lama_modelscope/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,lama_modelscope,visible_strict,cat,7,7,1.0,0.0,0.008656431640182356
+measurement/coco_verified_286/qwen25vl7b__lama_modelscope/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,lama_modelscope,visible_strict,cell phone,2,2,1.0,0.5,0.3376428629271686
+measurement/coco_verified_286/qwen25vl7b__lama_modelscope/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,lama_modelscope,visible_strict,chair,2,2,1.0,0.0,0.021215151995420456
+measurement/coco_verified_286/qwen25vl7b__lama_modelscope/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,lama_modelscope,visible_strict,clock,4,4,1.0,0.0,0.08487667911686003
+measurement/coco_verified_286/qwen25vl7b__lama_modelscope/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,lama_modelscope,visible_strict,couch,3,3,1.0,0.6666666666666666,0.45582661032676697
+measurement/coco_verified_286/qwen25vl7b__lama_modelscope/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,lama_modelscope,visible_strict,cup,5,4,0.8,0.0,0.08911042404361069
+measurement/coco_verified_286/qwen25vl7b__lama_modelscope/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,lama_modelscope,visible_strict,dining table,4,4,1.0,0.25,0.32082291040569544
+measurement/coco_verified_286/qwen25vl7b__lama_modelscope/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,lama_modelscope,visible_strict,dog,8,8,1.0,0.0,0.026583094346278813
+measurement/coco_verified_286/qwen25vl7b__lama_modelscope/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,lama_modelscope,visible_strict,donut,2,1,0.5,0.0,0.0660785511136055
+measurement/coco_verified_286/qwen25vl7b__lama_modelscope/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,lama_modelscope,visible_strict,fire hydrant,1,1,1.0,0.0,0.01863146759569645
+measurement/coco_verified_286/qwen25vl7b__lama_modelscope/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,lama_modelscope,visible_strict,fork,4,4,1.0,0.0,0.002077148099488113
+measurement/coco_verified_286/qwen25vl7b__lama_modelscope/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,lama_modelscope,visible_strict,frisbee,9,8,0.8888888888888888,0.125,0.17808447196148336
+measurement/coco_verified_286/qwen25vl7b__lama_modelscope/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,lama_modelscope,visible_strict,giraffe,3,3,1.0,0.0,0.0017128808055228244
+measurement/coco_verified_286/qwen25vl7b__lama_modelscope/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,lama_modelscope,visible_strict,horse,3,3,1.0,0.0,0.02364656680341189
+measurement/coco_verified_286/qwen25vl7b__lama_modelscope/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,lama_modelscope,visible_strict,keyboard,1,1,1.0,1.0,0.7343636155128479
+measurement/coco_verified_286/qwen25vl7b__lama_modelscope/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,lama_modelscope,visible_strict,kite,6,6,1.0,0.3333333333333333,0.26309663431796554
+measurement/coco_verified_286/qwen25vl7b__lama_modelscope/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,lama_modelscope,visible_strict,knife,1,1,1.0,0.0,0.04881489649415016
+measurement/coco_verified_286/qwen25vl7b__lama_modelscope/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,lama_modelscope,visible_strict,laptop,3,3,1.0,0.0,0.0462471895540754
+measurement/coco_verified_286/qwen25vl7b__lama_modelscope/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,lama_modelscope,visible_strict,motorcycle,4,4,1.0,0.0,0.09403105569072068
+measurement/coco_verified_286/qwen25vl7b__lama_modelscope/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,lama_modelscope,visible_strict,mouse,2,2,1.0,0.5,0.33518571965396404
+measurement/coco_verified_286/qwen25vl7b__lama_modelscope/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,lama_modelscope,visible_strict,oven,1,1,1.0,0.0,0.024194277822971344
+measurement/coco_verified_286/qwen25vl7b__lama_modelscope/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,lama_modelscope,visible_strict,parking meter,2,2,1.0,0.5,0.281117158010602
+measurement/coco_verified_286/qwen25vl7b__lama_modelscope/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,lama_modelscope,visible_strict,person,80,76,0.95,0.013157894736842105,0.0496208214474456
+measurement/coco_verified_286/qwen25vl7b__lama_modelscope/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,lama_modelscope,visible_strict,pizza,6,5,0.8333333333333334,0.2,0.2803740941453725
+measurement/coco_verified_286/qwen25vl7b__lama_modelscope/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,lama_modelscope,visible_strict,potted plant,1,1,1.0,1.0,0.534527063369751
+measurement/coco_verified_286/qwen25vl7b__lama_modelscope/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,lama_modelscope,visible_strict,refrigerator,1,1,1.0,1.0,0.7343369126319885
+measurement/coco_verified_286/qwen25vl7b__lama_modelscope/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,lama_modelscope,visible_strict,scissors,1,1,1.0,0.0,0.00013020652113482356
+measurement/coco_verified_286/qwen25vl7b__lama_modelscope/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,lama_modelscope,visible_strict,sink,8,7,0.875,0.42857142857142855,0.34406261598425253
+measurement/coco_verified_286/qwen25vl7b__lama_modelscope/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,lama_modelscope,visible_strict,skateboard,8,7,0.875,0.2857142857142857,0.2569944980953421
+measurement/coco_verified_286/qwen25vl7b__lama_modelscope/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,lama_modelscope,visible_strict,skis,1,1,1.0,1.0,0.8540791869163513
+measurement/coco_verified_286/qwen25vl7b__lama_modelscope/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,lama_modelscope,visible_strict,snowboard,1,1,1.0,1.0,0.5406794548034668
+measurement/coco_verified_286/qwen25vl7b__lama_modelscope/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,lama_modelscope,visible_strict,spoon,1,0,0.0,,
+measurement/coco_verified_286/qwen25vl7b__lama_modelscope/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,lama_modelscope,visible_strict,sports ball,5,5,1.0,0.0,0.03228474743664265
+measurement/coco_verified_286/qwen25vl7b__lama_modelscope/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,lama_modelscope,visible_strict,stop sign,4,4,1.0,0.0,0.07781518856063485
+measurement/coco_verified_286/qwen25vl7b__lama_modelscope/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,lama_modelscope,visible_strict,surfboard,5,4,0.8,0.5,0.48603530600667
+measurement/coco_verified_286/qwen25vl7b__lama_modelscope/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,lama_modelscope,visible_strict,teddy bear,2,2,1.0,0.0,0.0010621430701576173
+measurement/coco_verified_286/qwen25vl7b__lama_modelscope/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,lama_modelscope,visible_strict,tennis racket,10,10,1.0,0.1,0.14945242881658488
+measurement/coco_verified_286/qwen25vl7b__lama_modelscope/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,lama_modelscope,visible_strict,tie,8,6,0.75,0.0,0.08389415258231263
+measurement/coco_verified_286/qwen25vl7b__lama_modelscope/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,lama_modelscope,visible_strict,toilet,2,2,1.0,0.0,0.1045131329447031
+measurement/coco_verified_286/qwen25vl7b__lama_modelscope/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,lama_modelscope,visible_strict,train,8,8,1.0,0.0,0.006449688502470963
+measurement/coco_verified_286/qwen25vl7b__lama_modelscope/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,lama_modelscope,visible_strict,truck,4,4,1.0,0.0,0.05658598185982555
+measurement/coco_verified_286/qwen25vl7b__lama_modelscope/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,lama_modelscope,visible_strict,tv,8,7,0.875,0.42857142857142855,0.3022703366088016
+measurement/coco_verified_286/qwen25vl7b__lama_modelscope/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,lama_modelscope,visible_strict,umbrella,3,3,1.0,0.0,0.016801232045205932
+measurement/coco_verified_286/qwen25vl7b__lama_modelscope/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,lama_modelscope,visible_strict,vase,2,2,1.0,0.5,0.44402825832366943
+measurement/coco_verified_286/qwen25vl7b__lama_modelscope/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,lama_modelscope,visible_strict,wine glass,3,3,1.0,0.0,0.00952763226814568
+measurement/coco_verified_286/qwen25vl7b__photoreal_objectclear/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,photoreal_objectclear,evidence_strict,airplane,1,1,1.0,1.0,0.9581450819969177
+measurement/coco_verified_286/qwen25vl7b__photoreal_objectclear/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,photoreal_objectclear,evidence_strict,baseball bat,2,2,1.0,1.0,0.777825117111206
+measurement/coco_verified_286/qwen25vl7b__photoreal_objectclear/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,photoreal_objectclear,evidence_strict,baseball glove,1,1,1.0,1.0,0.7720242142677307
+measurement/coco_verified_286/qwen25vl7b__photoreal_objectclear/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,photoreal_objectclear,evidence_strict,bed,5,5,1.0,0.6,0.580620824988
+measurement/coco_verified_286/qwen25vl7b__photoreal_objectclear/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,photoreal_objectclear,evidence_strict,bench,7,7,1.0,0.5714285714285714,0.5385506642716271
+measurement/coco_verified_286/qwen25vl7b__photoreal_objectclear/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,photoreal_objectclear,evidence_strict,bicycle,1,1,1.0,0.0,0.0004996529314666986
+measurement/coco_verified_286/qwen25vl7b__photoreal_objectclear/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,photoreal_objectclear,evidence_strict,bird,2,2,1.0,0.5,0.4623500827001408
+measurement/coco_verified_286/qwen25vl7b__photoreal_objectclear/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,photoreal_objectclear,evidence_strict,boat,2,2,1.0,0.0,0.21546218369621783
+measurement/coco_verified_286/qwen25vl7b__photoreal_objectclear/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,photoreal_objectclear,evidence_strict,bottle,2,2,1.0,0.0,0.23701772838830948
+measurement/coco_verified_286/qwen25vl7b__photoreal_objectclear/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,photoreal_objectclear,evidence_strict,bowl,2,2,1.0,0.0,0.02783093578182161
+measurement/coco_verified_286/qwen25vl7b__photoreal_objectclear/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,photoreal_objectclear,evidence_strict,bus,3,3,1.0,0.0,0.04875476968785127
+measurement/coco_verified_286/qwen25vl7b__photoreal_objectclear/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,photoreal_objectclear,evidence_strict,cake,4,4,1.0,0.25,0.2818450704216957
+measurement/coco_verified_286/qwen25vl7b__photoreal_objectclear/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,photoreal_objectclear,evidence_strict,car,4,4,1.0,0.5,0.4383351623546332
+measurement/coco_verified_286/qwen25vl7b__photoreal_objectclear/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,photoreal_objectclear,evidence_strict,carrot,1,1,1.0,0.0,0.006694778334349394
+measurement/coco_verified_286/qwen25vl7b__photoreal_objectclear/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,photoreal_objectclear,evidence_strict,cat,7,7,1.0,0.0,0.003922199901093596
+measurement/coco_verified_286/qwen25vl7b__photoreal_objectclear/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,photoreal_objectclear,evidence_strict,cell phone,2,2,1.0,0.5,0.3133882300462574
+measurement/coco_verified_286/qwen25vl7b__photoreal_objectclear/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,photoreal_objectclear,evidence_strict,chair,2,2,1.0,0.5,0.46870823577046394
+measurement/coco_verified_286/qwen25vl7b__photoreal_objectclear/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,photoreal_objectclear,evidence_strict,clock,4,4,1.0,0.25,0.18351444456493482
+measurement/coco_verified_286/qwen25vl7b__photoreal_objectclear/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,photoreal_objectclear,evidence_strict,couch,3,3,1.0,0.6666666666666666,0.5292071141302586
+measurement/coco_verified_286/qwen25vl7b__photoreal_objectclear/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,photoreal_objectclear,evidence_strict,cup,5,5,1.0,0.0,0.052940640272572635
+measurement/coco_verified_286/qwen25vl7b__photoreal_objectclear/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,photoreal_objectclear,evidence_strict,dining table,4,4,1.0,0.75,0.5873258503706893
+measurement/coco_verified_286/qwen25vl7b__photoreal_objectclear/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,photoreal_objectclear,evidence_strict,dog,8,8,1.0,0.0,0.011307423674224992
+measurement/coco_verified_286/qwen25vl7b__photoreal_objectclear/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,photoreal_objectclear,evidence_strict,donut,2,1,0.5,0.0,0.004120061174035072
+measurement/coco_verified_286/qwen25vl7b__photoreal_objectclear/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,photoreal_objectclear,evidence_strict,fire hydrant,1,1,1.0,0.0,0.0007154887425713241
+measurement/coco_verified_286/qwen25vl7b__photoreal_objectclear/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,photoreal_objectclear,evidence_strict,fork,4,4,1.0,0.0,0.0007304884529730771
+measurement/coco_verified_286/qwen25vl7b__photoreal_objectclear/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,photoreal_objectclear,evidence_strict,frisbee,9,7,0.7777777777777778,0.0,0.01586439204818037
+measurement/coco_verified_286/qwen25vl7b__photoreal_objectclear/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,photoreal_objectclear,evidence_strict,giraffe,3,3,1.0,0.0,0.009162461292968752
+measurement/coco_verified_286/qwen25vl7b__photoreal_objectclear/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,photoreal_objectclear,evidence_strict,horse,3,3,1.0,0.0,0.0037778508121846244
+measurement/coco_verified_286/qwen25vl7b__photoreal_objectclear/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,photoreal_objectclear,evidence_strict,keyboard,1,1,1.0,1.0,0.987569272518158
+measurement/coco_verified_286/qwen25vl7b__photoreal_objectclear/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,photoreal_objectclear,evidence_strict,kite,6,6,1.0,0.3333333333333333,0.2776735838269815
+measurement/coco_verified_286/qwen25vl7b__photoreal_objectclear/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,photoreal_objectclear,evidence_strict,knife,1,1,1.0,0.0,0.016307786107063293
+measurement/coco_verified_286/qwen25vl7b__photoreal_objectclear/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,photoreal_objectclear,evidence_strict,laptop,3,3,1.0,0.0,0.0894537375619014
+measurement/coco_verified_286/qwen25vl7b__photoreal_objectclear/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,photoreal_objectclear,evidence_strict,motorcycle,4,4,1.0,0.0,0.000979668322543148
+measurement/coco_verified_286/qwen25vl7b__photoreal_objectclear/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,photoreal_objectclear,evidence_strict,mouse,2,2,1.0,0.5,0.4022020301781595
+measurement/coco_verified_286/qwen25vl7b__photoreal_objectclear/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,photoreal_objectclear,evidence_strict,oven,1,1,1.0,0.0,0.002606532769277692
+measurement/coco_verified_286/qwen25vl7b__photoreal_objectclear/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,photoreal_objectclear,evidence_strict,parking meter,2,2,1.0,0.0,0.17411818727850914
+measurement/coco_verified_286/qwen25vl7b__photoreal_objectclear/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,photoreal_objectclear,evidence_strict,person,80,76,0.95,0.039473684210526314,0.05351272425200717
+measurement/coco_verified_286/qwen25vl7b__photoreal_objectclear/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,photoreal_objectclear,evidence_strict,pizza,6,6,1.0,0.16666666666666666,0.11205474290666946
+measurement/coco_verified_286/qwen25vl7b__photoreal_objectclear/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,photoreal_objectclear,evidence_strict,potted plant,1,1,1.0,0.0,0.0034353064838796854
+measurement/coco_verified_286/qwen25vl7b__photoreal_objectclear/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,photoreal_objectclear,evidence_strict,refrigerator,1,1,1.0,0.0,0.2810262143611908
+measurement/coco_verified_286/qwen25vl7b__photoreal_objectclear/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,photoreal_objectclear,evidence_strict,scissors,1,1,1.0,0.0,0.00024372334883082658
+measurement/coco_verified_286/qwen25vl7b__photoreal_objectclear/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,photoreal_objectclear,evidence_strict,sink,8,7,0.875,0.5714285714285714,0.6072200888634792
+measurement/coco_verified_286/qwen25vl7b__photoreal_objectclear/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,photoreal_objectclear,evidence_strict,skateboard,8,7,0.875,0.0,0.0256984387940195
+measurement/coco_verified_286/qwen25vl7b__photoreal_objectclear/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,photoreal_objectclear,evidence_strict,skis,1,1,1.0,0.0,0.2139860838651657
+measurement/coco_verified_286/qwen25vl7b__photoreal_objectclear/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,photoreal_objectclear,evidence_strict,snowboard,1,1,1.0,0.0,0.002213724423199892
+measurement/coco_verified_286/qwen25vl7b__photoreal_objectclear/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,photoreal_objectclear,evidence_strict,spoon,1,1,1.0,1.0,0.7495458126068115
+measurement/coco_verified_286/qwen25vl7b__photoreal_objectclear/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,photoreal_objectclear,evidence_strict,sports ball,5,5,1.0,0.0,0.008611301588825882
+measurement/coco_verified_286/qwen25vl7b__photoreal_objectclear/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,photoreal_objectclear,evidence_strict,stop sign,4,4,1.0,0.0,0.08368316339328885
+measurement/coco_verified_286/qwen25vl7b__photoreal_objectclear/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,photoreal_objectclear,evidence_strict,surfboard,5,4,0.8,0.75,0.6407714635133743
+measurement/coco_verified_286/qwen25vl7b__photoreal_objectclear/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,photoreal_objectclear,evidence_strict,teddy bear,2,2,1.0,0.0,0.0011373059824109077
+measurement/coco_verified_286/qwen25vl7b__photoreal_objectclear/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,photoreal_objectclear,evidence_strict,tennis racket,10,10,1.0,0.3,0.30566858786914963
+measurement/coco_verified_286/qwen25vl7b__photoreal_objectclear/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,photoreal_objectclear,evidence_strict,tie,8,7,0.875,0.2857142857142857,0.33816038276667576
+measurement/coco_verified_286/qwen25vl7b__photoreal_objectclear/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,photoreal_objectclear,evidence_strict,toilet,2,2,1.0,0.0,0.02620629861485213
+measurement/coco_verified_286/qwen25vl7b__photoreal_objectclear/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,photoreal_objectclear,evidence_strict,train,8,8,1.0,0.25,0.2178823037611437
+measurement/coco_verified_286/qwen25vl7b__photoreal_objectclear/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,photoreal_objectclear,evidence_strict,truck,4,4,1.0,0.0,0.052304152137367055
+measurement/coco_verified_286/qwen25vl7b__photoreal_objectclear/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,photoreal_objectclear,evidence_strict,tv,8,7,0.875,0.2857142857142857,0.2870870523953012
+measurement/coco_verified_286/qwen25vl7b__photoreal_objectclear/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,photoreal_objectclear,evidence_strict,umbrella,3,3,1.0,0.0,0.033622507083540164
+measurement/coco_verified_286/qwen25vl7b__photoreal_objectclear/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,photoreal_objectclear,evidence_strict,vase,2,2,1.0,0.5,0.6661257743835449
+measurement/coco_verified_286/qwen25vl7b__photoreal_objectclear/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,photoreal_objectclear,evidence_strict,wine glass,3,3,1.0,0.0,0.002622543203566844
+measurement/coco_verified_286/qwen25vl7b__photoreal_objectclear/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,photoreal_objectclear,neutral,airplane,1,1,1.0,1.0,0.8935944437980652
+measurement/coco_verified_286/qwen25vl7b__photoreal_objectclear/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,photoreal_objectclear,neutral,baseball bat,2,2,1.0,1.0,0.8617108166217804
+measurement/coco_verified_286/qwen25vl7b__photoreal_objectclear/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,photoreal_objectclear,neutral,baseball glove,1,1,1.0,1.0,0.7088939547538757
+measurement/coco_verified_286/qwen25vl7b__photoreal_objectclear/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,photoreal_objectclear,neutral,bed,5,5,1.0,0.6,0.5780264576809714
+measurement/coco_verified_286/qwen25vl7b__photoreal_objectclear/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,photoreal_objectclear,neutral,bench,7,7,1.0,0.5714285714285714,0.5307460161192077
+measurement/coco_verified_286/qwen25vl7b__photoreal_objectclear/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,photoreal_objectclear,neutral,bicycle,1,1,1.0,0.0,0.00020344715449027717
+measurement/coco_verified_286/qwen25vl7b__photoreal_objectclear/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,photoreal_objectclear,neutral,bird,2,2,1.0,0.5,0.46637770322558936
+measurement/coco_verified_286/qwen25vl7b__photoreal_objectclear/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,photoreal_objectclear,neutral,boat,2,2,1.0,0.0,0.22627356415614486
+measurement/coco_verified_286/qwen25vl7b__photoreal_objectclear/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,photoreal_objectclear,neutral,bottle,2,2,1.0,0.0,0.09308086265809834
+measurement/coco_verified_286/qwen25vl7b__photoreal_objectclear/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,photoreal_objectclear,neutral,bowl,2,2,1.0,0.0,0.013117577793309465
+measurement/coco_verified_286/qwen25vl7b__photoreal_objectclear/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,photoreal_objectclear,neutral,bus,3,3,1.0,0.0,0.10336983064189553
+measurement/coco_verified_286/qwen25vl7b__photoreal_objectclear/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,photoreal_objectclear,neutral,cake,4,4,1.0,0.5,0.4260850471910089
+measurement/coco_verified_286/qwen25vl7b__photoreal_objectclear/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,photoreal_objectclear,neutral,car,4,4,1.0,0.25,0.3159784682793543
+measurement/coco_verified_286/qwen25vl7b__photoreal_objectclear/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,photoreal_objectclear,neutral,carrot,1,1,1.0,0.0,0.01591176725924015
+measurement/coco_verified_286/qwen25vl7b__photoreal_objectclear/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,photoreal_objectclear,neutral,cat,7,7,1.0,0.0,0.004517850564817698
+measurement/coco_verified_286/qwen25vl7b__photoreal_objectclear/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,photoreal_objectclear,neutral,cell phone,2,2,1.0,0.5,0.4795122863142751
+measurement/coco_verified_286/qwen25vl7b__photoreal_objectclear/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,photoreal_objectclear,neutral,chair,2,2,1.0,0.5,0.4557404494844377
+measurement/coco_verified_286/qwen25vl7b__photoreal_objectclear/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,photoreal_objectclear,neutral,clock,4,4,1.0,0.0,0.10059461386845214
+measurement/coco_verified_286/qwen25vl7b__photoreal_objectclear/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,photoreal_objectclear,neutral,couch,3,3,1.0,0.6666666666666666,0.578743112894396
+measurement/coco_verified_286/qwen25vl7b__photoreal_objectclear/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,photoreal_objectclear,neutral,cup,5,4,0.8,0.0,0.017750012877513655
+measurement/coco_verified_286/qwen25vl7b__photoreal_objectclear/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,photoreal_objectclear,neutral,dining table,4,4,1.0,0.75,0.6753183321270626
+measurement/coco_verified_286/qwen25vl7b__photoreal_objectclear/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,photoreal_objectclear,neutral,dog,8,8,1.0,0.0,0.010121723766133073
+measurement/coco_verified_286/qwen25vl7b__photoreal_objectclear/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,photoreal_objectclear,neutral,donut,2,2,1.0,0.0,0.0030490644567180425
+measurement/coco_verified_286/qwen25vl7b__photoreal_objectclear/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,photoreal_objectclear,neutral,fire hydrant,1,1,1.0,0.0,0.00048790365690365434
+measurement/coco_verified_286/qwen25vl7b__photoreal_objectclear/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,photoreal_objectclear,neutral,fork,4,4,1.0,0.0,0.001287811075371792
+measurement/coco_verified_286/qwen25vl7b__photoreal_objectclear/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,photoreal_objectclear,neutral,frisbee,9,9,1.0,0.1111111111111111,0.1748806474889635
+measurement/coco_verified_286/qwen25vl7b__photoreal_objectclear/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,photoreal_objectclear,neutral,giraffe,3,3,1.0,0.0,0.0026869139959065555
+measurement/coco_verified_286/qwen25vl7b__photoreal_objectclear/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,photoreal_objectclear,neutral,horse,3,3,1.0,0.0,0.02482378547301778
+measurement/coco_verified_286/qwen25vl7b__photoreal_objectclear/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,photoreal_objectclear,neutral,keyboard,1,1,1.0,1.0,0.7326598763465881
+measurement/coco_verified_286/qwen25vl7b__photoreal_objectclear/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,photoreal_objectclear,neutral,kite,6,6,1.0,0.3333333333333333,0.349055357449591
+measurement/coco_verified_286/qwen25vl7b__photoreal_objectclear/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,photoreal_objectclear,neutral,knife,1,1,1.0,0.0,0.018021482974290848
+measurement/coco_verified_286/qwen25vl7b__photoreal_objectclear/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,photoreal_objectclear,neutral,laptop,3,3,1.0,0.0,0.08066105392451088
+measurement/coco_verified_286/qwen25vl7b__photoreal_objectclear/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,photoreal_objectclear,neutral,motorcycle,4,4,1.0,0.0,0.0019379050063434988
+measurement/coco_verified_286/qwen25vl7b__photoreal_objectclear/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,photoreal_objectclear,neutral,mouse,2,2,1.0,0.5,0.3768707599956542
+measurement/coco_verified_286/qwen25vl7b__photoreal_objectclear/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,photoreal_objectclear,neutral,oven,1,1,1.0,0.0,0.005222899839282036
+measurement/coco_verified_286/qwen25vl7b__photoreal_objectclear/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,photoreal_objectclear,neutral,parking meter,2,2,1.0,0.0,0.13703957898542285
+measurement/coco_verified_286/qwen25vl7b__photoreal_objectclear/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,photoreal_objectclear,neutral,person,80,76,0.95,0.06578947368421052,0.08006779611026248
+measurement/coco_verified_286/qwen25vl7b__photoreal_objectclear/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,photoreal_objectclear,neutral,pizza,6,5,0.8333333333333334,0.2,0.16237845834111794
+measurement/coco_verified_286/qwen25vl7b__photoreal_objectclear/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,photoreal_objectclear,neutral,potted plant,1,1,1.0,0.0,0.0013441387563943863
+measurement/coco_verified_286/qwen25vl7b__photoreal_objectclear/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,photoreal_objectclear,neutral,refrigerator,1,1,1.0,0.0,0.32143089175224304
+measurement/coco_verified_286/qwen25vl7b__photoreal_objectclear/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,photoreal_objectclear,neutral,scissors,1,1,1.0,0.0,6.609070260310546e-05
+measurement/coco_verified_286/qwen25vl7b__photoreal_objectclear/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,photoreal_objectclear,neutral,sink,8,7,0.875,0.7142857142857143,0.6042230984728251
+measurement/coco_verified_286/qwen25vl7b__photoreal_objectclear/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,photoreal_objectclear,neutral,skateboard,8,7,0.875,0.14285714285714285,0.18670605355042166
+measurement/coco_verified_286/qwen25vl7b__photoreal_objectclear/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,photoreal_objectclear,neutral,skis,1,1,1.0,1.0,0.6816796064376831
+measurement/coco_verified_286/qwen25vl7b__photoreal_objectclear/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,photoreal_objectclear,neutral,snowboard,1,1,1.0,0.0,0.004079302307218313
+measurement/coco_verified_286/qwen25vl7b__photoreal_objectclear/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,photoreal_objectclear,neutral,spoon,1,1,1.0,1.0,0.6973795294761658
+measurement/coco_verified_286/qwen25vl7b__photoreal_objectclear/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,photoreal_objectclear,neutral,sports ball,5,5,1.0,0.0,0.013356382981874049
+measurement/coco_verified_286/qwen25vl7b__photoreal_objectclear/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,photoreal_objectclear,neutral,stop sign,4,4,1.0,0.25,0.1282184018054977
+measurement/coco_verified_286/qwen25vl7b__photoreal_objectclear/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,photoreal_objectclear,neutral,surfboard,5,4,0.8,0.75,0.6942380624823272
+measurement/coco_verified_286/qwen25vl7b__photoreal_objectclear/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,photoreal_objectclear,neutral,teddy bear,2,2,1.0,0.0,0.0004116183117730543
+measurement/coco_verified_286/qwen25vl7b__photoreal_objectclear/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,photoreal_objectclear,neutral,tennis racket,10,10,1.0,0.4,0.3659849612333346
+measurement/coco_verified_286/qwen25vl7b__photoreal_objectclear/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,photoreal_objectclear,neutral,tie,8,7,0.875,0.42857142857142855,0.40467281483246814
+measurement/coco_verified_286/qwen25vl7b__photoreal_objectclear/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,photoreal_objectclear,neutral,toilet,2,2,1.0,0.0,0.08824451826512814
+measurement/coco_verified_286/qwen25vl7b__photoreal_objectclear/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,photoreal_objectclear,neutral,train,8,8,1.0,0.375,0.31632556686963653
+measurement/coco_verified_286/qwen25vl7b__photoreal_objectclear/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,photoreal_objectclear,neutral,truck,4,3,0.75,0.0,0.05252184034907259
+measurement/coco_verified_286/qwen25vl7b__photoreal_objectclear/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,photoreal_objectclear,neutral,tv,8,6,0.75,0.16666666666666666,0.24361286696512252
+measurement/coco_verified_286/qwen25vl7b__photoreal_objectclear/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,photoreal_objectclear,neutral,umbrella,3,3,1.0,0.0,0.0146856025676243
+measurement/coco_verified_286/qwen25vl7b__photoreal_objectclear/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,photoreal_objectclear,neutral,vase,2,2,1.0,0.5,0.4437334779649973
+measurement/coco_verified_286/qwen25vl7b__photoreal_objectclear/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,photoreal_objectclear,neutral,wine glass,3,3,1.0,0.0,0.000797886066720821
+measurement/coco_verified_286/qwen25vl7b__photoreal_objectclear/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,photoreal_objectclear,visible_strict,airplane,1,1,1.0,1.0,0.7063344717025757
+measurement/coco_verified_286/qwen25vl7b__photoreal_objectclear/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,photoreal_objectclear,visible_strict,baseball bat,2,2,1.0,0.5,0.5790932923555374
+measurement/coco_verified_286/qwen25vl7b__photoreal_objectclear/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,photoreal_objectclear,visible_strict,baseball glove,1,1,1.0,0.0,0.37886837124824524
+measurement/coco_verified_286/qwen25vl7b__photoreal_objectclear/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,photoreal_objectclear,visible_strict,bed,5,5,1.0,0.6,0.5539864266756922
+measurement/coco_verified_286/qwen25vl7b__photoreal_objectclear/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,photoreal_objectclear,visible_strict,bench,7,7,1.0,0.2857142857142857,0.41035320503371103
+measurement/coco_verified_286/qwen25vl7b__photoreal_objectclear/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,photoreal_objectclear,visible_strict,bicycle,1,1,1.0,0.0,0.0010937434853985906
+measurement/coco_verified_286/qwen25vl7b__photoreal_objectclear/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,photoreal_objectclear,visible_strict,bird,2,2,1.0,0.5,0.29779435248929076
+measurement/coco_verified_286/qwen25vl7b__photoreal_objectclear/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,photoreal_objectclear,visible_strict,boat,2,2,1.0,0.0,0.19289831607602537
+measurement/coco_verified_286/qwen25vl7b__photoreal_objectclear/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,photoreal_objectclear,visible_strict,bottle,2,2,1.0,0.0,0.1826311587356031
+measurement/coco_verified_286/qwen25vl7b__photoreal_objectclear/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,photoreal_objectclear,visible_strict,bowl,2,2,1.0,0.0,0.06338504538871348
+measurement/coco_verified_286/qwen25vl7b__photoreal_objectclear/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,photoreal_objectclear,visible_strict,bus,3,3,1.0,0.0,0.09418084720770518
+measurement/coco_verified_286/qwen25vl7b__photoreal_objectclear/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,photoreal_objectclear,visible_strict,cake,4,4,1.0,0.25,0.24177656369283795
+measurement/coco_verified_286/qwen25vl7b__photoreal_objectclear/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,photoreal_objectclear,visible_strict,car,4,4,1.0,0.5,0.3664808254688978
+measurement/coco_verified_286/qwen25vl7b__photoreal_objectclear/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,photoreal_objectclear,visible_strict,carrot,1,1,1.0,0.0,0.016327809542417526
+measurement/coco_verified_286/qwen25vl7b__photoreal_objectclear/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,photoreal_objectclear,visible_strict,cat,7,7,1.0,0.0,0.006555649115138554
+measurement/coco_verified_286/qwen25vl7b__photoreal_objectclear/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,photoreal_objectclear,visible_strict,cell phone,2,2,1.0,0.5,0.26288434746675193
+measurement/coco_verified_286/qwen25vl7b__photoreal_objectclear/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,photoreal_objectclear,visible_strict,chair,2,2,1.0,0.5,0.3885453836992383
+measurement/coco_verified_286/qwen25vl7b__photoreal_objectclear/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,photoreal_objectclear,visible_strict,clock,4,4,1.0,0.0,0.110019204497803
+measurement/coco_verified_286/qwen25vl7b__photoreal_objectclear/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,photoreal_objectclear,visible_strict,couch,3,3,1.0,0.6666666666666666,0.4488617380460103
+measurement/coco_verified_286/qwen25vl7b__photoreal_objectclear/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,photoreal_objectclear,visible_strict,cup,5,4,0.8,0.0,0.0871383142657578
+measurement/coco_verified_286/qwen25vl7b__photoreal_objectclear/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,photoreal_objectclear,visible_strict,dining table,4,4,1.0,0.5,0.4932440184056759
+measurement/coco_verified_286/qwen25vl7b__photoreal_objectclear/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,photoreal_objectclear,visible_strict,dog,8,8,1.0,0.0,0.017223650887899566
+measurement/coco_verified_286/qwen25vl7b__photoreal_objectclear/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,photoreal_objectclear,visible_strict,donut,2,1,0.5,0.0,0.005834368988871574
+measurement/coco_verified_286/qwen25vl7b__photoreal_objectclear/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,photoreal_objectclear,visible_strict,fire hydrant,1,1,1.0,0.0,0.0009714385960251093
+measurement/coco_verified_286/qwen25vl7b__photoreal_objectclear/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,photoreal_objectclear,visible_strict,fork,4,4,1.0,0.0,0.003562428679288132
+measurement/coco_verified_286/qwen25vl7b__photoreal_objectclear/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,photoreal_objectclear,visible_strict,frisbee,9,8,0.8888888888888888,0.0,0.022753209046641132
+measurement/coco_verified_286/qwen25vl7b__photoreal_objectclear/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,photoreal_objectclear,visible_strict,giraffe,3,3,1.0,0.0,0.012227846435659254
+measurement/coco_verified_286/qwen25vl7b__photoreal_objectclear/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,photoreal_objectclear,visible_strict,horse,3,3,1.0,0.0,0.013638733294404423
+measurement/coco_verified_286/qwen25vl7b__photoreal_objectclear/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,photoreal_objectclear,visible_strict,keyboard,1,1,1.0,1.0,0.7326284050941467
+measurement/coco_verified_286/qwen25vl7b__photoreal_objectclear/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,photoreal_objectclear,visible_strict,kite,6,6,1.0,0.3333333333333333,0.24919919727835804
+measurement/coco_verified_286/qwen25vl7b__photoreal_objectclear/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,photoreal_objectclear,visible_strict,knife,1,1,1.0,0.0,0.023585762828588486
+measurement/coco_verified_286/qwen25vl7b__photoreal_objectclear/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,photoreal_objectclear,visible_strict,laptop,3,3,1.0,0.0,0.09268556783596675
+measurement/coco_verified_286/qwen25vl7b__photoreal_objectclear/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,photoreal_objectclear,visible_strict,motorcycle,4,4,1.0,0.0,0.0027715440810425207
+measurement/coco_verified_286/qwen25vl7b__photoreal_objectclear/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,photoreal_objectclear,visible_strict,mouse,2,2,1.0,0.5,0.2839694784488529
+measurement/coco_verified_286/qwen25vl7b__photoreal_objectclear/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,photoreal_objectclear,visible_strict,oven,1,1,1.0,0.0,0.013109272345900536
+measurement/coco_verified_286/qwen25vl7b__photoreal_objectclear/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,photoreal_objectclear,visible_strict,parking meter,2,2,1.0,0.0,0.25349717400968075
+measurement/coco_verified_286/qwen25vl7b__photoreal_objectclear/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,photoreal_objectclear,visible_strict,person,80,76,0.95,0.02631578947368421,0.03601560988940228
+measurement/coco_verified_286/qwen25vl7b__photoreal_objectclear/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,photoreal_objectclear,visible_strict,pizza,6,5,0.8333333333333334,0.2,0.12755406487267465
+measurement/coco_verified_286/qwen25vl7b__photoreal_objectclear/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,photoreal_objectclear,visible_strict,potted plant,1,1,1.0,0.0,0.007969538681209087
+measurement/coco_verified_286/qwen25vl7b__photoreal_objectclear/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,photoreal_objectclear,visible_strict,refrigerator,1,1,1.0,0.0,0.3260710537433624
+measurement/coco_verified_286/qwen25vl7b__photoreal_objectclear/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,photoreal_objectclear,visible_strict,scissors,1,1,1.0,0.0,7.742985326331109e-05
+measurement/coco_verified_286/qwen25vl7b__photoreal_objectclear/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,photoreal_objectclear,visible_strict,sink,8,7,0.875,0.5714285714285714,0.4631448729362871
+measurement/coco_verified_286/qwen25vl7b__photoreal_objectclear/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,photoreal_objectclear,visible_strict,skateboard,8,7,0.875,0.0,0.0575682173117197
+measurement/coco_verified_286/qwen25vl7b__photoreal_objectclear/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,photoreal_objectclear,visible_strict,skis,1,1,1.0,0.0,0.22544926404953003
+measurement/coco_verified_286/qwen25vl7b__photoreal_objectclear/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,photoreal_objectclear,visible_strict,snowboard,1,1,1.0,0.0,0.0010807140497490764
+measurement/coco_verified_286/qwen25vl7b__photoreal_objectclear/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,photoreal_objectclear,visible_strict,spoon,1,0,0.0,,
+measurement/coco_verified_286/qwen25vl7b__photoreal_objectclear/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,photoreal_objectclear,visible_strict,sports ball,5,5,1.0,0.0,0.013556468905881048
+measurement/coco_verified_286/qwen25vl7b__photoreal_objectclear/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,photoreal_objectclear,visible_strict,stop sign,4,4,1.0,0.0,0.09561324003152549
+measurement/coco_verified_286/qwen25vl7b__photoreal_objectclear/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,photoreal_objectclear,visible_strict,surfboard,5,4,0.8,0.75,0.4783886903896928
+measurement/coco_verified_286/qwen25vl7b__photoreal_objectclear/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,photoreal_objectclear,visible_strict,teddy bear,2,2,1.0,0.0,0.0021644714288413525
+measurement/coco_verified_286/qwen25vl7b__photoreal_objectclear/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,photoreal_objectclear,visible_strict,tennis racket,10,10,1.0,0.2,0.2487440897792112
+measurement/coco_verified_286/qwen25vl7b__photoreal_objectclear/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,photoreal_objectclear,visible_strict,tie,8,6,0.75,0.3333333333333333,0.28669925732538104
+measurement/coco_verified_286/qwen25vl7b__photoreal_objectclear/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,photoreal_objectclear,visible_strict,toilet,2,2,1.0,0.0,0.086705531924963
+measurement/coco_verified_286/qwen25vl7b__photoreal_objectclear/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,photoreal_objectclear,visible_strict,train,8,8,1.0,0.125,0.21517094568844186
+measurement/coco_verified_286/qwen25vl7b__photoreal_objectclear/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,photoreal_objectclear,visible_strict,truck,4,4,1.0,0.0,0.09973984432872385
+measurement/coco_verified_286/qwen25vl7b__photoreal_objectclear/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,photoreal_objectclear,visible_strict,tv,8,7,0.875,0.2857142857142857,0.30042705392198904
+measurement/coco_verified_286/qwen25vl7b__photoreal_objectclear/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,photoreal_objectclear,visible_strict,umbrella,3,3,1.0,0.0,0.020388719897406798
+measurement/coco_verified_286/qwen25vl7b__photoreal_objectclear/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,photoreal_objectclear,visible_strict,vase,2,2,1.0,0.5,0.4455849677324295
+measurement/coco_verified_286/qwen25vl7b__photoreal_objectclear/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,photoreal_objectclear,visible_strict,wine glass,3,3,1.0,0.0,0.0075439407567804056
+measurement/coco_verified_286/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,evidence_strict,airplane,1,1,1.0,0.0,0.08603478223085403
+measurement/coco_verified_286/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,evidence_strict,baseball bat,2,2,1.0,0.5,0.6528520286083221
+measurement/coco_verified_286/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,evidence_strict,baseball glove,1,1,1.0,1.0,0.7222630381584167
+measurement/coco_verified_286/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,evidence_strict,bed,5,5,1.0,0.2,0.23371964283287525
+measurement/coco_verified_286/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,evidence_strict,bench,7,7,1.0,0.5714285714285714,0.6367352902889252
+measurement/coco_verified_286/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,evidence_strict,bicycle,1,1,1.0,0.0,0.0025401515886187553
+measurement/coco_verified_286/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,evidence_strict,bird,2,2,1.0,0.5,0.43378894714987837
+measurement/coco_verified_286/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,evidence_strict,boat,2,2,1.0,0.0,0.1533112321048975
+measurement/coco_verified_286/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,evidence_strict,bottle,2,2,1.0,0.0,0.23758134711533785
+measurement/coco_verified_286/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,evidence_strict,bowl,2,2,1.0,0.0,0.0400415079202503
+measurement/coco_verified_286/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,evidence_strict,bus,3,3,1.0,0.0,0.08485129692902167
+measurement/coco_verified_286/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,evidence_strict,cake,4,4,1.0,0.5,0.43037939816713333
+measurement/coco_verified_286/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,evidence_strict,car,4,4,1.0,0.5,0.5342878476949409
+measurement/coco_verified_286/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,evidence_strict,carrot,1,1,1.0,0.0,0.008579399436712265
+measurement/coco_verified_286/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,evidence_strict,cat,7,7,1.0,0.0,0.0706039276514535
+measurement/coco_verified_286/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,evidence_strict,cell phone,2,2,1.0,0.5,0.26835562579799443
+measurement/coco_verified_286/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,evidence_strict,chair,2,2,1.0,0.0,0.038338977843523026
+measurement/coco_verified_286/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,evidence_strict,clock,4,4,1.0,0.0,0.03122523264028132
+measurement/coco_verified_286/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,evidence_strict,couch,3,3,1.0,0.6666666666666666,0.5061595051859816
+measurement/coco_verified_286/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,evidence_strict,cup,5,5,1.0,0.0,0.0587840037420392
+measurement/coco_verified_286/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,evidence_strict,dining table,4,4,1.0,0.5,0.48144363798201084
+measurement/coco_verified_286/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,evidence_strict,dog,8,8,1.0,0.0,0.015748820842418354
+measurement/coco_verified_286/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,evidence_strict,donut,2,1,0.5,0.0,0.0538923479616642
+measurement/coco_verified_286/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,evidence_strict,fire hydrant,1,1,1.0,0.0,0.023524608463048935
+measurement/coco_verified_286/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,evidence_strict,fork,4,4,1.0,0.0,0.0008252300503954757
+measurement/coco_verified_286/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,evidence_strict,frisbee,9,7,0.7777777777777778,0.42857142857142855,0.35563543861332747
+measurement/coco_verified_286/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,evidence_strict,giraffe,3,3,1.0,0.0,0.0030410419373462596
+measurement/coco_verified_286/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,evidence_strict,horse,3,3,1.0,0.0,0.10671616767164475
+measurement/coco_verified_286/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,evidence_strict,keyboard,1,1,1.0,1.0,0.9887500405311584
+measurement/coco_verified_286/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,evidence_strict,kite,6,6,1.0,0.3333333333333333,0.32449120096862316
+measurement/coco_verified_286/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,evidence_strict,knife,1,1,1.0,0.0,0.08783181011676788
+measurement/coco_verified_286/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,evidence_strict,laptop,3,3,1.0,0.0,0.024631199116508167
+measurement/coco_verified_286/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,evidence_strict,motorcycle,4,4,1.0,0.25,0.13089839881286025
+measurement/coco_verified_286/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,evidence_strict,mouse,2,2,1.0,0.5,0.4264060835412238
+measurement/coco_verified_286/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,evidence_strict,oven,1,1,1.0,0.0,0.0029525859281420708
+measurement/coco_verified_286/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,evidence_strict,parking meter,2,2,1.0,0.0,0.17583948839455843
+measurement/coco_verified_286/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,evidence_strict,person,80,76,0.95,0.2631578947368421,0.2514244084145742
+measurement/coco_verified_286/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,evidence_strict,pizza,6,6,1.0,0.16666666666666666,0.13996620026106635
+measurement/coco_verified_286/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,evidence_strict,potted plant,1,1,1.0,0.0,0.007967398501932621
+measurement/coco_verified_286/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,evidence_strict,refrigerator,1,1,1.0,0.0,0.08894818276166916
+measurement/coco_verified_286/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,evidence_strict,scissors,1,1,1.0,0.0,0.007248805370181799
+measurement/coco_verified_286/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,evidence_strict,sink,8,7,0.875,0.42857142857142855,0.46176356732446167
+measurement/coco_verified_286/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,evidence_strict,skateboard,8,7,0.875,0.5714285714285714,0.4596917747819264
+measurement/coco_verified_286/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,evidence_strict,skis,1,1,1.0,1.0,0.6514103412628174
+measurement/coco_verified_286/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,evidence_strict,snowboard,1,1,1.0,1.0,0.8670691847801208
+measurement/coco_verified_286/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,evidence_strict,spoon,1,1,1.0,1.0,0.8670704960823059
+measurement/coco_verified_286/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,evidence_strict,sports ball,5,5,1.0,0.0,0.007416102895513177
+measurement/coco_verified_286/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,evidence_strict,stop sign,4,4,1.0,0.0,0.14915836183354259
+measurement/coco_verified_286/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,evidence_strict,surfboard,5,4,0.8,1.0,0.8280870467424393
+measurement/coco_verified_286/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,evidence_strict,teddy bear,2,2,1.0,0.0,0.015949506720062345
+measurement/coco_verified_286/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,evidence_strict,tennis racket,10,10,1.0,0.4,0.30866531040519474
+measurement/coco_verified_286/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,evidence_strict,tie,8,7,0.875,0.2857142857142857,0.2272700730079253
+measurement/coco_verified_286/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,evidence_strict,toilet,2,2,1.0,0.0,0.051152793574146926
+measurement/coco_verified_286/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,evidence_strict,train,8,8,1.0,0.0,0.023488639904826414
+measurement/coco_verified_286/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,evidence_strict,truck,4,4,1.0,0.0,0.037498316349228844
+measurement/coco_verified_286/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,evidence_strict,tv,8,7,0.875,0.42857142857142855,0.34377961213301333
+measurement/coco_verified_286/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,evidence_strict,umbrella,3,3,1.0,0.3333333333333333,0.46809121531744796
+measurement/coco_verified_286/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,evidence_strict,vase,2,2,1.0,0.5,0.6192745715379715
+measurement/coco_verified_286/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,evidence_strict,wine glass,3,3,1.0,0.0,0.0034140096589302025
+measurement/coco_verified_286/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,neutral,airplane,1,1,1.0,0.0,0.14847351610660553
+measurement/coco_verified_286/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,neutral,baseball bat,2,2,1.0,1.0,0.8401301801204681
+measurement/coco_verified_286/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,neutral,baseball glove,1,1,1.0,1.0,0.6255033612251282
+measurement/coco_verified_286/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,neutral,bed,5,5,1.0,0.2,0.2763703931123018
+measurement/coco_verified_286/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,neutral,bench,7,7,1.0,0.5714285714285714,0.5778134784528187
+measurement/coco_verified_286/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,neutral,bicycle,1,1,1.0,0.0,0.0013254110235720873
+measurement/coco_verified_286/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,neutral,bird,2,2,1.0,0.5,0.4549271318537649
+measurement/coco_verified_286/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,neutral,boat,2,2,1.0,0.0,0.15427942969836295
+measurement/coco_verified_286/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,neutral,bottle,2,2,1.0,0.0,0.09290984098333865
+measurement/coco_verified_286/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,neutral,bowl,2,2,1.0,0.0,0.023986613246961497
+measurement/coco_verified_286/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,neutral,bus,3,3,1.0,0.0,0.12469975836575031
+measurement/coco_verified_286/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,neutral,cake,4,4,1.0,0.5,0.5445186756551266
+measurement/coco_verified_286/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,neutral,car,4,4,1.0,0.25,0.41374803392682225
+measurement/coco_verified_286/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,neutral,carrot,1,1,1.0,0.0,0.012433569878339767
+measurement/coco_verified_286/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,neutral,cat,7,7,1.0,0.14285714285714285,0.10027886749594472
+measurement/coco_verified_286/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,neutral,cell phone,2,2,1.0,0.5,0.46343099896330386
+measurement/coco_verified_286/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,neutral,chair,2,2,1.0,0.0,0.0216996013186872
+measurement/coco_verified_286/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,neutral,clock,4,4,1.0,0.0,0.006979922178288689
+measurement/coco_verified_286/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,neutral,couch,3,3,1.0,0.6666666666666666,0.5654327546556791
+measurement/coco_verified_286/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,neutral,cup,5,4,0.8,0.0,0.03164297254988924
+measurement/coco_verified_286/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,neutral,dining table,4,4,1.0,0.75,0.707618460059166
+measurement/coco_verified_286/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,neutral,dog,8,8,1.0,0.0,0.012531861899333308
+measurement/coco_verified_286/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,neutral,donut,2,2,1.0,0.0,0.02132898787385784
+measurement/coco_verified_286/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,neutral,fire hydrant,1,1,1.0,0.0,0.005913108587265015
+measurement/coco_verified_286/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,neutral,fork,4,4,1.0,0.0,0.0006030102526892733
+measurement/coco_verified_286/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,neutral,frisbee,9,9,1.0,0.5555555555555556,0.5029356081245674
+measurement/coco_verified_286/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,neutral,giraffe,3,3,1.0,0.0,0.002253064369142521
+measurement/coco_verified_286/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,neutral,horse,3,3,1.0,0.0,0.17346133738889571
+measurement/coco_verified_286/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,neutral,keyboard,1,1,1.0,1.0,0.7789824604988098
+measurement/coco_verified_286/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,neutral,kite,6,6,1.0,0.5,0.53194520319812
+measurement/coco_verified_286/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,neutral,knife,1,1,1.0,0.0,0.09601952880620956
+measurement/coco_verified_286/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,neutral,laptop,3,3,1.0,0.0,0.021760741248726845
+measurement/coco_verified_286/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,neutral,motorcycle,4,4,1.0,0.0,0.10504713472619187
+measurement/coco_verified_286/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,neutral,mouse,2,2,1.0,0.5,0.4081524576758966
+measurement/coco_verified_286/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,neutral,oven,1,1,1.0,0.0,0.0031738532707095146
+measurement/coco_verified_286/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,neutral,parking meter,2,2,1.0,0.0,0.09357462846674025
+measurement/coco_verified_286/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,neutral,person,80,76,0.95,0.34210526315789475,0.346616478464727
+measurement/coco_verified_286/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,neutral,pizza,6,5,0.8333333333333334,0.2,0.18101561806397512
+measurement/coco_verified_286/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,neutral,potted plant,1,1,1.0,0.0,0.0032507034484297037
+measurement/coco_verified_286/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,neutral,refrigerator,1,1,1.0,0.0,0.14836454391479492
+measurement/coco_verified_286/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,neutral,scissors,1,1,1.0,0.0,0.001504467916674912
+measurement/coco_verified_286/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,neutral,sink,8,7,0.875,0.5714285714285714,0.48328981215932537
+measurement/coco_verified_286/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,neutral,skateboard,8,7,0.875,0.5714285714285714,0.5477864592934826
+measurement/coco_verified_286/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,neutral,skis,1,1,1.0,1.0,0.8189914226531982
+measurement/coco_verified_286/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,neutral,snowboard,1,1,1.0,1.0,0.9821699261665344
+measurement/coco_verified_286/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,neutral,spoon,1,1,1.0,1.0,0.8726215958595276
+measurement/coco_verified_286/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,neutral,sports ball,5,5,1.0,0.0,0.011815675883553922
+measurement/coco_verified_286/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,neutral,stop sign,4,4,1.0,0.25,0.24976573942694813
+measurement/coco_verified_286/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,neutral,surfboard,5,4,0.8,1.0,0.8799378424882889
+measurement/coco_verified_286/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,neutral,teddy bear,2,2,1.0,0.0,0.004420055323862471
+measurement/coco_verified_286/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,neutral,tennis racket,10,10,1.0,0.4,0.3861943680793047
+measurement/coco_verified_286/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,neutral,tie,8,7,0.875,0.2857142857142857,0.28229008907718317
+measurement/coco_verified_286/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,neutral,toilet,2,2,1.0,0.0,0.1803414081223309
+measurement/coco_verified_286/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,neutral,train,8,8,1.0,0.0,0.1473007554304786
+measurement/coco_verified_286/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,neutral,truck,4,3,0.75,0.0,0.03542441123863682
+measurement/coco_verified_286/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,neutral,tv,8,6,0.75,0.3333333333333333,0.3082692186969022
+measurement/coco_verified_286/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,neutral,umbrella,3,3,1.0,0.3333333333333333,0.43276636364559334
+measurement/coco_verified_286/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,neutral,vase,2,2,1.0,0.5,0.46847162023186684
+measurement/coco_verified_286/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,neutral,wine glass,3,3,1.0,0.0,0.0008257622636544207
+measurement/coco_verified_286/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,visible_strict,airplane,1,1,1.0,0.0,0.11968116462230682
+measurement/coco_verified_286/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,visible_strict,baseball bat,2,2,1.0,0.5,0.5229553878307343
+measurement/coco_verified_286/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,visible_strict,baseball glove,1,1,1.0,0.0,0.32343268394470215
+measurement/coco_verified_286/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,visible_strict,bed,5,5,1.0,0.2,0.25835066884756086
+measurement/coco_verified_286/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,visible_strict,bench,7,7,1.0,0.5714285714285714,0.544469164950507
+measurement/coco_verified_286/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,visible_strict,bicycle,1,1,1.0,0.0,0.0033581515308469534
+measurement/coco_verified_286/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,visible_strict,bird,2,2,1.0,0.0,0.23565881352988072
+measurement/coco_verified_286/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,visible_strict,boat,2,2,1.0,0.0,0.09816621569916606
+measurement/coco_verified_286/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,visible_strict,bottle,2,2,1.0,0.0,0.1707325647585094
+measurement/coco_verified_286/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,visible_strict,bowl,2,2,1.0,0.0,0.07788084237836301
+measurement/coco_verified_286/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,visible_strict,bus,3,3,1.0,0.0,0.16207139814893404
+measurement/coco_verified_286/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,visible_strict,cake,4,4,1.0,0.25,0.36478278413414955
+measurement/coco_verified_286/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,visible_strict,car,4,4,1.0,0.5,0.4067334453575313
+measurement/coco_verified_286/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,visible_strict,carrot,1,1,1.0,0.0,0.016155380755662918
+measurement/coco_verified_286/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,visible_strict,cat,7,7,1.0,0.0,0.09418701459903137
+measurement/coco_verified_286/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,visible_strict,cell phone,2,2,1.0,0.0,0.23955740267410874
+measurement/coco_verified_286/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,visible_strict,chair,2,2,1.0,0.0,0.06561984866857529
+measurement/coco_verified_286/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,visible_strict,clock,4,4,1.0,0.0,0.027064152294769883
+measurement/coco_verified_286/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,visible_strict,couch,3,3,1.0,0.6666666666666666,0.4163949464758237
+measurement/coco_verified_286/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,visible_strict,cup,5,4,0.8,0.0,0.13206681050360203
+measurement/coco_verified_286/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,visible_strict,dining table,4,4,1.0,0.25,0.4247262068092823
+measurement/coco_verified_286/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,visible_strict,dog,8,8,1.0,0.0,0.03113425080664456
+measurement/coco_verified_286/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,visible_strict,donut,2,1,0.5,0.0,0.09089517593383789
+measurement/coco_verified_286/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,visible_strict,fire hydrant,1,1,1.0,0.0,0.014797859825193882
+measurement/coco_verified_286/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,visible_strict,fork,4,4,1.0,0.0,0.0025739626653376035
+measurement/coco_verified_286/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,visible_strict,frisbee,9,8,0.8888888888888888,0.25,0.24316463130526245
+measurement/coco_verified_286/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,visible_strict,giraffe,3,3,1.0,0.0,0.004930670979471567
+measurement/coco_verified_286/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,visible_strict,horse,3,3,1.0,0.0,0.08924002618247566
+measurement/coco_verified_286/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,visible_strict,keyboard,1,1,1.0,1.0,0.7340182662010193
+measurement/coco_verified_286/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,visible_strict,kite,6,6,1.0,0.16666666666666666,0.26063003453115624
+measurement/coco_verified_286/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,visible_strict,knife,1,1,1.0,0.0,0.09682716429233551
+measurement/coco_verified_286/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,visible_strict,laptop,3,3,1.0,0.0,0.040092533764739834
+measurement/coco_verified_286/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,visible_strict,motorcycle,4,4,1.0,0.0,0.07392815628554672
+measurement/coco_verified_286/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,visible_strict,mouse,2,2,1.0,0.5,0.31444761459715664
+measurement/coco_verified_286/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,visible_strict,oven,1,1,1.0,0.0,0.010239125229418278
+measurement/coco_verified_286/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,visible_strict,parking meter,2,2,1.0,0.0,0.2401438020169735
+measurement/coco_verified_286/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,visible_strict,person,80,76,0.95,0.09210526315789473,0.14550615437244568
+measurement/coco_verified_286/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,visible_strict,pizza,6,5,0.8333333333333334,0.2,0.19133072942495347
+measurement/coco_verified_286/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,visible_strict,potted plant,1,1,1.0,0.0,0.02094530314207077
+measurement/coco_verified_286/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,visible_strict,refrigerator,1,1,1.0,0.0,0.16895388066768646
+measurement/coco_verified_286/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,visible_strict,scissors,1,1,1.0,0.0,0.002519541885703802
+measurement/coco_verified_286/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,visible_strict,sink,8,7,0.875,0.42857142857142855,0.3563574770731585
+measurement/coco_verified_286/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,visible_strict,skateboard,8,7,0.875,0.5714285714285714,0.40660037216730416
+measurement/coco_verified_286/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,visible_strict,skis,1,1,1.0,1.0,0.5053460597991943
+measurement/coco_verified_286/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,visible_strict,snowboard,1,1,1.0,1.0,0.7377106547355652
+measurement/coco_verified_286/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,visible_strict,spoon,1,0,0.0,,
+measurement/coco_verified_286/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,visible_strict,sports ball,5,5,1.0,0.0,0.01615321673452854
+measurement/coco_verified_286/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,visible_strict,stop sign,4,4,1.0,0.0,0.15240585757419467
+measurement/coco_verified_286/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,visible_strict,surfboard,5,4,0.8,1.0,0.6891827583312988
+measurement/coco_verified_286/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,visible_strict,teddy bear,2,2,1.0,0.0,0.050044302886817604
+measurement/coco_verified_286/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,visible_strict,tennis racket,10,10,1.0,0.2,0.22409822717308997
+measurement/coco_verified_286/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,visible_strict,tie,8,6,0.75,0.0,0.17141988531996807
+measurement/coco_verified_286/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,visible_strict,toilet,2,2,1.0,0.0,0.15986522752791643
+measurement/coco_verified_286/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,visible_strict,train,8,8,1.0,0.0,0.07196578175353352
+measurement/coco_verified_286/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,visible_strict,truck,4,4,1.0,0.0,0.058611716725863516
+measurement/coco_verified_286/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,visible_strict,tv,8,7,0.875,0.2857142857142857,0.2893022530313049
+measurement/coco_verified_286/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,visible_strict,umbrella,3,3,1.0,0.3333333333333333,0.3541599251329899
+measurement/coco_verified_286/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,visible_strict,vase,2,2,1.0,0.5,0.4611234664916992
+measurement/coco_verified_286/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,visible_strict,wine glass,3,3,1.0,0.0,0.00751851840565602

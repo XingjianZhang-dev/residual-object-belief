@@ -1,0 +1,29 @@
+{
+  "score_files": [
+    "attribution/coco_2000/qwen25vl7b__box/scores.jsonl",
+    "attribution/coco_2000/qwen25vl7b__lama/scores.jsonl",
+    "attribution/coco_2000/qwen25vl7b__telea_1000/scores.jsonl"
+  ],
+  "methods": [
+    "bbox_mean",
+    "lama",
+    "telea"
+  ],
+  "prompts": [
+    "evidence_strict",
+    "neutral",
+    "visible_strict"
+  ],
+  "bootstrap_repeats": 5000,
+  "resampling_unit": "image-target row_id",
+  "persistence_population": "observed p_yes >= 0.5",
+  "driver_population": "observed and target-erased p_yes >= 0.5",
+  "matched_control_rule": "matched_control_valid and zero annotated-object overlap",
+  "rank_minimum_candidates": 3,
+  "driver_selection_validation": "select with one editor and evaluate with another",
+  "heldout_transfer_baselines": [
+    "deterministic_random_candidate",
+    "mean_of_all_other_candidates"
+  ],
+  "multiple_testing": "Benjamini-Hochberg FDR for paired persistence McNemar tests"
+}

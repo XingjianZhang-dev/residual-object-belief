@@ -1,0 +1,2 @@
+views_source,erasure,rows,observed_detector_recall,erased_detection_rate_all,erased_detection_rate_detector_grounded,mean_detector_score_drop,median_detector_score_drop
+attribution/coco_2000/qwen25vl7b__box/views.jsonl,bbox_mean,500,0.628,0.03,0.041401273885350316,0.4658252604007721,0.6792988479137421

@@ -1,0 +1,4 @@
+score_source,model_id,erasure,prompt_id,attempted_controls,unique_rows,valid_zero_overlap_controls,zero_overlap_control_rate,mean_forbidden_overlap_frac
+attribution/supporting/internvl35_8b__box_500/scores.jsonl,OpenGVLab/InternVL3_5-8B-HF,bbox_mean,evidence_strict,2015,500,1234,0.6124069478908188,0.22041096632855744
+attribution/supporting/internvl35_8b__box_500/scores.jsonl,OpenGVLab/InternVL3_5-8B-HF,bbox_mean,neutral,2015,500,1234,0.6124069478908188,0.22041096632855744
+attribution/supporting/internvl35_8b__box_500/scores.jsonl,OpenGVLab/InternVL3_5-8B-HF,bbox_mean,visible_strict,2015,500,1234,0.6124069478908188,0.22041096632855744

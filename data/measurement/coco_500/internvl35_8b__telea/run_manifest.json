@@ -1,0 +1,22 @@
+{
+  "views_file": "measurement/coco_500/views/telea/views.jsonl",
+  "rows_allowlist": "cohorts/coco_500.jsonl",
+  "model_id": "models/InternVL3_5-8B-HF",
+  "rows": 500,
+  "views": 2500,
+  "prompts": [
+    "neutral",
+    "visible_strict",
+    "evidence_strict"
+  ],
+  "score_records": 7500,
+  "generation_audit_records": 154,
+  "generation_score_agreement": 1.0,
+  "runtime_seconds": {
+    "model_load": 3.170370053499937,
+    "scoring_pending_tasks": 1861.9772474393249,
+    "generation_audit": 46.470896154642105,
+    "total_current_invocation": 1912.0426672436297
+  },
+  "cuda_peak_memory_allocated_mib": 28225.20654296875
+}

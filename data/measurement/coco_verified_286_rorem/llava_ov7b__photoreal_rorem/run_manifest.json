@@ -1,0 +1,22 @@
+{
+  "views_file": "measurement/coco_verified_286_rorem/qwen25vl7b__photoreal_rorem/views.jsonl",
+  "rows_allowlist": "cohorts/coco_verified_286.jsonl",
+  "model_id": "models/LLaVA-OneVision-Qwen2-7B-OV-HF",
+  "rows": 286,
+  "views": 1430,
+  "prompts": [
+    "neutral",
+    "visible_strict",
+    "evidence_strict"
+  ],
+  "score_records": 4290,
+  "generation_audit_records": 89,
+  "generation_score_agreement": 0.9887640449438202,
+  "runtime_seconds": {
+    "model_load": 3.350728923920542,
+    "scoring_pending_tasks": 1296.7924637529068,
+    "generation_audit": 28.771006998140365,
+    "total_current_invocation": 1329.0232006618753
+  },
+  "cuda_peak_memory_allocated_mib": 17333.77880859375
+}

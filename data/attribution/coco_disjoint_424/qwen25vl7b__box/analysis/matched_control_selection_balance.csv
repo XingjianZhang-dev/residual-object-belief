@@ -1,0 +1,6 @@
+score_source,model_id,erasure,metric,valid_controls,invalid_controls,valid_mean,invalid_mean,standardized_mean_difference_valid_minus_invalid
+attribution/coco_disjoint_424/qwen25vl7b__box/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,bbox_mean,mask_area_frac,964,690,0.014990435644450071,0.1596312669734004,-1.0883204471051
+attribution/coco_disjoint_424/qwen25vl7b__box/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,bbox_mean,target_center_distance_norm,964,690,0.2760325683876004,0.29867595382044787,-0.1524925873623665
+attribution/coco_disjoint_424/qwen25vl7b__box/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,bbox_mean,target_bbox_gap_norm,964,690,0.1309590691751513,0.07084377016724039,0.45470578717363913
+attribution/coco_disjoint_424/qwen25vl7b__box/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,bbox_mean,target_area_frac,964,690,0.06575772023532615,0.07404220521240074,-0.09113255803677749
+attribution/coco_disjoint_424/qwen25vl7b__box/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,bbox_mean,object_count,964,690,7.393153526970955,6.601449275362318,0.26849769283528696

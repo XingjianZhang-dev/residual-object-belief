@@ -1,0 +1,11 @@
+{
+  "views": 1430,
+  "problems": [],
+  "operators": [
+    "bbox_mean",
+    "lama_modelscope",
+    "photoreal_objectclear",
+    "photoreal_rorem",
+    "telea"
+  ]
+}

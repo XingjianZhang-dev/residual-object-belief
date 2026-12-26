@@ -1,0 +1,419 @@
+{
+  "prompt": "evidence_strict",
+  "by_model": {
+    "internvl35_8b": {
+      "bbox_mean": {
+        "persistence": 0.14893617021276595,
+        "mean_smoothness_contrast": 4.215098496434462,
+        "smoothness_contrast": {
+          "images": 281,
+          "persistent": 42,
+          "slope_per_sd": 0.10948827280138944,
+          "slope_ci95": [
+            -0.20656635522111022,
+            0.4638667601542766
+          ],
+          "odds_ratio_per_sd": 1.1157069867410028
+        },
+        "outline_gradient": {
+          "images": 282,
+          "persistent": 42,
+          "slope_per_sd": 0.2418454133276498,
+          "slope_ci95": [
+            -0.06474486200098765,
+            0.525000588229962
+          ],
+          "odds_ratio_per_sd": 1.273597296429839
+        },
+        "shape_irregularity": {
+          "images": 282,
+          "persistent": 42,
+          "slope_per_sd": 0.0,
+          "slope_ci95": [
+            0.0,
+            0.0
+          ],
+          "odds_ratio_per_sd": 1.0
+        }
+      },
+      "lama_modelscope": {
+        "persistence": 0.2553191489361702,
+        "mean_smoothness_contrast": 0.33483655389153244,
+        "smoothness_contrast": {
+          "images": 282,
+          "persistent": 72,
+          "slope_per_sd": 0.038685022633730325,
+          "slope_ci95": [
+            -0.2063918266841977,
+            0.35656992858321196
+          ],
+          "odds_ratio_per_sd": 1.039443031054478
+        },
+        "outline_gradient": {
+          "images": 282,
+          "persistent": 72,
+          "slope_per_sd": -0.05399284976757575,
+          "slope_ci95": [
+            -0.35450076985928175,
+            0.23123520743408726
+          ],
+          "odds_ratio_per_sd": 0.9474388808857852
+        },
+        "shape_irregularity": {
+          "images": 282,
+          "persistent": 72,
+          "slope_per_sd": 0.11853193245689175,
+          "slope_ci95": [
+            -0.1729507211759304,
+            0.4115146435274295
+          ],
+          "odds_ratio_per_sd": 1.1258428244554497
+        }
+      },
+      "photoreal_objectclear": {
+        "persistence": 0.22695035460992907,
+        "mean_smoothness_contrast": 0.2419511211401922,
+        "smoothness_contrast": {
+          "images": 282,
+          "persistent": 64,
+          "slope_per_sd": -0.18268643510137755,
+          "slope_ci95": [
+            -0.5128774885812718,
+            0.10004169261376769
+          ],
+          "odds_ratio_per_sd": 0.8330293235438092
+        },
+        "outline_gradient": {
+          "images": 282,
+          "persistent": 64,
+          "slope_per_sd": 0.018197884445555847,
+          "slope_ci95": [
+            -0.2850269244963495,
+            0.31388159316133063
+          ],
+          "odds_ratio_per_sd": 1.0183644749419192
+        },
+        "shape_irregularity": {
+          "images": 282,
+          "persistent": 64,
+          "slope_per_sd": 0.07633881140712216,
+          "slope_ci95": [
+            -0.25980030734797294,
+            0.4044131907153983
+          ],
+          "odds_ratio_per_sd": 1.0793282009210279
+        }
+      },
+      "telea": {
+        "persistence": 0.3546099290780142,
+        "mean_smoothness_contrast": 1.290381187495933,
+        "smoothness_contrast": {
+          "images": 282,
+          "persistent": 100,
+          "slope_per_sd": 0.14586083181770904,
+          "slope_ci95": [
+            -0.13357012080053896,
+            0.42755564348462505
+          ],
+          "odds_ratio_per_sd": 1.1570351543663937
+        },
+        "outline_gradient": {
+          "images": 282,
+          "persistent": 100,
+          "slope_per_sd": 0.2219567394756285,
+          "slope_ci95": [
+            -0.05239915541326781,
+            0.49727643314013886
+          ],
+          "odds_ratio_per_sd": 1.2485173651800787
+        },
+        "shape_irregularity": {
+          "images": 282,
+          "persistent": 100,
+          "slope_per_sd": 0.24247222699365334,
+          "slope_ci95": [
+            -0.00916891127291517,
+            0.5054885059496403
+          ],
+          "odds_ratio_per_sd": 1.2743958548677516
+        }
+      }
+    },
+    "llava_ov7b": {
+      "bbox_mean": {
+        "persistence": 0.14788732394366197,
+        "mean_smoothness_contrast": 4.205251402927872,
+        "smoothness_contrast": {
+          "images": 283,
+          "persistent": 42,
+          "slope_per_sd": 0.08548543235125382,
+          "slope_ci95": [
+            -0.21070849022352972,
+            0.40879388155624813
+          ],
+          "odds_ratio_per_sd": 1.0892456934798262
+        },
+        "outline_gradient": {
+          "images": 284,
+          "persistent": 42,
+          "slope_per_sd": 0.30873369902172615,
+          "slope_ci95": [
+            0.0017311741980425568,
+            0.6197560060486258
+          ],
+          "odds_ratio_per_sd": 1.3616997002535514
+        },
+        "shape_irregularity": {
+          "images": 284,
+          "persistent": 42,
+          "slope_per_sd": 0.0,
+          "slope_ci95": [
+            0.0,
+            0.0
+          ],
+          "odds_ratio_per_sd": 1.0
+        }
+      },
+      "lama_modelscope": {
+        "persistence": 0.23591549295774647,
+        "mean_smoothness_contrast": 0.33173817735667854,
+        "smoothness_contrast": {
+          "images": 284,
+          "persistent": 67,
+          "slope_per_sd": 0.12792933684085167,
+          "slope_ci95": [
+            -0.1808614025477488,
+            0.5146773557676186
+          ],
+          "odds_ratio_per_sd": 1.1364726931088482
+        },
+        "outline_gradient": {
+          "images": 284,
+          "persistent": 67,
+          "slope_per_sd": 0.055434052037829626,
+          "slope_ci95": [
+            -0.24670437346360669,
+            0.3309605913582968
+          ],
+          "odds_ratio_per_sd": 1.0569993078234903
+        },
+        "shape_irregularity": {
+          "images": 284,
+          "persistent": 67,
+          "slope_per_sd": 0.07612783836927602,
+          "slope_ci95": [
+            -0.23494751921341636,
+            0.37174006412051086
+          ],
+          "odds_ratio_per_sd": 1.079100515790203
+        }
+      },
+      "photoreal_objectclear": {
+        "persistence": 0.19718309859154928,
+        "mean_smoothness_contrast": 0.24300219866612988,
+        "smoothness_contrast": {
+          "images": 284,
+          "persistent": 56,
+          "slope_per_sd": -0.20984538663312907,
+          "slope_ci95": [
+            -0.5329683844055542,
+            0.08642545126496311
+          ],
+          "odds_ratio_per_sd": 0.8107095828187155
+        },
+        "outline_gradient": {
+          "images": 284,
+          "persistent": 56,
+          "slope_per_sd": -0.08644187567487242,
+          "slope_ci95": [
+            -0.4288735877546305,
+            0.2252253620526902
+          ],
+          "odds_ratio_per_sd": 0.9171888582188017
+        },
+        "shape_irregularity": {
+          "images": 284,
+          "persistent": 56,
+          "slope_per_sd": 0.15944780316093987,
+          "slope_ci95": [
+            -0.205485703183613,
+            0.5348805594120408
+          ],
+          "odds_ratio_per_sd": 1.1728630408795775
+        }
+      },
+      "telea": {
+        "persistence": 0.397887323943662,
+        "mean_smoothness_contrast": 1.2860776638693665,
+        "smoothness_contrast": {
+          "images": 284,
+          "persistent": 113,
+          "slope_per_sd": 0.07062919484815368,
+          "slope_ci95": [
+            -0.20176657357492095,
+            0.3520744248020761
+          ],
+          "odds_ratio_per_sd": 1.0731832102165675
+        },
+        "outline_gradient": {
+          "images": 284,
+          "persistent": 113,
+          "slope_per_sd": 0.25099630183588884,
+          "slope_ci95": [
+            0.007397289404283937,
+            0.5019064316695743
+          ],
+          "odds_ratio_per_sd": 1.285305331052359
+        },
+        "shape_irregularity": {
+          "images": 284,
+          "persistent": 113,
+          "slope_per_sd": 0.2931474540538753,
+          "slope_ci95": [
+            0.043578939162693446,
+            0.5661352597118533
+          ],
+          "odds_ratio_per_sd": 1.3406404587282563
+        }
+      }
+    },
+    "qwen25vl7b": {
+      "bbox_mean": {
+        "persistence": 0.10218978102189781,
+        "mean_smoothness_contrast": 4.2075644446430305,
+        "smoothness_contrast": {
+          "images": 273,
+          "persistent": 28,
+          "slope_per_sd": 0.15925407465168345,
+          "slope_ci95": [
+            -0.2223571325280123,
+            0.5860340939711289
+          ],
+          "odds_ratio_per_sd": 1.1726358458788908
+        },
+        "outline_gradient": {
+          "images": 274,
+          "persistent": 28,
+          "slope_per_sd": 0.2574239733068615,
+          "slope_ci95": [
+            -0.20588943903064408,
+            0.6495116457555257
+          ],
+          "odds_ratio_per_sd": 1.2935934596086989
+        },
+        "shape_irregularity": {
+          "images": 274,
+          "persistent": 28,
+          "slope_per_sd": 0.0,
+          "slope_ci95": [
+            0.0,
+            0.0
+          ],
+          "odds_ratio_per_sd": 1.0
+        }
+      },
+      "lama_modelscope": {
+        "persistence": 0.1897810218978102,
+        "mean_smoothness_contrast": 0.33891033542489546,
+        "smoothness_contrast": {
+          "images": 274,
+          "persistent": 52,
+          "slope_per_sd": 0.049135541299565336,
+          "slope_ci95": [
+            -0.25779886638631105,
+            0.38444984769988466
+          ],
+          "odds_ratio_per_sd": 1.0503627086186653
+        },
+        "outline_gradient": {
+          "images": 274,
+          "persistent": 52,
+          "slope_per_sd": 0.035105049138625374,
+          "slope_ci95": [
+            -0.2642622839785189,
+            0.33244895996726465
+          ],
+          "odds_ratio_per_sd": 1.0357285054723744
+        },
+        "shape_irregularity": {
+          "images": 274,
+          "persistent": 52,
+          "slope_per_sd": -0.03070233483360741,
+          "slope_ci95": [
+            -0.3438017038241453,
+            0.2607204963808333
+          ],
+          "odds_ratio_per_sd": 0.9697641951380351
+        }
+      },
+      "photoreal_objectclear": {
+        "persistence": 0.17883211678832117,
+        "mean_smoothness_contrast": 0.2467401172242953,
+        "smoothness_contrast": {
+          "images": 274,
+          "persistent": 49,
+          "slope_per_sd": -0.15827058189547005,
+          "slope_ci95": [
+            -0.489277780561348,
+            0.16760058075203366
+          ],
+          "odds_ratio_per_sd": 0.85361877693033
+        },
+        "outline_gradient": {
+          "images": 274,
+          "persistent": 49,
+          "slope_per_sd": -0.02444496331662108,
+          "slope_ci95": [
+            -0.417932913111213,
+            0.27861923762582913
+          ],
+          "odds_ratio_per_sd": 0.9758513950647447
+        },
+        "shape_irregularity": {
+          "images": 274,
+          "persistent": 49,
+          "slope_per_sd": 0.12207440086898502,
+          "slope_ci95": [
+            -0.23348872364791032,
+            0.4684662531041461
+          ],
+          "odds_ratio_per_sd": 1.1298381595941789
+        }
+      },
+      "telea": {
+        "persistence": 0.2591240875912409,
+        "mean_smoothness_contrast": 1.2994947634443625,
+        "smoothness_contrast": {
+          "images": 274,
+          "persistent": 71,
+          "slope_per_sd": -0.06607208944195463,
+          "slope_ci95": [
+            -0.36928240486288544,
+            0.22690451192407812
+          ],
+          "odds_ratio_per_sd": 0.9360633815724405
+        },
+        "outline_gradient": {
+          "images": 274,
+          "persistent": 71,
+          "slope_per_sd": 0.10220595809285253,
+          "slope_ci95": [
+            -0.19767503742937864,
+            0.3720826281105522
+          ],
+          "odds_ratio_per_sd": 1.107611569804343
+        },
+        "shape_irregularity": {
+          "images": 274,
+          "persistent": 71,
+          "slope_per_sd": 0.31435467119071747,
+          "slope_ci95": [
+            0.03454242773588593,
+            0.5981795704391742
+          ],
+          "odds_ratio_per_sd": 1.3693753284078292
+        }
+      }
+    }
+  }
+}

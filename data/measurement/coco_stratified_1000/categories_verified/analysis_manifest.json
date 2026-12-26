@@ -1,0 +1,20 @@
+{
+  "scores": [
+    "measurement/coco_stratified_1000/qwen25vl7b__bbox_mean/scores.jsonl",
+    "measurement/coco_stratified_1000/qwen25vl7b__telea/scores.jsonl"
+  ],
+  "rows_file": "cohorts/selection/uniqueness_stratified_1000/damo_yolo/strict_detector_rows.jsonl",
+  "ann_file": "datasets/coco2017/annotations/instances_val2017.json",
+  "grouping_source": "COCO category supercategory field",
+  "household_supercategories": [
+    "appliance",
+    "electronic",
+    "furniture",
+    "indoor",
+    "kitchen"
+  ],
+  "grounded_definition": "observed p_yes >= 0.5 and target_crop p_yes >= 0.5",
+  "bootstrap_unit": "image/row",
+  "bootstrap_replicates": 2000,
+  "outcome_blind_groups": true
+}

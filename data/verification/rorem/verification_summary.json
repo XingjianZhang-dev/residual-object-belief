@@ -1,0 +1,32 @@
+{
+  "photoreal_rorem|damoyolo": {
+    "images": 286,
+    "observed_recall": 1.0,
+    "grounded_images": 286,
+    "post_removal_detection": 0.01048951048951049,
+    "wilson95": [
+      0.0035736705900708318,
+      0.030380957090651646
+    ]
+  },
+  "photoreal_rorem|mask2former": {
+    "images": 286,
+    "observed_recall": 0.9755244755244755,
+    "grounded_images": 279,
+    "post_removal_detection": 0.053763440860215055,
+    "wilson95": [
+      0.03284870718733048,
+      0.0867994482202816
+    ]
+  },
+  "photoreal_rorem|owlv2": {
+    "images": 286,
+    "observed_recall": 0.6713286713286714,
+    "grounded_images": 192,
+    "post_removal_detection": 0.16145833333333334,
+    "wilson95": [
+      0.11613944696319667,
+      0.22005830818616812
+    ]
+  }
+}

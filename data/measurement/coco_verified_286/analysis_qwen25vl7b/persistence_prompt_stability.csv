@@ -1,0 +1,13 @@
+score_source,model_id,erasure,prompt_left,prompt_right,rows,spearman_target_erased_p_yes,same_binary_answer
+measurement/coco_verified_286/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,evidence_strict,neutral,286,0.9130860042506996,0.9440559440559441
+measurement/coco_verified_286/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,evidence_strict,visible_strict,286,0.9507444931819439,0.9685314685314685
+measurement/coco_verified_286/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,neutral,visible_strict,286,0.8941554828312261,0.9195804195804196
+measurement/coco_verified_286/qwen25vl7b__lama_modelscope/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,lama_modelscope,evidence_strict,neutral,286,0.9361020155841688,0.9335664335664335
+measurement/coco_verified_286/qwen25vl7b__lama_modelscope/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,lama_modelscope,evidence_strict,visible_strict,286,0.969660626834174,0.951048951048951
+measurement/coco_verified_286/qwen25vl7b__lama_modelscope/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,lama_modelscope,neutral,visible_strict,286,0.9268542659977155,0.8986013986013986
+measurement/coco_verified_286/qwen25vl7b__photoreal_objectclear/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,photoreal_objectclear,evidence_strict,neutral,286,0.9389226790982571,0.9475524475524476
+measurement/coco_verified_286/qwen25vl7b__photoreal_objectclear/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,photoreal_objectclear,evidence_strict,visible_strict,286,0.9636502137143986,0.965034965034965
+measurement/coco_verified_286/qwen25vl7b__photoreal_objectclear/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,photoreal_objectclear,neutral,visible_strict,286,0.9286448926285554,0.9265734265734266
+measurement/coco_verified_286/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,evidence_strict,neutral,286,0.9439460339334728,0.916083916083916
+measurement/coco_verified_286/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,evidence_strict,visible_strict,286,0.9660443492379779,0.9090909090909091
+measurement/coco_verified_286/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,neutral,visible_strict,286,0.9226929681358434,0.8601398601398601

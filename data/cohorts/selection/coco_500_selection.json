@@ -1,0 +1,13 @@
+{
+  "input": "cohorts/population_rows.jsonl",
+  "input_sha256": "f16a4f3322668376728da6d591237fe0fc4a868eb2f013345da56f963ad3223f",
+  "output": "cohorts/coco_500.jsonl",
+  "output_sha256": "b4924602e4ac7bd350869fb53368b14e44096a8f16d122110fe80c0a6e7abee5",
+  "selection_unit": "image/row",
+  "selection": "deterministic SHA-256 uniform ranking",
+  "uses_model_outputs": false,
+  "seed": 20260810,
+  "requested_rows": 500,
+  "selected_rows": 500,
+  "unique_images": 500
+}

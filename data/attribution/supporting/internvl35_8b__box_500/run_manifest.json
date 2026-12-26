@@ -1,0 +1,24 @@
+{
+  "model_id": "OpenGVLab/InternVL3_5-8B-HF",
+  "erasure": "bbox_mean",
+  "rows": 500,
+  "views": 7045,
+  "prompts": [
+    "neutral",
+    "visible_strict",
+    "evidence_strict"
+  ],
+  "score_records": 21135,
+  "generation_audit_records": 64,
+  "generation_audit_parse_rate": 1.0,
+  "generation_score_agreement": 1.0,
+  "max_residuals": 12,
+  "include_pairs": false,
+  "views_file": "attribution/supporting/internvl35_8b__box_500/views.jsonl",
+  "views_reused_without_rerendering": true,
+  "selection_outcome_blind": true,
+  "model_device_map": {
+    "": 0
+  },
+  "gpu_only_no_cpu_disk_offload": true
+}

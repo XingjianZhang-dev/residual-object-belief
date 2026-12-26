@@ -1,0 +1,1 @@
+score_source,model_id,erasure,prompt_id,target_category,residual_category,n,unique_rows,mean_delta_log_odds,mean_control_delta_log_odds,mean_specificity_log_odds,flip_rate,permutation_p,fdr_q

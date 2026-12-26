@@ -1,0 +1,81 @@
+score_source,model_id,erasure,residual_category,attempted_controls,valid_controls,valid_rate
+attribution/coco_2000/qwen25vl7b__box/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,bbox_mean,airplane,12,7,0.5833333333333334
+attribution/coco_2000/qwen25vl7b__box/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,bbox_mean,apple,38,26,0.6842105263157895
+attribution/coco_2000/qwen25vl7b__box/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,bbox_mean,backpack,61,54,0.8852459016393442
+attribution/coco_2000/qwen25vl7b__box/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,bbox_mean,banana,47,32,0.6808510638297872
+attribution/coco_2000/qwen25vl7b__box/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,bbox_mean,baseball bat,21,16,0.7619047619047619
+attribution/coco_2000/qwen25vl7b__box/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,bbox_mean,baseball glove,13,12,0.9230769230769231
+attribution/coco_2000/qwen25vl7b__box/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,bbox_mean,bear,1,False,0.0
+attribution/coco_2000/qwen25vl7b__box/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,bbox_mean,bed,72,10,0.1388888888888889
+attribution/coco_2000/qwen25vl7b__box/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,bbox_mean,bench,90,59,0.6555555555555556
+attribution/coco_2000/qwen25vl7b__box/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,bbox_mean,bicycle,60,43,0.7166666666666667
+attribution/coco_2000/qwen25vl7b__box/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,bbox_mean,bird,53,49,0.9245283018867925
+attribution/coco_2000/qwen25vl7b__box/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,bbox_mean,boat,49,41,0.8367346938775511
+attribution/coco_2000/qwen25vl7b__box/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,bbox_mean,book,221,191,0.8642533936651584
+attribution/coco_2000/qwen25vl7b__box/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,bbox_mean,bottle,254,201,0.7913385826771654
+attribution/coco_2000/qwen25vl7b__box/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,bbox_mean,bowl,199,85,0.4271356783919598
+attribution/coco_2000/qwen25vl7b__box/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,bbox_mean,broccoli,77,22,0.2857142857142857
+attribution/coco_2000/qwen25vl7b__box/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,bbox_mean,bus,44,18,0.4090909090909091
+attribution/coco_2000/qwen25vl7b__box/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,bbox_mean,cake,54,15,0.2777777777777778
+attribution/coco_2000/qwen25vl7b__box/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,bbox_mean,car,481,415,0.8627858627858628
+attribution/coco_2000/qwen25vl7b__box/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,bbox_mean,carrot,126,73,0.5793650793650794
+attribution/coco_2000/qwen25vl7b__box/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,bbox_mean,cat,72,15,0.20833333333333334
+attribution/coco_2000/qwen25vl7b__box/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,bbox_mean,cell phone,99,74,0.7474747474747475
+attribution/coco_2000/qwen25vl7b__box/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,bbox_mean,chair,304,209,0.6875
+attribution/coco_2000/qwen25vl7b__box/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,bbox_mean,clock,40,36,0.9
+attribution/coco_2000/qwen25vl7b__box/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,bbox_mean,couch,100,48,0.48
+attribution/coco_2000/qwen25vl7b__box/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,bbox_mean,cow,26,13,0.5
+attribution/coco_2000/qwen25vl7b__box/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,bbox_mean,cup,227,131,0.5770925110132159
+attribution/coco_2000/qwen25vl7b__box/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,bbox_mean,dining table,172,35,0.20348837209302326
+attribution/coco_2000/qwen25vl7b__box/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,bbox_mean,dog,82,28,0.34146341463414637
+attribution/coco_2000/qwen25vl7b__box/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,bbox_mean,donut,53,30,0.5660377358490566
+attribution/coco_2000/qwen25vl7b__box/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,bbox_mean,elephant,11,3,0.2727272727272727
+attribution/coco_2000/qwen25vl7b__box/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,bbox_mean,fire hydrant,20,18,0.9
+attribution/coco_2000/qwen25vl7b__box/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,bbox_mean,fork,58,20,0.3448275862068966
+attribution/coco_2000/qwen25vl7b__box/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,bbox_mean,frisbee,22,19,0.8636363636363636
+attribution/coco_2000/qwen25vl7b__box/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,bbox_mean,giraffe,18,12,0.6666666666666666
+attribution/coco_2000/qwen25vl7b__box/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,bbox_mean,hair drier,5,5,1.0
+attribution/coco_2000/qwen25vl7b__box/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,bbox_mean,handbag,87,70,0.8045977011494253
+attribution/coco_2000/qwen25vl7b__box/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,bbox_mean,horse,44,28,0.6363636363636364
+attribution/coco_2000/qwen25vl7b__box/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,bbox_mean,hot dog,36,14,0.3888888888888889
+attribution/coco_2000/qwen25vl7b__box/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,bbox_mean,keyboard,71,40,0.5633802816901409
+attribution/coco_2000/qwen25vl7b__box/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,bbox_mean,kite,25,19,0.76
+attribution/coco_2000/qwen25vl7b__box/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,bbox_mean,knife,73,45,0.6164383561643836
+attribution/coco_2000/qwen25vl7b__box/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,bbox_mean,laptop,94,38,0.40425531914893614
+attribution/coco_2000/qwen25vl7b__box/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,bbox_mean,microwave,16,11,0.6875
+attribution/coco_2000/qwen25vl7b__box/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,bbox_mean,motorcycle,62,36,0.5806451612903226
+attribution/coco_2000/qwen25vl7b__box/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,bbox_mean,mouse,50,49,0.98
+attribution/coco_2000/qwen25vl7b__box/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,bbox_mean,orange,37,14,0.3783783783783784
+attribution/coco_2000/qwen25vl7b__box/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,bbox_mean,oven,52,27,0.5192307692307693
+attribution/coco_2000/qwen25vl7b__box/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,bbox_mean,parking meter,18,16,0.8888888888888888
+attribution/coco_2000/qwen25vl7b__box/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,bbox_mean,person,2258,1259,0.5575730735163862
+attribution/coco_2000/qwen25vl7b__box/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,bbox_mean,pizza,83,31,0.37349397590361444
+attribution/coco_2000/qwen25vl7b__box/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,bbox_mean,potted plant,102,77,0.7549019607843137
+attribution/coco_2000/qwen25vl7b__box/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,bbox_mean,refrigerator,39,13,0.3333333333333333
+attribution/coco_2000/qwen25vl7b__box/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,bbox_mean,remote,127,97,0.7637795275590551
+attribution/coco_2000/qwen25vl7b__box/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,bbox_mean,sandwich,69,18,0.2608695652173913
+attribution/coco_2000/qwen25vl7b__box/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,bbox_mean,scissors,4,4,1.0
+attribution/coco_2000/qwen25vl7b__box/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,bbox_mean,sheep,25,11,0.44
+attribution/coco_2000/qwen25vl7b__box/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,bbox_mean,sink,75,69,0.92
+attribution/coco_2000/qwen25vl7b__box/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,bbox_mean,skateboard,37,32,0.8648648648648649
+attribution/coco_2000/qwen25vl7b__box/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,bbox_mean,skis,38,30,0.7894736842105263
+attribution/coco_2000/qwen25vl7b__box/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,bbox_mean,snowboard,14,12,0.8571428571428571
+attribution/coco_2000/qwen25vl7b__box/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,bbox_mean,spoon,76,37,0.4868421052631579
+attribution/coco_2000/qwen25vl7b__box/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,bbox_mean,sports ball,77,75,0.974025974025974
+attribution/coco_2000/qwen25vl7b__box/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,bbox_mean,stop sign,18,16,0.8888888888888888
+attribution/coco_2000/qwen25vl7b__box/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,bbox_mean,suitcase,42,22,0.5238095238095238
+attribution/coco_2000/qwen25vl7b__box/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,bbox_mean,surfboard,54,40,0.7407407407407407
+attribution/coco_2000/qwen25vl7b__box/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,bbox_mean,teddy bear,55,24,0.43636363636363634
+attribution/coco_2000/qwen25vl7b__box/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,bbox_mean,tennis racket,51,45,0.8823529411764706
+attribution/coco_2000/qwen25vl7b__box/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,bbox_mean,tie,32,19,0.59375
+attribution/coco_2000/qwen25vl7b__box/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,bbox_mean,toaster,2,1,0.5
+attribution/coco_2000/qwen25vl7b__box/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,bbox_mean,toilet,47,29,0.6170212765957447
+attribution/coco_2000/qwen25vl7b__box/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,bbox_mean,toothbrush,31,26,0.8387096774193549
+attribution/coco_2000/qwen25vl7b__box/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,bbox_mean,traffic light,127,124,0.9763779527559056
+attribution/coco_2000/qwen25vl7b__box/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,bbox_mean,train,19,5,0.2631578947368421
+attribution/coco_2000/qwen25vl7b__box/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,bbox_mean,truck,103,64,0.6213592233009708
+attribution/coco_2000/qwen25vl7b__box/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,bbox_mean,tv,102,42,0.4117647058823529
+attribution/coco_2000/qwen25vl7b__box/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,bbox_mean,umbrella,56,22,0.39285714285714285
+attribution/coco_2000/qwen25vl7b__box/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,bbox_mean,vase,62,53,0.8548387096774194
+attribution/coco_2000/qwen25vl7b__box/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,bbox_mean,wine glass,51,20,0.39215686274509803
+attribution/coco_2000/qwen25vl7b__box/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,bbox_mean,zebra,8,7,0.875

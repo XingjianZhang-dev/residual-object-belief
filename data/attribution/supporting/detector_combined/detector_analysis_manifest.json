@@ -1,0 +1,17 @@
+{
+  "pair_files": [
+    "attribution/supporting/detector_box_500/detector_audit_pairs.csv",
+    "attribution/supporting/detector_lama_500/detector_audit_pairs.csv",
+    "attribution/supporting/detector_telea_500/detector_audit_pairs.csv"
+  ],
+  "rows": 500,
+  "erasures": [
+    "bbox_mean",
+    "lama",
+    "telea"
+  ],
+  "rate_interval": "Wilson 95%",
+  "continuous_interval": "row bootstrap 95%",
+  "bootstrap_repeats": 5000,
+  "edit_method_comparison": "paired by row_id; exact McNemar for leakage"
+}

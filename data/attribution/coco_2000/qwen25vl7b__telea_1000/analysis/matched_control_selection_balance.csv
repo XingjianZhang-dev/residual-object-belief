@@ -1,0 +1,6 @@
+score_source,model_id,erasure,metric,valid_controls,invalid_controls,valid_mean,invalid_mean,standardized_mean_difference_valid_minus_invalid
+attribution/coco_2000/qwen25vl7b__telea_1000/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,telea,mask_area_frac,2742,1255,0.014862500580168341,0.1901828866523571,-1.2537408073712797
+attribution/coco_2000/qwen25vl7b__telea_1000/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,telea,target_center_distance_norm,2742,1255,0.28794428041499825,0.28659039967618105,0.009170118685618343
+attribution/coco_2000/qwen25vl7b__telea_1000/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,telea,target_bbox_gap_norm,2742,1255,0.1403275059437818,0.059681893302356875,0.6133055209250644
+attribution/coco_2000/qwen25vl7b__telea_1000/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,telea,target_area_frac,2742,1255,0.06348369951901678,0.07744364280437943,-0.15902607126933513
+attribution/coco_2000/qwen25vl7b__telea_1000/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,telea,object_count,2742,1255,7.535375638220277,6.524302788844621,0.3321065841357466

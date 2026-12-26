@@ -1,0 +1,13 @@
+score_source,model_id,erasure,prompt_left,prompt_right,rows,spearman_target_erased_p_yes,same_binary_answer
+measurement/coco_verified_286/llava_ov7b__bbox_mean/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,bbox_mean,evidence_strict,neutral,286,0.9665547331712209,0.9545454545454546
+measurement/coco_verified_286/llava_ov7b__bbox_mean/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,bbox_mean,evidence_strict,visible_strict,286,0.9611415143434693,0.9615384615384616
+measurement/coco_verified_286/llava_ov7b__bbox_mean/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,bbox_mean,neutral,visible_strict,286,0.9507656467149652,0.9440559440559441
+measurement/coco_verified_286/llava_ov7b__lama_modelscope/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,lama_modelscope,evidence_strict,neutral,286,0.9750470005573705,0.9440559440559441
+measurement/coco_verified_286/llava_ov7b__lama_modelscope/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,lama_modelscope,evidence_strict,visible_strict,286,0.9797174297970087,0.9615384615384616
+measurement/coco_verified_286/llava_ov7b__lama_modelscope/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,lama_modelscope,neutral,visible_strict,286,0.9670177020691457,0.9475524475524476
+measurement/coco_verified_286/llava_ov7b__photoreal_objectclear/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,photoreal_objectclear,evidence_strict,neutral,286,0.9705058324950642,0.972027972027972
+measurement/coco_verified_286/llava_ov7b__photoreal_objectclear/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,photoreal_objectclear,evidence_strict,visible_strict,286,0.9748638618422999,0.9685314685314685
+measurement/coco_verified_286/llava_ov7b__photoreal_objectclear/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,photoreal_objectclear,neutral,visible_strict,286,0.9592089448956865,0.9545454545454546
+measurement/coco_verified_286/llava_ov7b__telea/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,telea,evidence_strict,neutral,286,0.9707172122764621,0.9230769230769231
+measurement/coco_verified_286/llava_ov7b__telea/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,telea,evidence_strict,visible_strict,286,0.978239982928492,0.9300699300699301
+measurement/coco_verified_286/llava_ov7b__telea/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,telea,neutral,visible_strict,286,0.9557291175742331,0.9090909090909091

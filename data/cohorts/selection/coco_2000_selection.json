@@ -1,0 +1,20 @@
+{
+  "selection_seed": 20260810,
+  "selection_uses_model_outputs": false,
+  "candidate_rows": 4976,
+  "population_rows": 2000,
+  "stratified_rows": 2000,
+  "stratified_image_disjoint_rows": 424,
+  "stratified_image_disjoint_categories": 80,
+  "stratified_disjoint_has_zero_population_image_overlap": true,
+  "unique_images": 2424,
+  "source_annotation_file": "./cache/modelscope/datasets/modelscope/COCO2017_Instance_Segmentation/master/data_files/extracted/2c1c70525a4727123e61a4550de7f372e80d1bfa7383b0db7dd5793b9f9b5819/COCO2017val/annotations/instances_val2017.json",
+  "source_image_dir": "./cache/modelscope/datasets/modelscope/COCO2017_Instance_Segmentation/master/data_files/extracted/2c1c70525a4727123e61a4550de7f372e80d1bfa7383b0db7dd5793b9f9b5819/COCO2017val/val2017",
+  "filters": {
+    "unique_target_category_within_image": true,
+    "min_area_frac": 0.002,
+    "max_area_frac": 0.4,
+    "max_objects": 12,
+    "at_least_one_residual_object": true
+  }
+}

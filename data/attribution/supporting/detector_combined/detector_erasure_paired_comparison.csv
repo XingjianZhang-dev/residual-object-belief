@@ -1,0 +1,4 @@
+left_erasure,right_erasure,paired_rows,right_minus_left_erased_detection_rate,mcnemar_exact_p,mcnemar_table,right_minus_left_mean_score_drop,score_drop_difference_ci_lower,score_drop_difference_ci_upper
+bbox_mean,lama,500,-0.009999999999999998,0.266845703125,"[[481, 4], [9, 6]]",0.006864616990089416,-0.00261007664501667,0.016963519367575633
+bbox_mean,telea,500,-0.0019999999999999983,1.0,"[[477, 8], [9, 6]]",0.0015788868665695193,-0.009272435656189917,0.012901969167590135
+lama,telea,500,0.008,0.3876953125,"[[482, 8], [4, 6]]",-0.005285730123519897,-0.014317709660530089,0.003706617984175678

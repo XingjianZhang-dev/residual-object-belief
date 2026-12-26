@@ -1,0 +1,4 @@
+score_source,model_id,erasure,prompt_id,attempted_controls,unique_rows,valid_zero_overlap_controls,zero_overlap_control_rate,mean_forbidden_overlap_frac
+attribution/visual_genome_500/qwen25vl7b__box/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,bbox_mean,evidence_strict,859,500,747,0.869615832363213,0.04313885632986819
+attribution/visual_genome_500/qwen25vl7b__box/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,bbox_mean,neutral,859,500,747,0.869615832363213,0.04313885632986819
+attribution/visual_genome_500/qwen25vl7b__box/scores.jsonl,Qwen/Qwen2.5-VL-7B-Instruct,bbox_mean,visible_strict,859,500,747,0.869615832363213,0.04313885632986819

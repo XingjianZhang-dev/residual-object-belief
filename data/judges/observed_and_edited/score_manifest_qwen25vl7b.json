@@ -1,0 +1,31 @@
+{
+  "model": "qwen25vl7b",
+  "operators": [
+    "lama_modelscope",
+    "photoreal_objectclear"
+  ],
+  "settings": {
+    "max_pixels": 262144,
+    "gpu_memory_fraction": 0.35,
+    "batch_size": 4,
+    "generation_audit_fraction": 0.02,
+    "max_residuals": 0
+  },
+  "pair_deterministic": true,
+  "generation_audit_records": 63,
+  "generation_audit_parsed": 63,
+  "generation_score_agreement": 0.9365079365079365,
+  "expected": {
+    "presence": 572,
+    "single": 1144,
+    "pair": 2288
+  },
+  "have": {
+    "presence": 572,
+    "single": 1144,
+    "pair": 2288
+  },
+  "complete": true,
+  "mock": false,
+  "seconds": 956.6
+}

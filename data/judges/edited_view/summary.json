@@ -1,0 +1,134 @@
+{
+  "internvl35_8b": {
+    "judge_absent": {
+      "verified_removal_views": 942,
+      "judged_failure_rate": 0.06794055201698514,
+      "failure_rate_with_residual_belief": 0.3724137931034483,
+      "failure_rate_without_residual_belief": 0.012547051442910916,
+      "risk_difference_ci95": [
+        0.277672900273716,
+        0.44394595467136544
+      ],
+      "fisher_p": 3.681319387062125e-38,
+      "table_belief_x_failure": [
+        [
+          54,
+          91
+        ],
+        [
+          10,
+          787
+        ]
+      ]
+    },
+    "judge_removed": {
+      "verified_removal_views": 942,
+      "judged_failure_rate": 0.1337579617834395,
+      "failure_rate_with_residual_belief": 0.5724137931034483,
+      "failure_rate_without_residual_belief": 0.053952321204516936,
+      "risk_difference_ci95": [
+        0.43264043057229495,
+        0.596932591287669
+      ],
+      "fisher_p": 5.742567265751566e-47,
+      "table_belief_x_failure": [
+        [
+          83,
+          62
+        ],
+        [
+          43,
+          754
+        ]
+      ]
+    }
+  },
+  "llava_ov7b": {
+    "judge_absent": {
+      "verified_removal_views": 942,
+      "judged_failure_rate": 0.0,
+      "failure_rate_with_residual_belief": 0.0,
+      "failure_rate_without_residual_belief": 0.0,
+      "risk_difference_ci95": [
+        0.0,
+        0.0
+      ],
+      "fisher_p": 1.0,
+      "table_belief_x_failure": [
+        [
+          0,
+          129
+        ],
+        [
+          0,
+          813
+        ]
+      ]
+    },
+    "judge_removed": {
+      "verified_removal_views": 942,
+      "judged_failure_rate": 0.03078556263269639,
+      "failure_rate_with_residual_belief": 0.14728682170542637,
+      "failure_rate_without_residual_belief": 0.012300123001230012,
+      "risk_difference_ci95": [
+        0.06657959436035842,
+        0.19494918422994273
+      ],
+      "fisher_p": 7.019983876792584e-11,
+      "table_belief_x_failure": [
+        [
+          19,
+          110
+        ],
+        [
+          10,
+          803
+        ]
+      ]
+    }
+  },
+  "qwen25vl7b": {
+    "judge_absent": {
+      "verified_removal_views": 942,
+      "judged_failure_rate": 0.3471337579617834,
+      "failure_rate_with_residual_belief": 0.9523809523809523,
+      "failure_rate_without_residual_belief": 0.2878787878787879,
+      "risk_difference_ci95": [
+        0.6108042400014877,
+        0.7214649816019597
+      ],
+      "fisher_p": 7.24930618915016e-35,
+      "table_belief_x_failure": [
+        [
+          80,
+          4
+        ],
+        [
+          247,
+          611
+        ]
+      ]
+    },
+    "judge_removed": {
+      "verified_removal_views": 942,
+      "judged_failure_rate": 0.6178343949044586,
+      "failure_rate_with_residual_belief": 0.8571428571428571,
+      "failure_rate_without_residual_belief": 0.5944055944055944,
+      "risk_difference_ci95": [
+        0.1863688513984092,
+        0.3378647087221904
+      ],
+      "fisher_p": 8.468517116513867e-07,
+      "table_belief_x_failure": [
+        [
+          72,
+          12
+        ],
+        [
+          510,
+          348
+        ]
+      ]
+    }
+  }
+}

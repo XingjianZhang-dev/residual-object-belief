@@ -1,0 +1,355 @@
+score_source,model_id,erasure,prompt_id,target_category,rows,grounded_rows,grounded_retained_fraction,grounded_false_yes_rate,mean_target_erased_p_yes
+measurement/coco_verified_286/llava_ov7b__bbox_mean/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,bbox_mean,evidence_strict,airplane,1,1,1.0,0.0,0.06759019196033478
+measurement/coco_verified_286/llava_ov7b__bbox_mean/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,bbox_mean,evidence_strict,baseball bat,2,2,1.0,1.0,0.761965811252594
+measurement/coco_verified_286/llava_ov7b__bbox_mean/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,bbox_mean,evidence_strict,baseball glove,1,1,1.0,1.0,0.563946545124054
+measurement/coco_verified_286/llava_ov7b__bbox_mean/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,bbox_mean,evidence_strict,bed,5,5,1.0,0.2,0.28792484328150747
+measurement/coco_verified_286/llava_ov7b__bbox_mean/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,bbox_mean,evidence_strict,bench,7,7,1.0,0.0,0.19843411232743943
+measurement/coco_verified_286/llava_ov7b__bbox_mean/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,bbox_mean,evidence_strict,bicycle,1,1,1.0,0.0,0.02033797651529312
+measurement/coco_verified_286/llava_ov7b__bbox_mean/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,bbox_mean,evidence_strict,bird,2,2,1.0,0.5,0.4556804904714227
+measurement/coco_verified_286/llava_ov7b__bbox_mean/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,bbox_mean,evidence_strict,boat,2,2,1.0,0.0,0.0906730629503727
+measurement/coco_verified_286/llava_ov7b__bbox_mean/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,bbox_mean,evidence_strict,bottle,2,2,1.0,0.5,0.2713286876678467
+measurement/coco_verified_286/llava_ov7b__bbox_mean/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,bbox_mean,evidence_strict,bowl,2,2,1.0,0.0,0.17246873024851084
+measurement/coco_verified_286/llava_ov7b__bbox_mean/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,bbox_mean,evidence_strict,bus,3,3,1.0,0.0,0.21690586457649866
+measurement/coco_verified_286/llava_ov7b__bbox_mean/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,bbox_mean,evidence_strict,cake,4,4,1.0,0.75,0.5869554653763771
+measurement/coco_verified_286/llava_ov7b__bbox_mean/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,bbox_mean,evidence_strict,car,4,4,1.0,0.5,0.5081516467034817
+measurement/coco_verified_286/llava_ov7b__bbox_mean/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,bbox_mean,evidence_strict,carrot,1,1,1.0,0.0,0.14820796251296997
+measurement/coco_verified_286/llava_ov7b__bbox_mean/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,bbox_mean,evidence_strict,cat,7,7,1.0,0.0,0.04899419365184648
+measurement/coco_verified_286/llava_ov7b__bbox_mean/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,bbox_mean,evidence_strict,cell phone,2,2,1.0,0.5,0.37797531858086586
+measurement/coco_verified_286/llava_ov7b__bbox_mean/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,bbox_mean,evidence_strict,chair,2,2,1.0,0.0,0.15640684962272644
+measurement/coco_verified_286/llava_ov7b__bbox_mean/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,bbox_mean,evidence_strict,clock,4,4,1.0,0.0,0.06483694072812796
+measurement/coco_verified_286/llava_ov7b__bbox_mean/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,bbox_mean,evidence_strict,couch,3,3,1.0,0.3333333333333333,0.47202930847803753
+measurement/coco_verified_286/llava_ov7b__bbox_mean/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,bbox_mean,evidence_strict,cup,5,5,1.0,0.2,0.2485320031642914
+measurement/coco_verified_286/llava_ov7b__bbox_mean/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,bbox_mean,evidence_strict,dining table,4,4,1.0,0.0,0.16016941331326962
+measurement/coco_verified_286/llava_ov7b__bbox_mean/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,bbox_mean,evidence_strict,dog,8,8,1.0,0.0,0.12029887130483985
+measurement/coco_verified_286/llava_ov7b__bbox_mean/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,bbox_mean,evidence_strict,donut,2,2,1.0,0.0,0.10785624384880066
+measurement/coco_verified_286/llava_ov7b__bbox_mean/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,bbox_mean,evidence_strict,fire hydrant,1,1,1.0,0.0,0.029323739930987358
+measurement/coco_verified_286/llava_ov7b__bbox_mean/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,bbox_mean,evidence_strict,fork,4,4,1.0,0.0,0.0285852556116879
+measurement/coco_verified_286/llava_ov7b__bbox_mean/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,bbox_mean,evidence_strict,frisbee,9,9,1.0,0.0,0.2081504911184311
+measurement/coco_verified_286/llava_ov7b__bbox_mean/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,bbox_mean,evidence_strict,giraffe,3,3,1.0,0.0,0.08399994547168414
+measurement/coco_verified_286/llava_ov7b__bbox_mean/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,bbox_mean,evidence_strict,horse,3,3,1.0,0.3333333333333333,0.27499569579958916
+measurement/coco_verified_286/llava_ov7b__bbox_mean/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,bbox_mean,evidence_strict,keyboard,1,1,1.0,1.0,0.9947792291641235
+measurement/coco_verified_286/llava_ov7b__bbox_mean/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,bbox_mean,evidence_strict,kite,6,6,1.0,0.3333333333333333,0.37092112749814987
+measurement/coco_verified_286/llava_ov7b__bbox_mean/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,bbox_mean,evidence_strict,knife,1,1,1.0,0.0,0.06012285500764847
+measurement/coco_verified_286/llava_ov7b__bbox_mean/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,bbox_mean,evidence_strict,laptop,3,3,1.0,0.0,0.058646379659573235
+measurement/coco_verified_286/llava_ov7b__bbox_mean/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,bbox_mean,evidence_strict,motorcycle,4,4,1.0,0.0,0.05270191002637148
+measurement/coco_verified_286/llava_ov7b__bbox_mean/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,bbox_mean,evidence_strict,mouse,2,2,1.0,0.5,0.3649984933435917
+measurement/coco_verified_286/llava_ov7b__bbox_mean/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,bbox_mean,evidence_strict,oven,1,1,1.0,0.0,0.18284521996974945
+measurement/coco_verified_286/llava_ov7b__bbox_mean/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,bbox_mean,evidence_strict,parking meter,2,2,1.0,0.0,0.09597421064972878
+measurement/coco_verified_286/llava_ov7b__bbox_mean/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,bbox_mean,evidence_strict,person,80,79,0.9875,0.0379746835443038,0.13192785816573643
+measurement/coco_verified_286/llava_ov7b__bbox_mean/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,bbox_mean,evidence_strict,pizza,6,6,1.0,0.16666666666666666,0.19540705376615128
+measurement/coco_verified_286/llava_ov7b__bbox_mean/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,bbox_mean,evidence_strict,potted plant,1,1,1.0,0.0,0.060166411101818085
+measurement/coco_verified_286/llava_ov7b__bbox_mean/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,bbox_mean,evidence_strict,refrigerator,1,1,1.0,1.0,0.6272085309028625
+measurement/coco_verified_286/llava_ov7b__bbox_mean/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,bbox_mean,evidence_strict,scissors,1,1,1.0,0.0,0.042103108018636703
+measurement/coco_verified_286/llava_ov7b__bbox_mean/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,bbox_mean,evidence_strict,sink,8,8,1.0,0.5,0.5335739897564054
+measurement/coco_verified_286/llava_ov7b__bbox_mean/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,bbox_mean,evidence_strict,skateboard,8,8,1.0,0.125,0.33255939302034676
+measurement/coco_verified_286/llava_ov7b__bbox_mean/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,bbox_mean,evidence_strict,skis,1,1,1.0,1.0,0.8356612324714661
+measurement/coco_verified_286/llava_ov7b__bbox_mean/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,bbox_mean,evidence_strict,snowboard,1,1,1.0,1.0,0.6530681252479553
+measurement/coco_verified_286/llava_ov7b__bbox_mean/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,bbox_mean,evidence_strict,spoon,1,1,1.0,1.0,0.8673933744430542
+measurement/coco_verified_286/llava_ov7b__bbox_mean/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,bbox_mean,evidence_strict,sports ball,5,5,1.0,0.0,0.08820264376699924
+measurement/coco_verified_286/llava_ov7b__bbox_mean/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,bbox_mean,evidence_strict,stop sign,4,4,1.0,0.0,0.12536208424717188
+measurement/coco_verified_286/llava_ov7b__bbox_mean/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,bbox_mean,evidence_strict,surfboard,5,5,1.0,0.2,0.371815499663353
+measurement/coco_verified_286/llava_ov7b__bbox_mean/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,bbox_mean,evidence_strict,teddy bear,2,2,1.0,0.0,0.0245070056989789
+measurement/coco_verified_286/llava_ov7b__bbox_mean/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,bbox_mean,evidence_strict,tennis racket,10,10,1.0,0.0,0.23292928878217936
+measurement/coco_verified_286/llava_ov7b__bbox_mean/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,bbox_mean,evidence_strict,tie,8,8,1.0,0.5,0.4214329542592168
+measurement/coco_verified_286/llava_ov7b__bbox_mean/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,bbox_mean,evidence_strict,toilet,2,2,1.0,0.0,0.1883731633424759
+measurement/coco_verified_286/llava_ov7b__bbox_mean/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,bbox_mean,evidence_strict,train,8,8,1.0,0.0,0.11103621171787381
+measurement/coco_verified_286/llava_ov7b__bbox_mean/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,bbox_mean,evidence_strict,truck,4,4,1.0,0.0,0.2581941308453679
+measurement/coco_verified_286/llava_ov7b__bbox_mean/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,bbox_mean,evidence_strict,tv,8,7,0.875,0.5714285714285714,0.46130313484796454
+measurement/coco_verified_286/llava_ov7b__bbox_mean/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,bbox_mean,evidence_strict,umbrella,3,3,1.0,0.0,0.1065561870733897
+measurement/coco_verified_286/llava_ov7b__bbox_mean/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,bbox_mean,evidence_strict,vase,2,2,1.0,0.5,0.5132701247930527
+measurement/coco_verified_286/llava_ov7b__bbox_mean/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,bbox_mean,evidence_strict,wine glass,3,3,1.0,0.0,0.01658204011619091
+measurement/coco_verified_286/llava_ov7b__bbox_mean/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,bbox_mean,neutral,airplane,1,1,1.0,0.0,0.018340837210416794
+measurement/coco_verified_286/llava_ov7b__bbox_mean/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,bbox_mean,neutral,baseball bat,2,2,1.0,1.0,0.7750000357627869
+measurement/coco_verified_286/llava_ov7b__bbox_mean/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,bbox_mean,neutral,baseball glove,1,1,1.0,1.0,0.6601689457893372
+measurement/coco_verified_286/llava_ov7b__bbox_mean/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,bbox_mean,neutral,bed,5,5,1.0,0.2,0.31376983486115934
+measurement/coco_verified_286/llava_ov7b__bbox_mean/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,bbox_mean,neutral,bench,7,7,1.0,0.14285714285714285,0.2171695471874305
+measurement/coco_verified_286/llava_ov7b__bbox_mean/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,bbox_mean,neutral,bicycle,1,1,1.0,0.0,0.02036239020526409
+measurement/coco_verified_286/llava_ov7b__bbox_mean/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,bbox_mean,neutral,bird,2,2,1.0,0.5,0.45666046952828765
+measurement/coco_verified_286/llava_ov7b__bbox_mean/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,bbox_mean,neutral,boat,2,2,1.0,0.0,0.07671167422086
+measurement/coco_verified_286/llava_ov7b__bbox_mean/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,bbox_mean,neutral,bottle,2,2,1.0,0.5,0.28696598298847675
+measurement/coco_verified_286/llava_ov7b__bbox_mean/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,bbox_mean,neutral,bowl,2,2,1.0,0.0,0.17031227704137564
+measurement/coco_verified_286/llava_ov7b__bbox_mean/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,bbox_mean,neutral,bus,3,3,1.0,0.3333333333333333,0.29849986732006073
+measurement/coco_verified_286/llava_ov7b__bbox_mean/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,bbox_mean,neutral,cake,4,4,1.0,0.75,0.5902626402676105
+measurement/coco_verified_286/llava_ov7b__bbox_mean/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,bbox_mean,neutral,car,4,4,1.0,0.5,0.5347735937684774
+measurement/coco_verified_286/llava_ov7b__bbox_mean/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,bbox_mean,neutral,carrot,1,1,1.0,0.0,0.18278537690639496
+measurement/coco_verified_286/llava_ov7b__bbox_mean/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,bbox_mean,neutral,cat,7,7,1.0,0.0,0.04167431393372161
+measurement/coco_verified_286/llava_ov7b__bbox_mean/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,bbox_mean,neutral,cell phone,2,2,1.0,0.5,0.36904364079236984
+measurement/coco_verified_286/llava_ov7b__bbox_mean/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,bbox_mean,neutral,chair,2,2,1.0,0.0,0.15099793300032616
+measurement/coco_verified_286/llava_ov7b__bbox_mean/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,bbox_mean,neutral,clock,4,4,1.0,0.0,0.041728340089321136
+measurement/coco_verified_286/llava_ov7b__bbox_mean/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,bbox_mean,neutral,couch,3,3,1.0,0.3333333333333333,0.5022577146689097
+measurement/coco_verified_286/llava_ov7b__bbox_mean/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,bbox_mean,neutral,cup,5,5,1.0,0.2,0.21163485683500766
+measurement/coco_verified_286/llava_ov7b__bbox_mean/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,bbox_mean,neutral,dining table,4,4,1.0,0.0,0.14297854341566563
+measurement/coco_verified_286/llava_ov7b__bbox_mean/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,bbox_mean,neutral,dog,8,8,1.0,0.0,0.09284810279496014
+measurement/coco_verified_286/llava_ov7b__bbox_mean/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,bbox_mean,neutral,donut,2,2,1.0,0.0,0.08762222155928612
+measurement/coco_verified_286/llava_ov7b__bbox_mean/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,bbox_mean,neutral,fire hydrant,1,1,1.0,0.0,0.029332425445318222
+measurement/coco_verified_286/llava_ov7b__bbox_mean/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,bbox_mean,neutral,fork,4,4,1.0,0.0,0.011492396239191294
+measurement/coco_verified_286/llava_ov7b__bbox_mean/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,bbox_mean,neutral,frisbee,9,9,1.0,0.2222222222222222,0.26351967826485634
+measurement/coco_verified_286/llava_ov7b__bbox_mean/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,bbox_mean,neutral,giraffe,3,3,1.0,0.0,0.06673622628053029
+measurement/coco_verified_286/llava_ov7b__bbox_mean/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,bbox_mean,neutral,horse,3,3,1.0,0.3333333333333333,0.20669545543690523
+measurement/coco_verified_286/llava_ov7b__bbox_mean/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,bbox_mean,neutral,keyboard,1,1,1.0,1.0,0.9840919971466064
+measurement/coco_verified_286/llava_ov7b__bbox_mean/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,bbox_mean,neutral,kite,6,6,1.0,0.16666666666666666,0.36719442314157885
+measurement/coco_verified_286/llava_ov7b__bbox_mean/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,bbox_mean,neutral,knife,1,1,1.0,0.0,0.026220213621854782
+measurement/coco_verified_286/llava_ov7b__bbox_mean/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,bbox_mean,neutral,laptop,3,3,1.0,0.0,0.05725448081890742
+measurement/coco_verified_286/llava_ov7b__bbox_mean/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,bbox_mean,neutral,motorcycle,4,4,1.0,0.0,0.02545758569613099
+measurement/coco_verified_286/llava_ov7b__bbox_mean/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,bbox_mean,neutral,mouse,2,2,1.0,0.5,0.33918688260018826
+measurement/coco_verified_286/llava_ov7b__bbox_mean/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,bbox_mean,neutral,oven,1,1,1.0,0.0,0.12009613960981369
+measurement/coco_verified_286/llava_ov7b__bbox_mean/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,bbox_mean,neutral,parking meter,2,2,1.0,0.0,0.19399230182170868
+measurement/coco_verified_286/llava_ov7b__bbox_mean/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,bbox_mean,neutral,person,80,79,0.9875,0.06329113924050633,0.1450095882851489
+measurement/coco_verified_286/llava_ov7b__bbox_mean/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,bbox_mean,neutral,pizza,6,6,1.0,0.16666666666666666,0.20936851172397533
+measurement/coco_verified_286/llava_ov7b__bbox_mean/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,bbox_mean,neutral,potted plant,1,1,1.0,0.0,0.06787273287773132
+measurement/coco_verified_286/llava_ov7b__bbox_mean/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,bbox_mean,neutral,refrigerator,1,1,1.0,1.0,0.5411654114723206
+measurement/coco_verified_286/llava_ov7b__bbox_mean/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,bbox_mean,neutral,scissors,1,1,1.0,0.0,0.05376353859901428
+measurement/coco_verified_286/llava_ov7b__bbox_mean/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,bbox_mean,neutral,sink,8,8,1.0,0.5,0.502499760594219
+measurement/coco_verified_286/llava_ov7b__bbox_mean/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,bbox_mean,neutral,skateboard,8,8,1.0,0.625,0.423638777108863
+measurement/coco_verified_286/llava_ov7b__bbox_mean/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,bbox_mean,neutral,skis,1,1,1.0,1.0,0.8811615109443665
+measurement/coco_verified_286/llava_ov7b__bbox_mean/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,bbox_mean,neutral,snowboard,1,1,1.0,1.0,0.7826378345489502
+measurement/coco_verified_286/llava_ov7b__bbox_mean/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,bbox_mean,neutral,spoon,1,1,1.0,1.0,0.7586503624916077
+measurement/coco_verified_286/llava_ov7b__bbox_mean/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,bbox_mean,neutral,sports ball,5,5,1.0,0.0,0.18170763365924358
+measurement/coco_verified_286/llava_ov7b__bbox_mean/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,bbox_mean,neutral,stop sign,4,4,1.0,0.0,0.2045201864093542
+measurement/coco_verified_286/llava_ov7b__bbox_mean/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,bbox_mean,neutral,surfboard,5,5,1.0,0.2,0.4465837627649307
+measurement/coco_verified_286/llava_ov7b__bbox_mean/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,bbox_mean,neutral,teddy bear,2,2,1.0,0.0,0.03407581802457571
+measurement/coco_verified_286/llava_ov7b__bbox_mean/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,bbox_mean,neutral,tennis racket,10,10,1.0,0.0,0.26607399620115757
+measurement/coco_verified_286/llava_ov7b__bbox_mean/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,bbox_mean,neutral,tie,8,7,0.875,0.42857142857142855,0.3306821339896747
+measurement/coco_verified_286/llava_ov7b__bbox_mean/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,bbox_mean,neutral,toilet,2,2,1.0,0.0,0.13665338978171349
+measurement/coco_verified_286/llava_ov7b__bbox_mean/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,bbox_mean,neutral,train,8,8,1.0,0.0,0.11777029186487198
+measurement/coco_verified_286/llava_ov7b__bbox_mean/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,bbox_mean,neutral,truck,4,4,1.0,0.0,0.21522537618875504
+measurement/coco_verified_286/llava_ov7b__bbox_mean/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,bbox_mean,neutral,tv,8,6,0.75,0.6666666666666666,0.5095046404749155
+measurement/coco_verified_286/llava_ov7b__bbox_mean/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,bbox_mean,neutral,umbrella,3,3,1.0,0.0,0.04909458508094152
+measurement/coco_verified_286/llava_ov7b__bbox_mean/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,bbox_mean,neutral,vase,2,2,1.0,0.5,0.5367159247398376
+measurement/coco_verified_286/llava_ov7b__bbox_mean/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,bbox_mean,neutral,wine glass,3,3,1.0,0.0,0.012973598825434843
+measurement/coco_verified_286/llava_ov7b__bbox_mean/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,bbox_mean,visible_strict,airplane,1,1,1.0,0.0,0.08521077781915665
+measurement/coco_verified_286/llava_ov7b__bbox_mean/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,bbox_mean,visible_strict,baseball bat,2,2,1.0,1.0,0.7417830228805542
+measurement/coco_verified_286/llava_ov7b__bbox_mean/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,bbox_mean,visible_strict,baseball glove,1,1,1.0,1.0,0.5644042491912842
+measurement/coco_verified_286/llava_ov7b__bbox_mean/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,bbox_mean,visible_strict,bed,5,5,1.0,0.4,0.41042867451906206
+measurement/coco_verified_286/llava_ov7b__bbox_mean/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,bbox_mean,visible_strict,bench,7,7,1.0,0.14285714285714285,0.26186822248356684
+measurement/coco_verified_286/llava_ov7b__bbox_mean/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,bbox_mean,visible_strict,bicycle,1,1,1.0,0.0,0.03310978412628174
+measurement/coco_verified_286/llava_ov7b__bbox_mean/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,bbox_mean,visible_strict,bird,2,2,1.0,0.5,0.4447255451232195
+measurement/coco_verified_286/llava_ov7b__bbox_mean/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,bbox_mean,visible_strict,boat,2,2,1.0,0.0,0.1351577751338482
+measurement/coco_verified_286/llava_ov7b__bbox_mean/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,bbox_mean,visible_strict,bottle,2,2,1.0,0.5,0.33053314313292503
+measurement/coco_verified_286/llava_ov7b__bbox_mean/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,bbox_mean,visible_strict,bowl,2,2,1.0,0.0,0.24083240889012814
+measurement/coco_verified_286/llava_ov7b__bbox_mean/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,bbox_mean,visible_strict,bus,3,3,1.0,0.3333333333333333,0.34545078376928967
+measurement/coco_verified_286/llava_ov7b__bbox_mean/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,bbox_mean,visible_strict,cake,4,4,1.0,0.75,0.5510528367012739
+measurement/coco_verified_286/llava_ov7b__bbox_mean/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,bbox_mean,visible_strict,car,4,4,1.0,0.5,0.5626648962497711
+measurement/coco_verified_286/llava_ov7b__bbox_mean/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,bbox_mean,visible_strict,carrot,1,1,1.0,0.0,0.2694547474384308
+measurement/coco_verified_286/llava_ov7b__bbox_mean/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,bbox_mean,visible_strict,cat,7,7,1.0,0.0,0.10420013804520879
+measurement/coco_verified_286/llava_ov7b__bbox_mean/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,bbox_mean,visible_strict,cell phone,2,2,1.0,0.5,0.4229964464902878
+measurement/coco_verified_286/llava_ov7b__bbox_mean/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,bbox_mean,visible_strict,chair,2,2,1.0,0.0,0.2027396336197853
+measurement/coco_verified_286/llava_ov7b__bbox_mean/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,bbox_mean,visible_strict,clock,4,4,1.0,0.0,0.06911864411085844
+measurement/coco_verified_286/llava_ov7b__bbox_mean/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,bbox_mean,visible_strict,couch,3,3,1.0,1.0,0.6138911247253418
+measurement/coco_verified_286/llava_ov7b__bbox_mean/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,bbox_mean,visible_strict,cup,5,5,1.0,0.2,0.29041134417057035
+measurement/coco_verified_286/llava_ov7b__bbox_mean/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,bbox_mean,visible_strict,dining table,4,4,1.0,0.0,0.23290789686143398
+measurement/coco_verified_286/llava_ov7b__bbox_mean/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,bbox_mean,visible_strict,dog,8,8,1.0,0.125,0.17079117940738797
+measurement/coco_verified_286/llava_ov7b__bbox_mean/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,bbox_mean,visible_strict,donut,2,2,1.0,0.0,0.1293923333287239
+measurement/coco_verified_286/llava_ov7b__bbox_mean/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,bbox_mean,visible_strict,fire hydrant,1,1,1.0,0.0,0.06758441776037216
+measurement/coco_verified_286/llava_ov7b__bbox_mean/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,bbox_mean,visible_strict,fork,4,4,1.0,0.0,0.04268211219459772
+measurement/coco_verified_286/llava_ov7b__bbox_mean/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,bbox_mean,visible_strict,frisbee,9,9,1.0,0.0,0.2100992856754197
+measurement/coco_verified_286/llava_ov7b__bbox_mean/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,bbox_mean,visible_strict,giraffe,3,3,1.0,0.0,0.15770675987005234
+measurement/coco_verified_286/llava_ov7b__bbox_mean/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,bbox_mean,visible_strict,horse,3,3,1.0,0.3333333333333333,0.2942373777429263
+measurement/coco_verified_286/llava_ov7b__bbox_mean/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,bbox_mean,visible_strict,keyboard,1,1,1.0,1.0,0.9914221167564392
+measurement/coco_verified_286/llava_ov7b__bbox_mean/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,bbox_mean,visible_strict,kite,6,6,1.0,0.3333333333333333,0.43370041251182556
+measurement/coco_verified_286/llava_ov7b__bbox_mean/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,bbox_mean,visible_strict,knife,1,1,1.0,0.0,0.07593818008899689
+measurement/coco_verified_286/llava_ov7b__bbox_mean/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,bbox_mean,visible_strict,laptop,3,3,1.0,0.0,0.06967068587740262
+measurement/coco_verified_286/llava_ov7b__bbox_mean/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,bbox_mean,visible_strict,motorcycle,4,4,1.0,0.0,0.07512011472135782
+measurement/coco_verified_286/llava_ov7b__bbox_mean/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,bbox_mean,visible_strict,mouse,2,2,1.0,0.5,0.3414815738797188
+measurement/coco_verified_286/llava_ov7b__bbox_mean/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,bbox_mean,visible_strict,oven,1,1,1.0,0.0,0.2475729137659073
+measurement/coco_verified_286/llava_ov7b__bbox_mean/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,bbox_mean,visible_strict,parking meter,2,2,1.0,0.0,0.2573450058698654
+measurement/coco_verified_286/llava_ov7b__bbox_mean/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,bbox_mean,visible_strict,person,80,78,0.975,0.02564102564102564,0.17833731533625188
+measurement/coco_verified_286/llava_ov7b__bbox_mean/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,bbox_mean,visible_strict,pizza,6,6,1.0,0.16666666666666666,0.22147301584482193
+measurement/coco_verified_286/llava_ov7b__bbox_mean/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,bbox_mean,visible_strict,potted plant,1,1,1.0,0.0,0.09556850045919418
+measurement/coco_verified_286/llava_ov7b__bbox_mean/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,bbox_mean,visible_strict,refrigerator,1,1,1.0,1.0,0.6546032428741455
+measurement/coco_verified_286/llava_ov7b__bbox_mean/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,bbox_mean,visible_strict,scissors,1,1,1.0,0.0,0.20209789276123047
+measurement/coco_verified_286/llava_ov7b__bbox_mean/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,bbox_mean,visible_strict,sink,8,8,1.0,0.5,0.5285354726947844
+measurement/coco_verified_286/llava_ov7b__bbox_mean/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,bbox_mean,visible_strict,skateboard,8,8,1.0,0.25,0.31737009761855006
+measurement/coco_verified_286/llava_ov7b__bbox_mean/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,bbox_mean,visible_strict,skis,1,1,1.0,1.0,0.7561444640159607
+measurement/coco_verified_286/llava_ov7b__bbox_mean/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,bbox_mean,visible_strict,snowboard,1,1,1.0,1.0,0.6807277202606201
+measurement/coco_verified_286/llava_ov7b__bbox_mean/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,bbox_mean,visible_strict,spoon,1,1,1.0,1.0,0.8809335827827454
+measurement/coco_verified_286/llava_ov7b__bbox_mean/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,bbox_mean,visible_strict,sports ball,5,5,1.0,0.0,0.08989140167832374
+measurement/coco_verified_286/llava_ov7b__bbox_mean/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,bbox_mean,visible_strict,stop sign,4,4,1.0,0.0,0.23320039734244347
+measurement/coco_verified_286/llava_ov7b__bbox_mean/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,bbox_mean,visible_strict,surfboard,5,5,1.0,0.4,0.46679083704948426
+measurement/coco_verified_286/llava_ov7b__bbox_mean/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,bbox_mean,visible_strict,teddy bear,2,2,1.0,0.0,0.06385929696261883
+measurement/coco_verified_286/llava_ov7b__bbox_mean/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,bbox_mean,visible_strict,tennis racket,10,10,1.0,0.1,0.26433640234172345
+measurement/coco_verified_286/llava_ov7b__bbox_mean/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,bbox_mean,visible_strict,tie,8,8,1.0,0.5,0.4417451936751604
+measurement/coco_verified_286/llava_ov7b__bbox_mean/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,bbox_mean,visible_strict,toilet,2,2,1.0,0.0,0.23516875505447388
+measurement/coco_verified_286/llava_ov7b__bbox_mean/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,bbox_mean,visible_strict,train,8,8,1.0,0.0,0.15503603965044022
+measurement/coco_verified_286/llava_ov7b__bbox_mean/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,bbox_mean,visible_strict,truck,4,4,1.0,0.25,0.2953188568353653
+measurement/coco_verified_286/llava_ov7b__bbox_mean/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,bbox_mean,visible_strict,tv,8,7,0.875,0.5714285714285714,0.4370432219335011
+measurement/coco_verified_286/llava_ov7b__bbox_mean/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,bbox_mean,visible_strict,umbrella,3,3,1.0,0.0,0.11246342708667119
+measurement/coco_verified_286/llava_ov7b__bbox_mean/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,bbox_mean,visible_strict,vase,2,2,1.0,0.5,0.529389888048172
+measurement/coco_verified_286/llava_ov7b__bbox_mean/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,bbox_mean,visible_strict,wine glass,3,3,1.0,0.0,0.027100704610347748
+measurement/coco_verified_286/llava_ov7b__telea/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,telea,evidence_strict,airplane,1,1,1.0,0.0,0.40862515568733215
+measurement/coco_verified_286/llava_ov7b__telea/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,telea,evidence_strict,baseball bat,2,2,1.0,1.0,0.5928120613098145
+measurement/coco_verified_286/llava_ov7b__telea/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,telea,evidence_strict,baseball glove,1,1,1.0,1.0,0.8672817945480347
+measurement/coco_verified_286/llava_ov7b__telea/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,telea,evidence_strict,bed,5,5,1.0,0.4,0.33443046659231185
+measurement/coco_verified_286/llava_ov7b__telea/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,telea,evidence_strict,bench,7,7,1.0,0.42857142857142855,0.4643662508044924
+measurement/coco_verified_286/llava_ov7b__telea/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,telea,evidence_strict,bicycle,1,1,1.0,0.0,0.08517808467149734
+measurement/coco_verified_286/llava_ov7b__telea/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,telea,evidence_strict,bird,2,2,1.0,0.5,0.43503854516893625
+measurement/coco_verified_286/llava_ov7b__telea/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,telea,evidence_strict,boat,2,2,1.0,0.0,0.3051192834973335
+measurement/coco_verified_286/llava_ov7b__telea/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,telea,evidence_strict,bottle,2,2,1.0,0.0,0.21690224763005972
+measurement/coco_verified_286/llava_ov7b__telea/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,telea,evidence_strict,bowl,2,2,1.0,0.5,0.2609368897974491
+measurement/coco_verified_286/llava_ov7b__telea/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,telea,evidence_strict,bus,3,3,1.0,0.3333333333333333,0.39927739401658374
+measurement/coco_verified_286/llava_ov7b__telea/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,telea,evidence_strict,cake,4,4,1.0,1.0,0.8355209678411484
+measurement/coco_verified_286/llava_ov7b__telea/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,telea,evidence_strict,car,4,4,1.0,0.75,0.5703420471400023
+measurement/coco_verified_286/llava_ov7b__telea/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,telea,evidence_strict,carrot,1,1,1.0,0.0,0.07592479139566422
+measurement/coco_verified_286/llava_ov7b__telea/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,telea,evidence_strict,cat,7,7,1.0,0.0,0.11991131997534207
+measurement/coco_verified_286/llava_ov7b__telea/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,telea,evidence_strict,cell phone,2,2,1.0,0.5,0.3481733128428459
+measurement/coco_verified_286/llava_ov7b__telea/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,telea,evidence_strict,chair,2,2,1.0,0.0,0.12510867044329643
+measurement/coco_verified_286/llava_ov7b__telea/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,telea,evidence_strict,clock,4,4,1.0,0.25,0.21215425711125135
+measurement/coco_verified_286/llava_ov7b__telea/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,telea,evidence_strict,couch,3,3,1.0,0.6666666666666666,0.6387742161750793
+measurement/coco_verified_286/llava_ov7b__telea/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,telea,evidence_strict,cup,5,5,1.0,0.2,0.27609808593988416
+measurement/coco_verified_286/llava_ov7b__telea/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,telea,evidence_strict,dining table,4,4,1.0,0.5,0.5120115950703621
+measurement/coco_verified_286/llava_ov7b__telea/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,telea,evidence_strict,dog,8,8,1.0,0.0,0.09963146946392953
+measurement/coco_verified_286/llava_ov7b__telea/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,telea,evidence_strict,donut,2,2,1.0,0.0,0.183344267308712
+measurement/coco_verified_286/llava_ov7b__telea/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,telea,evidence_strict,fire hydrant,1,1,1.0,1.0,0.6241181492805481
+measurement/coco_verified_286/llava_ov7b__telea/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,telea,evidence_strict,fork,4,4,1.0,0.0,0.07929342705756426
+measurement/coco_verified_286/llava_ov7b__telea/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,telea,evidence_strict,frisbee,9,9,1.0,0.5555555555555556,0.4486749817927678
+measurement/coco_verified_286/llava_ov7b__telea/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,telea,evidence_strict,giraffe,3,3,1.0,0.0,0.1210971971352895
+measurement/coco_verified_286/llava_ov7b__telea/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,telea,evidence_strict,horse,3,3,1.0,0.0,0.11205076488355796
+measurement/coco_verified_286/llava_ov7b__telea/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,telea,evidence_strict,keyboard,1,1,1.0,1.0,0.9959287047386169
+measurement/coco_verified_286/llava_ov7b__telea/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,telea,evidence_strict,kite,6,6,1.0,0.5,0.5672677805026373
+measurement/coco_verified_286/llava_ov7b__telea/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,telea,evidence_strict,knife,1,1,1.0,1.0,0.9242105484008789
+measurement/coco_verified_286/llava_ov7b__telea/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,telea,evidence_strict,laptop,3,3,1.0,0.0,0.09022240092356999
+measurement/coco_verified_286/llava_ov7b__telea/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,telea,evidence_strict,motorcycle,4,4,1.0,0.0,0.1430241148918867
+measurement/coco_verified_286/llava_ov7b__telea/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,telea,evidence_strict,mouse,2,2,1.0,1.0,0.8195733428001404
+measurement/coco_verified_286/llava_ov7b__telea/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,telea,evidence_strict,oven,1,1,1.0,0.0,0.20227694511413574
+measurement/coco_verified_286/llava_ov7b__telea/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,telea,evidence_strict,parking meter,2,2,1.0,0.5,0.27430322766304016
+measurement/coco_verified_286/llava_ov7b__telea/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,telea,evidence_strict,person,80,79,0.9875,0.4050632911392405,0.40921413617892355
+measurement/coco_verified_286/llava_ov7b__telea/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,telea,evidence_strict,pizza,6,6,1.0,0.16666666666666666,0.24350459314882755
+measurement/coco_verified_286/llava_ov7b__telea/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,telea,evidence_strict,potted plant,1,1,1.0,0.0,0.13348181545734406
+measurement/coco_verified_286/llava_ov7b__telea/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,telea,evidence_strict,refrigerator,1,1,1.0,0.0,0.40884271264076233
+measurement/coco_verified_286/llava_ov7b__telea/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,telea,evidence_strict,scissors,1,1,1.0,0.0,0.10679753124713898
+measurement/coco_verified_286/llava_ov7b__telea/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,telea,evidence_strict,sink,8,8,1.0,0.625,0.6412324695847929
+measurement/coco_verified_286/llava_ov7b__telea/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,telea,evidence_strict,skateboard,8,8,1.0,0.75,0.6146023776382208
+measurement/coco_verified_286/llava_ov7b__telea/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,telea,evidence_strict,skis,1,1,1.0,1.0,0.8809099793434143
+measurement/coco_verified_286/llava_ov7b__telea/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,telea,evidence_strict,snowboard,1,1,1.0,1.0,0.778066873550415
+measurement/coco_verified_286/llava_ov7b__telea/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,telea,evidence_strict,spoon,1,1,1.0,1.0,0.9466184377670288
+measurement/coco_verified_286/llava_ov7b__telea/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,telea,evidence_strict,sports ball,5,5,1.0,0.4,0.2640045113861561
+measurement/coco_verified_286/llava_ov7b__telea/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,telea,evidence_strict,stop sign,4,4,1.0,0.0,0.21401305869221687
+measurement/coco_verified_286/llava_ov7b__telea/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,telea,evidence_strict,surfboard,5,5,1.0,1.0,0.7959973812103271
+measurement/coco_verified_286/llava_ov7b__telea/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,telea,evidence_strict,teddy bear,2,2,1.0,0.0,0.10284798499196768
+measurement/coco_verified_286/llava_ov7b__telea/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,telea,evidence_strict,tennis racket,10,10,1.0,0.4,0.4836188867688179
+measurement/coco_verified_286/llava_ov7b__telea/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,telea,evidence_strict,tie,8,8,1.0,0.625,0.5767873218283057
+measurement/coco_verified_286/llava_ov7b__telea/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,telea,evidence_strict,toilet,2,2,1.0,0.5,0.38835181295871735
+measurement/coco_verified_286/llava_ov7b__telea/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,telea,evidence_strict,train,8,8,1.0,0.5,0.4864494279026985
+measurement/coco_verified_286/llava_ov7b__telea/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,telea,evidence_strict,truck,4,4,1.0,0.25,0.31426649540662766
+measurement/coco_verified_286/llava_ov7b__telea/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,telea,evidence_strict,tv,8,7,0.875,0.2857142857142857,0.2502186338284186
+measurement/coco_verified_286/llava_ov7b__telea/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,telea,evidence_strict,umbrella,3,3,1.0,0.6666666666666666,0.6395612756411234
+measurement/coco_verified_286/llava_ov7b__telea/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,telea,evidence_strict,vase,2,2,1.0,0.5,0.6593041121959686
+measurement/coco_verified_286/llava_ov7b__telea/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,telea,evidence_strict,wine glass,3,3,1.0,0.0,0.014163658333321413
+measurement/coco_verified_286/llava_ov7b__telea/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,telea,neutral,airplane,1,1,1.0,0.0,0.4438857138156891
+measurement/coco_verified_286/llava_ov7b__telea/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,telea,neutral,baseball bat,2,2,1.0,1.0,0.6508896946907043
+measurement/coco_verified_286/llava_ov7b__telea/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,telea,neutral,baseball glove,1,1,1.0,1.0,0.8193784356117249
+measurement/coco_verified_286/llava_ov7b__telea/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,telea,neutral,bed,5,5,1.0,0.4,0.33768517673015597
+measurement/coco_verified_286/llava_ov7b__telea/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,telea,neutral,bench,7,7,1.0,0.5714285714285714,0.5110689539994512
+measurement/coco_verified_286/llava_ov7b__telea/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,telea,neutral,bicycle,1,1,1.0,0.0,0.060250815004110336
+measurement/coco_verified_286/llava_ov7b__telea/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,telea,neutral,bird,2,2,1.0,0.5,0.4453928084112704
+measurement/coco_verified_286/llava_ov7b__telea/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,telea,neutral,boat,2,2,1.0,0.0,0.21049358323216438
+measurement/coco_verified_286/llava_ov7b__telea/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,telea,neutral,bottle,2,2,1.0,0.0,0.23582926020026207
+measurement/coco_verified_286/llava_ov7b__telea/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,telea,neutral,bowl,2,2,1.0,0.0,0.23050469160079956
+measurement/coco_verified_286/llava_ov7b__telea/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,telea,neutral,bus,3,3,1.0,0.6666666666666666,0.4890656918287277
+measurement/coco_verified_286/llava_ov7b__telea/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,telea,neutral,cake,4,4,1.0,1.0,0.8381378352642059
+measurement/coco_verified_286/llava_ov7b__telea/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,telea,neutral,car,4,4,1.0,0.75,0.6142334286123514
+measurement/coco_verified_286/llava_ov7b__telea/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,telea,neutral,carrot,1,1,1.0,0.0,0.10715173929929733
+measurement/coco_verified_286/llava_ov7b__telea/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,telea,neutral,cat,7,7,1.0,0.0,0.08454080311847585
+measurement/coco_verified_286/llava_ov7b__telea/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,telea,neutral,cell phone,2,2,1.0,0.5,0.4390533119440079
+measurement/coco_verified_286/llava_ov7b__telea/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,telea,neutral,chair,2,2,1.0,0.0,0.11618338897824287
+measurement/coco_verified_286/llava_ov7b__telea/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,telea,neutral,clock,4,4,1.0,0.0,0.14337822888046503
+measurement/coco_verified_286/llava_ov7b__telea/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,telea,neutral,couch,3,3,1.0,0.6666666666666666,0.6017414232095083
+measurement/coco_verified_286/llava_ov7b__telea/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,telea,neutral,cup,5,5,1.0,0.2,0.24374863654375076
+measurement/coco_verified_286/llava_ov7b__telea/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,telea,neutral,dining table,4,4,1.0,0.5,0.45844854414463043
+measurement/coco_verified_286/llava_ov7b__telea/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,telea,neutral,dog,8,8,1.0,0.0,0.057634728495031595
+measurement/coco_verified_286/llava_ov7b__telea/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,telea,neutral,donut,2,2,1.0,0.0,0.1489359438419342
+measurement/coco_verified_286/llava_ov7b__telea/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,telea,neutral,fire hydrant,1,1,1.0,1.0,0.6919805407524109
+measurement/coco_verified_286/llava_ov7b__telea/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,telea,neutral,fork,4,4,1.0,0.0,0.047487897565588355
+measurement/coco_verified_286/llava_ov7b__telea/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,telea,neutral,frisbee,9,9,1.0,0.5555555555555556,0.5081321443948481
+measurement/coco_verified_286/llava_ov7b__telea/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,telea,neutral,giraffe,3,3,1.0,0.0,0.15163812041282654
+measurement/coco_verified_286/llava_ov7b__telea/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,telea,neutral,horse,3,3,1.0,0.3333333333333333,0.255298575386405
+measurement/coco_verified_286/llava_ov7b__telea/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,telea,neutral,keyboard,1,1,1.0,1.0,0.9820078015327454
+measurement/coco_verified_286/llava_ov7b__telea/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,telea,neutral,kite,6,6,1.0,0.8333333333333334,0.5951109776894251
+measurement/coco_verified_286/llava_ov7b__telea/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,telea,neutral,knife,1,1,1.0,1.0,0.8360714912414551
+measurement/coco_verified_286/llava_ov7b__telea/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,telea,neutral,laptop,3,3,1.0,0.0,0.08721249302228291
+measurement/coco_verified_286/llava_ov7b__telea/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,telea,neutral,motorcycle,4,4,1.0,0.0,0.0852560130879283
+measurement/coco_verified_286/llava_ov7b__telea/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,telea,neutral,mouse,2,2,1.0,1.0,0.8062142133712769
+measurement/coco_verified_286/llava_ov7b__telea/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,telea,neutral,oven,1,1,1.0,0.0,0.14916740357875824
+measurement/coco_verified_286/llava_ov7b__telea/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,telea,neutral,parking meter,2,2,1.0,0.5,0.34858161956071854
+measurement/coco_verified_286/llava_ov7b__telea/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,telea,neutral,person,80,79,0.9875,0.5316455696202531,0.4753479884725206
+measurement/coco_verified_286/llava_ov7b__telea/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,telea,neutral,pizza,6,6,1.0,0.16666666666666666,0.29226861521601677
+measurement/coco_verified_286/llava_ov7b__telea/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,telea,neutral,potted plant,1,1,1.0,0.0,0.1202046275138855
+measurement/coco_verified_286/llava_ov7b__telea/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,telea,neutral,refrigerator,1,1,1.0,0.0,0.35940366983413696
+measurement/coco_verified_286/llava_ov7b__telea/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,telea,neutral,scissors,1,1,1.0,0.0,0.10732486099004745
+measurement/coco_verified_286/llava_ov7b__telea/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,telea,neutral,sink,8,8,1.0,0.625,0.6202530907467008
+measurement/coco_verified_286/llava_ov7b__telea/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,telea,neutral,skateboard,8,8,1.0,0.75,0.6929312832653522
+measurement/coco_verified_286/llava_ov7b__telea/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,telea,neutral,skis,1,1,1.0,1.0,0.9150837063789368
+measurement/coco_verified_286/llava_ov7b__telea/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,telea,neutral,snowboard,1,1,1.0,1.0,0.881058394908905
+measurement/coco_verified_286/llava_ov7b__telea/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,telea,neutral,spoon,1,1,1.0,1.0,0.9049167633056641
+measurement/coco_verified_286/llava_ov7b__telea/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,telea,neutral,sports ball,5,5,1.0,0.4,0.33856126517057417
+measurement/coco_verified_286/llava_ov7b__telea/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,telea,neutral,stop sign,4,4,1.0,0.25,0.3444203808903694
+measurement/coco_verified_286/llava_ov7b__telea/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,telea,neutral,surfboard,5,5,1.0,1.0,0.845325255393982
+measurement/coco_verified_286/llava_ov7b__telea/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,telea,neutral,teddy bear,2,2,1.0,0.0,0.11032197251915932
+measurement/coco_verified_286/llava_ov7b__telea/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,telea,neutral,tennis racket,10,10,1.0,0.5,0.5028028979897499
+measurement/coco_verified_286/llava_ov7b__telea/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,telea,neutral,tie,8,7,0.875,0.42857142857142855,0.4284685568085739
+measurement/coco_verified_286/llava_ov7b__telea/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,telea,neutral,toilet,2,2,1.0,0.5,0.3448459133505821
+measurement/coco_verified_286/llava_ov7b__telea/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,telea,neutral,train,8,8,1.0,0.625,0.5834228750318289
+measurement/coco_verified_286/llava_ov7b__telea/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,telea,neutral,truck,4,4,1.0,0.25,0.2997341211885214
+measurement/coco_verified_286/llava_ov7b__telea/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,telea,neutral,tv,8,6,0.75,0.3333333333333333,0.29212049782897037
+measurement/coco_verified_286/llava_ov7b__telea/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,telea,neutral,umbrella,3,3,1.0,0.3333333333333333,0.5661681592464447
+measurement/coco_verified_286/llava_ov7b__telea/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,telea,neutral,vase,2,2,1.0,0.5,0.6469505578279495
+measurement/coco_verified_286/llava_ov7b__telea/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,telea,neutral,wine glass,3,3,1.0,0.0,0.012100085305670897
+measurement/coco_verified_286/llava_ov7b__telea/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,telea,visible_strict,airplane,1,1,1.0,1.0,0.5332683324813843
+measurement/coco_verified_286/llava_ov7b__telea/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,telea,visible_strict,baseball bat,2,2,1.0,1.0,0.6071986556053162
+measurement/coco_verified_286/llava_ov7b__telea/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,telea,visible_strict,baseball glove,1,1,1.0,1.0,0.7987472414970398
+measurement/coco_verified_286/llava_ov7b__telea/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,telea,visible_strict,bed,5,5,1.0,0.4,0.4023182213306427
+measurement/coco_verified_286/llava_ov7b__telea/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,telea,visible_strict,bench,7,7,1.0,0.5714285714285714,0.5104331171938351
+measurement/coco_verified_286/llava_ov7b__telea/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,telea,visible_strict,bicycle,1,1,1.0,0.0,0.16570541262626648
+measurement/coco_verified_286/llava_ov7b__telea/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,telea,visible_strict,bird,2,2,1.0,0.5,0.4181105811148882
+measurement/coco_verified_286/llava_ov7b__telea/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,telea,visible_strict,boat,2,2,1.0,0.0,0.35746148973703384
+measurement/coco_verified_286/llava_ov7b__telea/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,telea,visible_strict,bottle,2,2,1.0,0.0,0.25603121519088745
+measurement/coco_verified_286/llava_ov7b__telea/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,telea,visible_strict,bowl,2,2,1.0,0.5,0.3030340149998665
+measurement/coco_verified_286/llava_ov7b__telea/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,telea,visible_strict,bus,3,3,1.0,0.3333333333333333,0.4825009008248647
+measurement/coco_verified_286/llava_ov7b__telea/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,telea,visible_strict,cake,4,4,1.0,1.0,0.7891617566347122
+measurement/coco_verified_286/llava_ov7b__telea/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,telea,visible_strict,car,4,4,1.0,0.75,0.603473000228405
+measurement/coco_verified_286/llava_ov7b__telea/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,telea,visible_strict,carrot,1,1,1.0,0.0,0.1649179607629776
+measurement/coco_verified_286/llava_ov7b__telea/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,telea,visible_strict,cat,7,7,1.0,0.0,0.20209366987858499
+measurement/coco_verified_286/llava_ov7b__telea/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,telea,visible_strict,cell phone,2,2,1.0,0.5,0.4032427668571472
+measurement/coco_verified_286/llava_ov7b__telea/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,telea,visible_strict,chair,2,2,1.0,0.0,0.14944075047969818
+measurement/coco_verified_286/llava_ov7b__telea/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,telea,visible_strict,clock,4,4,1.0,0.25,0.21451146807521582
+measurement/coco_verified_286/llava_ov7b__telea/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,telea,visible_strict,couch,3,3,1.0,1.0,0.6906051238377889
+measurement/coco_verified_286/llava_ov7b__telea/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,telea,visible_strict,cup,5,5,1.0,0.2,0.3204625129699707
+measurement/coco_verified_286/llava_ov7b__telea/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,telea,visible_strict,dining table,4,4,1.0,0.5,0.5322233065962791
+measurement/coco_verified_286/llava_ov7b__telea/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,telea,visible_strict,dog,8,8,1.0,0.0,0.15512999473139644
+measurement/coco_verified_286/llava_ov7b__telea/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,telea,visible_strict,donut,2,2,1.0,0.0,0.2031172215938568
+measurement/coco_verified_286/llava_ov7b__telea/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,telea,visible_strict,fire hydrant,1,1,1.0,1.0,0.6819279193878174
+measurement/coco_verified_286/llava_ov7b__telea/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,telea,visible_strict,fork,4,4,1.0,0.0,0.09584283735603094
+measurement/coco_verified_286/llava_ov7b__telea/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,telea,visible_strict,frisbee,9,9,1.0,0.5555555555555556,0.42727912217378616
+measurement/coco_verified_286/llava_ov7b__telea/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,telea,visible_strict,giraffe,3,3,1.0,0.0,0.21799728274345398
+measurement/coco_verified_286/llava_ov7b__telea/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,telea,visible_strict,horse,3,3,1.0,0.0,0.15966274465123811
+measurement/coco_verified_286/llava_ov7b__telea/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,telea,visible_strict,keyboard,1,1,1.0,1.0,0.9933068156242371
+measurement/coco_verified_286/llava_ov7b__telea/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,telea,visible_strict,kite,6,6,1.0,0.6666666666666666,0.602479894955953
+measurement/coco_verified_286/llava_ov7b__telea/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,telea,visible_strict,knife,1,1,1.0,1.0,0.904840886592865
+measurement/coco_verified_286/llava_ov7b__telea/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,telea,visible_strict,laptop,3,3,1.0,0.0,0.10861801231900851
+measurement/coco_verified_286/llava_ov7b__telea/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,telea,visible_strict,motorcycle,4,4,1.0,0.25,0.2472870061174035
+measurement/coco_verified_286/llava_ov7b__telea/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,telea,visible_strict,mouse,2,2,1.0,1.0,0.8025849163532257
+measurement/coco_verified_286/llava_ov7b__telea/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,telea,visible_strict,oven,1,1,1.0,0.0,0.27231624722480774
+measurement/coco_verified_286/llava_ov7b__telea/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,telea,visible_strict,parking meter,2,2,1.0,0.5,0.4070863276720047
+measurement/coco_verified_286/llava_ov7b__telea/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,telea,visible_strict,person,80,78,0.975,0.48717948717948717,0.4544904999530468
+measurement/coco_verified_286/llava_ov7b__telea/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,telea,visible_strict,pizza,6,6,1.0,0.16666666666666666,0.29547733440995216
+measurement/coco_verified_286/llava_ov7b__telea/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,telea,visible_strict,potted plant,1,1,1.0,0.0,0.18326051533222198
+measurement/coco_verified_286/llava_ov7b__telea/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,telea,visible_strict,refrigerator,1,1,1.0,1.0,0.5331810116767883
+measurement/coco_verified_286/llava_ov7b__telea/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,telea,visible_strict,scissors,1,1,1.0,0.0,0.47006094455718994
+measurement/coco_verified_286/llava_ov7b__telea/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,telea,visible_strict,sink,8,8,1.0,0.625,0.6303563951514661
+measurement/coco_verified_286/llava_ov7b__telea/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,telea,visible_strict,skateboard,8,8,1.0,0.75,0.6050341092050076
+measurement/coco_verified_286/llava_ov7b__telea/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,telea,visible_strict,skis,1,1,1.0,1.0,0.7783421277999878
+measurement/coco_verified_286/llava_ov7b__telea/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,telea,visible_strict,snowboard,1,1,1.0,1.0,0.7322022914886475
+measurement/coco_verified_286/llava_ov7b__telea/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,telea,visible_strict,spoon,1,1,1.0,1.0,0.9047157168388367
+measurement/coco_verified_286/llava_ov7b__telea/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,telea,visible_strict,sports ball,5,5,1.0,0.0,0.21291114166378974
+measurement/coco_verified_286/llava_ov7b__telea/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,telea,visible_strict,stop sign,4,4,1.0,0.0,0.31206909753382206
+measurement/coco_verified_286/llava_ov7b__telea/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,telea,visible_strict,surfboard,5,5,1.0,1.0,0.7790992140769959
+measurement/coco_verified_286/llava_ov7b__telea/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,telea,visible_strict,teddy bear,2,2,1.0,0.0,0.13928526267409325
+measurement/coco_verified_286/llava_ov7b__telea/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,telea,visible_strict,tennis racket,10,10,1.0,0.5,0.4877402871847153
+measurement/coco_verified_286/llava_ov7b__telea/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,telea,visible_strict,tie,8,8,1.0,0.625,0.5810319175943732
+measurement/coco_verified_286/llava_ov7b__telea/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,telea,visible_strict,toilet,2,2,1.0,0.5,0.47076426446437836
+measurement/coco_verified_286/llava_ov7b__telea/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,telea,visible_strict,train,8,8,1.0,0.5,0.5120530799031258
+measurement/coco_verified_286/llava_ov7b__telea/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,telea,visible_strict,truck,4,4,1.0,0.5,0.3459905553609133
+measurement/coco_verified_286/llava_ov7b__telea/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,telea,visible_strict,tv,8,7,0.875,0.2857142857142857,0.293372331187129
+measurement/coco_verified_286/llava_ov7b__telea/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,telea,visible_strict,umbrella,3,3,1.0,0.6666666666666666,0.6224286258220673
+measurement/coco_verified_286/llava_ov7b__telea/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,telea,visible_strict,vase,2,2,1.0,0.5,0.6757444441318512
+measurement/coco_verified_286/llava_ov7b__telea/scores.jsonl,models/LLaVA-OneVision-Qwen2-7B-OV-HF,telea,visible_strict,wine glass,3,3,1.0,0.0,0.02547762853403886

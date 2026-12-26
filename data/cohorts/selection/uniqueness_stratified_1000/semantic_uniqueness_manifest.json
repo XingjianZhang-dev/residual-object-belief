@@ -1,0 +1,16 @@
+{
+  "input_rows": 1000,
+  "strict_rows": 1000,
+  "excluded_rows": 0,
+  "strict_retained_fraction": 1.0,
+  "target_category_annotation_count_histogram": {
+    "1": 1000
+  },
+  "excluded_by_target_category": {},
+  "selection_uses_vlm_outputs": false,
+  "criterion": "exactly one target-category annotation across all COCO annotations, including crowd and malformed-mask records",
+  "input_rows_sha256": "454b6f3efc6ec83c1eefed423d6770a9c9b6764e52e22f8667799d5be22dd909",
+  "annotations_sha256": "e8c7f7908f1d7278341fae127d0da654f102f11bd7b21d8aeefa635b8c810b6f",
+  "strict_rows_sha256": "8c801ff077a8a7397af89b1409b1c5d795f55939a55011df4b9829a9d8f86b56",
+  "audit_sha256": "7a262ee98147b3c0283a2bbc86af4ff5df14c103b524da7684daa2bf7c75be9b"
+}

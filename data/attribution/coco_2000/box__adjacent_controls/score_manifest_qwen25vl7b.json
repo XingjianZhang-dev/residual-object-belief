@@ -1,0 +1,18 @@
+{
+  "model_key": "qwen25vl7b",
+  "model_path": "models/Qwen2.5-VL-7B-Instruct",
+  "prompts": [
+    "neutral",
+    "evidence_strict"
+  ],
+  "tasks_expected": 20494,
+  "score_records": 20494,
+  "complete": true,
+  "generation_audit_records": 202,
+  "generation_score_agreement": 0.995049504950495,
+  "max_pixels": null,
+  "batch_size": 4,
+  "mock": false,
+  "oom_splits": 0,
+  "seconds": 2827.6
+}

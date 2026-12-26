@@ -1,0 +1,16 @@
+{
+  "valid": true,
+  "source_views": "attribution/coco_2000/qwen25vl7b__box/views.jsonl",
+  "source_views_sha256": "c4c4f806e50ada4d5b541d36c867cb10b517c266cb8e3192fe82b3bdd040af3d",
+  "rows_file": "cohorts/coco_2000.jsonl",
+  "rows_file_sha256": "a94378834847cc4d7480af6c40168e020e9486e5d10aa30a70aa66f3a540a9f8",
+  "out_views": "attribution/supporting/internvl35_8b__box_500/views.jsonl",
+  "out_views_sha256": "ff071b5058de8e88e441a7bc9233e16ce6beb782530c77876697b0a5c6ca4a6d",
+  "requested_rows": 500,
+  "selected_rows": 500,
+  "selected_views": 7045,
+  "erasure": "bbox_mean",
+  "missing_rows": 0,
+  "duplicate_view_keys": 0,
+  "images_copied_or_rerendered": false
+}

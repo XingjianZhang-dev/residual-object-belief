@@ -1,0 +1,7 @@
+score_source,model_id,erasure,prompt_left,prompt_right,rows,spearman_target_erased_p_yes,same_binary_answer
+measurement/coco_stratified_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,evidence_strict,neutral,584,0.9279233710477978,0.9623287671232876
+measurement/coco_stratified_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,evidence_strict,visible_strict,584,0.9631221721569789,0.976027397260274
+measurement/coco_stratified_1000/qwen25vl7b__bbox_mean/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,bbox_mean,neutral,visible_strict,584,0.9414155619934764,0.9452054794520548
+measurement/coco_stratified_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,evidence_strict,neutral,584,0.9445242498663545,0.922945205479452
+measurement/coco_stratified_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,evidence_strict,visible_strict,584,0.973871113882662,0.9417808219178082
+measurement/coco_stratified_1000/qwen25vl7b__telea/scores.jsonl,models/Qwen2.5-VL-7B-Instruct,telea,neutral,visible_strict,584,0.9526503464165391,0.9023972602739726

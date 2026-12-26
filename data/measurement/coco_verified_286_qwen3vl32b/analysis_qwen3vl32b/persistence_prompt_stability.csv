@@ -1,0 +1,13 @@
+score_source,model_id,erasure,prompt_left,prompt_right,rows,spearman_target_erased_p_yes,same_binary_answer
+measurement/coco_verified_286_qwen3vl32b/qwen3vl32b__bbox_mean/scores.jsonl,models/Qwen3-VL-32B-Instruct,bbox_mean,evidence_strict,neutral,286,0.8883270486450774,0.8391608391608392
+measurement/coco_verified_286_qwen3vl32b/qwen3vl32b__bbox_mean/scores.jsonl,models/Qwen3-VL-32B-Instruct,bbox_mean,evidence_strict,visible_strict,286,0.9536793057621924,0.9965034965034965
+measurement/coco_verified_286_qwen3vl32b/qwen3vl32b__bbox_mean/scores.jsonl,models/Qwen3-VL-32B-Instruct,bbox_mean,neutral,visible_strict,286,0.9064525854700682,0.8356643356643356
+measurement/coco_verified_286_qwen3vl32b/qwen3vl32b__lama_modelscope/scores.jsonl,models/Qwen3-VL-32B-Instruct,lama_modelscope,evidence_strict,neutral,286,0.9337689268369627,0.8741258741258742
+measurement/coco_verified_286_qwen3vl32b/qwen3vl32b__lama_modelscope/scores.jsonl,models/Qwen3-VL-32B-Instruct,lama_modelscope,evidence_strict,visible_strict,286,0.9758993253216616,0.972027972027972
+measurement/coco_verified_286_qwen3vl32b/qwen3vl32b__lama_modelscope/scores.jsonl,models/Qwen3-VL-32B-Instruct,lama_modelscope,neutral,visible_strict,286,0.9530374631786699,0.8741258741258742
+measurement/coco_verified_286_qwen3vl32b/qwen3vl32b__photoreal_objectclear/scores.jsonl,models/Qwen3-VL-32B-Instruct,photoreal_objectclear,evidence_strict,neutral,286,0.9359469634209087,0.8846153846153846
+measurement/coco_verified_286_qwen3vl32b/qwen3vl32b__photoreal_objectclear/scores.jsonl,models/Qwen3-VL-32B-Instruct,photoreal_objectclear,evidence_strict,visible_strict,286,0.9750030393234594,0.9825174825174825
+measurement/coco_verified_286_qwen3vl32b/qwen3vl32b__photoreal_objectclear/scores.jsonl,models/Qwen3-VL-32B-Instruct,photoreal_objectclear,neutral,visible_strict,286,0.956968694198919,0.8741258741258742
+measurement/coco_verified_286_qwen3vl32b/qwen3vl32b__telea/scores.jsonl,models/Qwen3-VL-32B-Instruct,telea,evidence_strict,neutral,286,0.9231816865011429,0.7657342657342657
+measurement/coco_verified_286_qwen3vl32b/qwen3vl32b__telea/scores.jsonl,models/Qwen3-VL-32B-Instruct,telea,evidence_strict,visible_strict,286,0.9769757782591678,0.9545454545454546
+measurement/coco_verified_286_qwen3vl32b/qwen3vl32b__telea/scores.jsonl,models/Qwen3-VL-32B-Instruct,telea,neutral,visible_strict,286,0.9278435207723702,0.7482517482517482

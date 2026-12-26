@@ -1,0 +1,18 @@
+{
+  "model_key": "internvl35_8b",
+  "model_path": "models/InternVL3_5-8B-HF",
+  "prompts": [
+    "neutral",
+    "evidence_strict"
+  ],
+  "tasks_expected": 20494,
+  "score_records": 20494,
+  "complete": true,
+  "generation_audit_records": 202,
+  "generation_score_agreement": 0.9851485148514851,
+  "max_pixels": null,
+  "batch_size": 4,
+  "mock": false,
+  "oom_splits": 0,
+  "seconds": 5565.6
+}

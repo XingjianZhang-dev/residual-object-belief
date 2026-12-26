@@ -1,0 +1,80 @@
+{
+  "prompt": "neutral",
+  "measures": [
+    "mean_change_in_edit",
+    "seam_added_gradient",
+    "ring_ssim",
+    "ring_lpips",
+    "feature_drift"
+  ],
+  "erasure": [
+    "telea"
+  ],
+  "geometric": {
+    "all_outcome_blind": {
+      "pairs": 1326,
+      "images": 390,
+      "image_weighted_mean": 0.12291302913539165,
+      "ci95": [
+        -0.013426352801446264,
+        0.2654164162795313
+      ],
+      "sign_flip_p": 0.08339583020848958
+    },
+    "primary_persistent_grounded": {
+      "pairs": 364,
+      "images": 118,
+      "image_weighted_mean": 0.6369374652914983,
+      "ci95": [
+        0.37721440873638323,
+        0.9302854080588491
+      ],
+      "sign_flip_p": 4.999750012499375e-05
+    },
+    "intercept": {
+      "pairs": 1326,
+      "images": 390,
+      "covariates": [
+        "d_mean_change_in_edit",
+        "d_seam_added_gradient",
+        "d_ring_ssim",
+        "d_ring_lpips",
+        "d_feature_drift",
+        "d_log_edit_area"
+      ],
+      "intercept": 0.0737081329884277,
+      "intercept_ci95_cluster": [
+        -0.11493962985324478,
+        0.26235589583010016
+      ],
+      "intercept_ci95_bootstrap": [
+        -0.06983107075020553,
+        0.22245118870265965
+      ],
+      "slopes": {
+        "d_mean_change_in_edit": 0.0022507793034466446,
+        "d_seam_added_gradient": 0.003829138558763583,
+        "d_ring_ssim": 0.5636535604326771,
+        "d_ring_lpips": 0.24784559936127645,
+        "d_feature_drift": -0.6916074361341032,
+        "d_log_edit_area": 1.421886431735054
+      },
+      "slope_p": {
+        "d_mean_change_in_edit": 0.3864512945412335,
+        "d_seam_added_gradient": 0.7350105910663399,
+        "d_ring_ssim": 0.6125917385394462,
+        "d_ring_lpips": 0.7222912751751295,
+        "d_feature_drift": 0.3722592076408041,
+        "d_log_edit_area": 0.27148032712039816
+      }
+    },
+    "mean_abs_quality_difference": {
+      "d_mean_change_in_edit": 51.03989166375817,
+      "d_seam_added_gradient": 5.811834096710861,
+      "d_ring_ssim": 0.05093859628114888,
+      "d_ring_lpips": 0.12622495065854256,
+      "d_feature_drift": 0.03714506721424661,
+      "d_log_edit_area": 0.013214625870134182
+    }
+  }
+}

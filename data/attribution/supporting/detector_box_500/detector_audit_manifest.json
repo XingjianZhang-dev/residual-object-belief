@@ -1,0 +1,8 @@
+{
+  "detector_model": "models/cv_tinynas_object-detection_damoyolo",
+  "threshold": 0.3,
+  "rows_per_erasure_requested": 500,
+  "independent_of_mllm": true,
+  "observed_grounding_filter": true,
+  "records": 1000
+}

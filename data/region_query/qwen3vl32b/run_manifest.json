@@ -1,0 +1,22 @@
+{
+  "views_file": "region_query/views.jsonl",
+  "rows_allowlist": "cohorts/coco_verified_286.jsonl",
+  "model_id": "models/Qwen3-VL-32B-Instruct",
+  "rows": 286,
+  "views": 1430,
+  "prompts": [
+    "neutral",
+    "visible_strict",
+    "evidence_strict"
+  ],
+  "score_records": 4290,
+  "generation_audit_records": 105,
+  "generation_score_agreement": 1.0,
+  "runtime_seconds": {
+    "model_load": 7.805021533276886,
+    "scoring_pending_tasks": 274.3263091519475,
+    "generation_audit": 8.998185038100928,
+    "total_current_invocation": 291.541492828168
+  },
+  "cuda_peak_memory_allocated_mib": 64856.71044921875
+}

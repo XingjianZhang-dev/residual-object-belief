@@ -1,0 +1,25 @@
+{
+  "detector_model": "models/cv_tinynas_object-detection_damoyolo",
+  "input_rows": 1500,
+  "attempts": 1500,
+  "selected_rows": 1329,
+  "coverage": 0.886,
+  "same_label_iou50_precision_among_selected": 0.964635063957863,
+  "views": 6223,
+  "selection_uses_ground_truth": false,
+  "ground_truth_use": "post-selection evaluation diagnostics only",
+  "one_prediction_per_image": true,
+  "selection": {
+    "highest_detector_confidence": true,
+    "min_confidence": 0.25,
+    "area_fraction": [
+      0.002,
+      0.4
+    ]
+  },
+  "runtime_seconds": {
+    "detector_and_render_pending_rows": 162.38393205404282,
+    "total_current_invocation": 166.20532685890794
+  },
+  "cuda_peak_memory_allocated_mib": 138.15625
+}
